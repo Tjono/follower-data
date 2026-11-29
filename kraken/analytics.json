@@ -1,25 +1,25 @@
 {
-  "generated_at_utc": "2026-11-29T00:07:48+00:00",
+  "generated_at_utc": "2026-11-29T00:18:39+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 127,
+    "total_trades": 128,
     "wins": 32,
-    "losses": 95,
-    "win_rate": 25.2,
-    "total_pnl_usd": -50.44,
-    "avg_pnl_usd": -0.4,
+    "losses": 96,
+    "win_rate": 25.0,
+    "total_pnl_usd": -52.04,
+    "avg_pnl_usd": -0.41,
     "best_usd": 7.11,
     "worst_usd": -5.03,
     "avg_win_usd": 1.82,
-    "avg_loss_usd": -1.14,
-    "expectancy_usd": -0.4,
-    "profit_factor": 0.54,
+    "avg_loss_usd": -1.15,
+    "expectancy_usd": -0.41,
+    "profit_factor": 0.53,
     "longest_win_streak": 7,
     "longest_loss_streak": 12,
     "current_streak_type": "loss",
-    "current_streak_count": 4,
-    "avg_hold_hours": 25.7,
-    "median_hold_hours": 13.9
+    "current_streak_count": 5,
+    "avg_hold_hours": 25.5,
+    "median_hold_hours": 13.8
   },
   "by_system": {
     "John": {
@@ -36,16 +36,16 @@
       "pending": 6
     },
     "Braam": {
-      "n": 15,
+      "n": 16,
       "wins": 7,
-      "wr": 46.7,
-      "pnl": 5.42,
-      "avg": 0.36,
+      "wr": 43.8,
+      "pnl": 3.82,
+      "avg": 0.24,
       "inception": "2026-10-21",
       "days_active": 40,
-      "pnl_per_day": 0.14,
+      "pnl_per_day": 0.1,
       "status": "active",
-      "open": 6,
+      "open": 5,
       "pending": 5
     },
     "Mong": {
@@ -80,12 +80,12 @@
       "name": "Braam",
       "inception": "2026-10-21",
       "days_active": 40,
-      "closed": 15,
+      "closed": 16,
       "wins": 7,
-      "wr": 46.7,
-      "pnl": 5.42,
-      "pnl_per_day": 0.14,
-      "open": 6,
+      "wr": 43.8,
+      "pnl": 3.82,
+      "pnl_per_day": 0.1,
+      "open": 5,
       "pending": 5
     },
     {
@@ -112,11 +112,11 @@
     },
     {
       "month": "2026-11",
-      "n": 48,
+      "n": 49,
       "wins": 11,
-      "wr": 22.9,
-      "pnl": -36.18,
-      "cumulative_pnl": -50.44
+      "wr": 22.4,
+      "pnl": -37.77,
+      "cumulative_pnl": -52.03
     }
   ],
   "equity_curve": [
@@ -881,6 +881,12 @@
       "pnl": -2.05,
       "cumulative": -50.44,
       "won": false
+    },
+    {
+      "iso": "2026-11-29T00:13:35Z",
+      "pnl": -1.6,
+      "cumulative": -52.04,
+      "won": false
     }
   ],
   "benchmark": {
@@ -1395,6 +1401,10 @@
       {
         "iso": "2026-11-28",
         "pct": -44.797
+      },
+      {
+        "iso": "2026-11-29",
+        "pct": -46.215
       }
     ],
     "spx": [
@@ -1559,7 +1569,7 @@
         "pct": -5.506
       }
     ],
-    "ours_pct": -44.797,
+    "ours_pct": -46.215,
     "spx_pct": -5.506,
     "spx_last_close_iso": "2026-11-27"
   },
@@ -1572,11 +1582,11 @@
       "avg": -0.62
     },
     "Short": {
-      "n": 32,
+      "n": 33,
       "wins": 16,
-      "wr": 50.0,
-      "pnl": 8.93,
-      "avg": 0.28
+      "wr": 48.5,
+      "pnl": 7.33,
+      "avg": 0.22
     }
   },
   "by_conviction": {
@@ -1588,11 +1598,11 @@
       "avg": 0.16
     },
     "MEDIUM": {
-      "n": 105,
+      "n": 106,
       "wins": 22,
-      "wr": 21.0,
-      "pnl": -60.14,
-      "avg": -0.57
+      "wr": 20.8,
+      "pnl": -61.74,
+      "avg": -0.58
     },
     "VERY HIGH": {
       "n": 2,
@@ -1626,20 +1636,20 @@
       "avg": 1.23
     },
     {
-      "coin": "ONDO",
-      "n": 4,
-      "wins": 1,
-      "wr": 25.0,
-      "pnl": 4.0,
-      "avg": 1.0
-    },
-    {
       "coin": "LTC",
       "n": 4,
       "wins": 3,
       "wr": 75.0,
       "pnl": 3.91,
       "avg": 0.98
+    },
+    {
+      "coin": "ONDO",
+      "n": 5,
+      "wins": 1,
+      "wr": 20.0,
+      "pnl": 2.4,
+      "avg": 0.48
     },
     {
       "coin": "TAO",
@@ -1715,6 +1725,16 @@
     "conviction": "HIGH"
   },
   "recent_closes": [
+    {
+      "trade_id": "ONDOUSDT_20261128_CB_001",
+      "coin": "ONDO",
+      "direction": "Short",
+      "system": "Braam",
+      "pnl_usd": -1.6,
+      "won": false,
+      "close_reason": "stopped_out",
+      "iso": "2026-11-29T00:13:35+00:00"
+    },
     {
       "trade_id": "RENDERUSDT_20261127_CJ_001",
       "coin": "RENDER",
@@ -1804,24 +1824,14 @@
       "won": false,
       "close_reason": "stopped_out",
       "iso": "2026-11-25T07:28:23+00:00"
-    },
-    {
-      "trade_id": "TAOUSDT_20261122_CJ_001",
-      "coin": "TAO",
-      "direction": "Long",
-      "system": "John",
-      "pnl_usd": -2.34,
-      "won": false,
-      "close_reason": "stopped_out",
-      "iso": "2026-11-24T15:17:00+00:00"
     }
   ],
   "live_positions": {
-    "open_count": 9,
+    "open_count": 8,
     "open_long": 2,
-    "open_short": 7,
+    "open_short": 6,
     "pending_count": 11,
-    "capital_open_usd": 195.53,
+    "capital_open_usd": 182.18,
     "capital_pending_usd": 262.35
   },
   "macro": {
