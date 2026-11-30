@@ -4165,7 +4165,7 @@
       "fill_ids": [
         "fe88bd01-7b62-40dc-9a48-27c9e9cfdb55"
       ],
-      "unrealized_pnl": 3.5334574833681778,
+      "unrealized_pnl": 3.6103846807022646,
       "fee_asset": [
         "usd"
       ],
@@ -4293,7 +4293,7 @@
       "fill_ids": [
         "12967d7b-804f-4620-8e85-ca666acd1209"
       ],
-      "unrealized_pnl": 1.2984977134799969,
+      "unrealized_pnl": 1.3953258386099978,
       "fee_asset": [
         "usd"
       ],
@@ -4354,7 +4354,7 @@
       "fill_ids": [
         "11eec1d1-5336-4044-8d16-0c57ddd9d153"
       ],
-      "unrealized_pnl": 1.2804550330250033,
+      "unrealized_pnl": 1.2262217781449964,
       "fee_asset": [
         "usd"
       ],
@@ -4478,7 +4478,7 @@
         "574d0af1-1b74-43ce-b9f3-544a0540679f",
         "f3178ad0-3632-4c30-b98f-cdcb0645f477"
       ],
-      "unrealized_pnl": 3.717313424279996,
+      "unrealized_pnl": 3.718431598319996,
       "fee_asset": [
         "usd"
       ],
@@ -4569,7 +4569,7 @@
       "fill_ids": [
         "e562ff19-c89a-4cc1-abf2-f61f7cb6b6c5"
       ],
-      "unrealized_pnl": 1.09758345918,
+      "unrealized_pnl": 1.076915088459993,
       "fee_asset": [
         "usd"
       ],
@@ -4599,7 +4599,7 @@
       "fill_ids": [
         "7a7f6bb3-95ce-4468-92c1-a07d78da1a28"
       ],
-      "unrealized_pnl": 0.8243413063949947,
+      "unrealized_pnl": 0.9928890396999908,
       "fee_asset": [
         "usd"
       ],
@@ -4691,7 +4691,7 @@
       "fill_ids": [
         "140602af-8b2f-4b5f-9035-a690dfd750b5"
       ],
-      "unrealized_pnl": 1.9898787284635011,
+      "unrealized_pnl": 2.265621388297204,
       "fee_asset": [
         "usd"
       ],
@@ -8280,6 +8280,15 @@
       "entry_price": 0.3233,
       "resting_at": "2026-11-30T00:07:29Z",
       "braam_trade_id": "TRXUSDT_20261118_CJ_001",
+      "status": "RESTING"
+    },
+    "a358a7bf-727c-45b6-a585-e087d65d85ee": {
+      "order_id": "a358a7bf-727c-45b6-a585-e087d65d85ee",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 601.93,
+      "resting_at": "2026-11-30T04:07:47Z",
+      "braam_trade_id": "BNBUSDT_20261123_CJ_001",
       "status": "RESTING"
     }
   },
@@ -33531,8 +33540,16 @@
       "unrealized": 13.73884101393334,
       "realized": -49.8712,
       "total": -36.1324
+    },
+    {
+      "ts": "2026-11-30T04:08:09Z",
+      "equity": 481.55361834037905,
+      "available": 367.85465540979897,
+      "unrealized": 14.285804376148482,
+      "realized": -49.8712,
+      "total": -35.5854
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-11-30T03:48:27Z"
+  "updated": "2026-11-30T04:08:09Z"
 }
