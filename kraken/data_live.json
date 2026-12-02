@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-02T11:18:49Z",
+  "last_updated_iso": "2026-12-02T12:18:48Z",
   "freshness": {
-    "engine_run_iso": "2026-12-02T11:18:14Z",
+    "engine_run_iso": "2026-12-02T12:18:12Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-02T10:06:00Z",
+    "feed_generated_iso": "2026-12-02T12:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-02T11:18:49Z",
+    "published_iso": "2026-12-02T12:18:48Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 13.5363,
-    "equity": 476.1318,
-    "available": 366.1324,
+    "unrealized_pnl": 9.9847,
+    "equity": 472.6664,
+    "available": 363.0455,
     "position_margin": 63.3416
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "35s ago",
+      "value": "36s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "11 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$476.13",
+      "value": "$472.67",
       "status": "ok",
       "action": null
     },
@@ -4074,7 +4074,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-02T10:06Z",
+    "feed_generated_utc": "2026-12-02T12:07Z",
     "checked": 17,
     "in_parity": 17,
     "drifting": []
@@ -4082,7 +4082,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-02T10:06Z",
+    "feed_generated_utc": "2026-12-02T12:07Z",
     "checked": 17,
     "in_parity": 17,
     "drifting": []
@@ -4090,13 +4090,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-02T10:06Z",
+    "feed_generated_utc": "2026-12-02T12:07Z",
     "checked": 17,
     "in_parity": 17,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-02T11:18:49Z",
+    "updated_iso": "2026-12-02T12:18:48Z",
     "trades": [
       {
         "trade_id": "XLMUSDT_20261202_CB_001",
