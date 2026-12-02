@@ -4165,7 +4165,7 @@
       "fill_ids": [
         "fe88bd01-7b62-40dc-9a48-27c9e9cfdb55"
       ],
-      "unrealized_pnl": 4.33702027775309,
+      "unrealized_pnl": 3.541610844678904,
       "fee_asset": [
         "usd"
       ],
@@ -4293,7 +4293,7 @@
       "fill_ids": [
         "12967d7b-804f-4620-8e85-ca666acd1209"
       ],
-      "unrealized_pnl": 1.4536110593399996,
+      "unrealized_pnl": 0.781727431980002,
       "fee_asset": [
         "usd"
       ],
@@ -4354,7 +4354,7 @@
       "fill_ids": [
         "11eec1d1-5336-4044-8d16-0c57ddd9d153"
       ],
-      "unrealized_pnl": 1.0353179906300047,
+      "unrealized_pnl": 0.33983612428500004,
       "fee_asset": [
         "usd"
       ],
@@ -4480,7 +4480,7 @@
         "27e59fa1-e2ff-404e-9a97-08c8bb9ae5d5",
         "50cabbbf-3eaf-4e76-9a2c-a1bc317e6c63"
       ],
-      "unrealized_pnl": 1.2381196583599987,
+      "unrealized_pnl": 1.41432433636,
       "fee_asset": [
         "usd"
       ],
@@ -4696,7 +4696,7 @@
       "fill_ids": [
         "140602af-8b2f-4b5f-9035-a690dfd750b5"
       ],
-      "unrealized_pnl": 3.7901383016242067,
+      "unrealized_pnl": 3.611709389365207,
       "fee_asset": [
         "usd"
       ],
@@ -4883,7 +4883,7 @@
       "fill_ids": [
         "df04942c-2f59-4748-a10b-6fb08b372abe"
       ],
-      "unrealized_pnl": -0.18028265639999708,
+      "unrealized_pnl": -0.851325826119995,
       "fee_asset": [
         "usd"
       ],
@@ -4913,7 +4913,7 @@
       "fill_ids": [
         "d34d8fda-00cb-45e4-884e-4194c8f3ec6a"
       ],
-      "unrealized_pnl": 0.6078410194415996,
+      "unrealized_pnl": -0.1946384343896006,
       "fee_asset": [
         "usd"
       ],
@@ -4943,7 +4943,7 @@
       "fill_ids": [
         "e68458fc-fe92-42ad-b8c5-76adde7a35ed"
       ],
-      "unrealized_pnl": 0.09795886548000644,
+      "unrealized_pnl": -1.1605318457669964,
       "fee_asset": [
         "usd"
       ],
@@ -4973,11 +4973,40 @@
       "fill_ids": [
         "5cee071a-99dd-4682-bb43-aa222a004d5f"
       ],
-      "unrealized_pnl": 0.5489208883100032,
+      "unrealized_pnl": -0.3313628256200013,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "XLMUSDT_20261202_CB_001": {
+      "position_id": "XLMUSDT_20261202_CB_001",
+      "braam_trade_id": "XLMUSDT_20261202_CB_001",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.12444,
+      "entry_size": 571.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-02T08:02:56Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.68508,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0142,
+      "funding_usd": null,
+      "fill_ids": [
+        "86ddd5e4-8586-45a2-8f07-4ca6349f19f7"
+      ],
+      "unrealized_pnl": 0.17703615750999574,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -13867,6 +13896,20 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "3305764"
+    },
+    "86ddd5e4-8586-45a2-8f07-4ca6349f19f7": {
+      "fill_id": "86ddd5e4-8586-45a2-8f07-4ca6349f19f7",
+      "symbol": "PF_XLMUSD",
+      "side": "sell",
+      "order_id": "a35c57ce-2243-415b-8999-99315a08c3a6",
+      "cliOrdId": "XLMUSDT_20261202_CB_001",
+      "size": 571,
+      "price": 0.12444,
+      "fillTime": "2026-12-02T08:02:56.064Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "4138620"
     }
   },
   "snapshots": [
@@ -34749,8 +34792,16 @@
       "unrealized": 12.93009039196567,
       "realized": -57.7172,
       "total": -44.7871
+    },
+    {
+      "ts": "2026-12-02T08:03:54Z",
+      "equity": 469.98004712715306,
+      "available": 360.8316921223181,
+      "unrealized": 7.328614033866895,
+      "realized": -57.7172,
+      "total": -50.3886
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-02T07:18:50Z"
+  "updated": "2026-12-02T08:03:54Z"
 }
