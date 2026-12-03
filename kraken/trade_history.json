@@ -4360,7 +4360,7 @@
         "11eec1d1-5336-4044-8d16-0c57ddd9d153",
         "55001816-da2a-41d9-8014-d9508b881a99"
       ],
-      "unrealized_pnl": 0.6475644970559982,
+      "unrealized_pnl": 0.5030998084800008,
       "fee_asset": [
         "usd"
       ],
@@ -4705,7 +4705,7 @@
         "140602af-8b2f-4b5f-9035-a690dfd750b5",
         "e95ae043-13cf-462b-bccf-f7c7d263733b"
       ],
-      "unrealized_pnl": 3.7745494237776,
+      "unrealized_pnl": 3.7090586247468043,
       "fee_asset": [
         "usd"
       ],
@@ -8717,6 +8717,114 @@
       "entry_price": 1833.4,
       "resting_at": "2026-12-03T12:07:23Z",
       "braam_trade_id": "ETHUSDT_20261118_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4c5-856e-44fd-bef4-5693f0020429": {
+      "order_id": "a35fa4c5-856e-44fd-bef4-5693f0020429",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "entry_price": 0.12178,
+      "resting_at": "2026-12-03T15:30:16Z",
+      "braam_trade_id": "XLMUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a35fa4c2-3753-4a4e-a530-98f9b9e4a337": {
+      "order_id": "a35fa4c2-3753-4a4e-a530-98f9b9e4a337",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "entry_price": 4.985,
+      "resting_at": "2026-12-03T15:30:14Z",
+      "braam_trade_id": "UNIUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4c0-4f8d-4d6b-936b-20d00b090498": {
+      "order_id": "a35fa4c0-4f8d-4d6b-936b-20d00b090498",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "entry_price": 0.6272,
+      "resting_at": "2026-12-03T15:30:12Z",
+      "braam_trade_id": "SUIUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4bb-f486-43da-a246-c7eecebbbb1f": {
+      "order_id": "a35fa4bb-f486-43da-a246-c7eecebbbb1f",
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "entry_price": 1.209,
+      "resting_at": "2026-12-03T15:30:10Z",
+      "braam_trade_id": "RENDERUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4ba-0b4a-4f0a-a1cd-42a6963edeca": {
+      "order_id": "a35fa4ba-0b4a-4f0a-a1cd-42a6963edeca",
+      "coin": "ONDOUSDT",
+      "direction": "Long",
+      "entry_price": 0.2572,
+      "resting_at": "2026-12-03T15:30:08Z",
+      "braam_trade_id": "ONDOUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4b6-faad-473a-b257-a8f002e07714": {
+      "order_id": "a35fa4b6-faad-473a-b257-a8f002e07714",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.05047,
+      "resting_at": "2026-12-03T15:30:06Z",
+      "braam_trade_id": "HBARUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4b5-134a-4a90-a925-ae3b282eadc1": {
+      "order_id": "a35fa4b5-134a-4a90-a925-ae3b282eadc1",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "entry_price": 1648.7,
+      "resting_at": "2026-12-03T15:30:05Z",
+      "braam_trade_id": "ETHUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a35fa4b2-1550-4221-8dd0-26297d225b83": {
+      "order_id": "a35fa4b2-1550-4221-8dd0-26297d225b83",
+      "coin": "CAKEUSDT",
+      "direction": "Long",
+      "entry_price": 1.3995,
+      "resting_at": "2026-12-03T15:30:03Z",
+      "braam_trade_id": "CAKEUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4a8-399a-4a96-85e3-07277633ac00": {
+      "order_id": "a35fa4a8-399a-4a96-85e3-07277633ac00",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3617,
+      "resting_at": "2026-12-03T15:29:57Z",
+      "braam_trade_id": "APTUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa4a0-00b7-4d48-ab45-bee6c00eacb6": {
+      "order_id": "a35fa4a0-00b7-4d48-ab45-bee6c00eacb6",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "entry_price": 0.10262,
+      "resting_at": "2026-12-03T15:29:51Z",
+      "braam_trade_id": "ALGOUSDT_20261203_CJ_001",
+      "status": "RESTING"
+    },
+    "a35fa49c-8275-4bb8-83a2-e03a2fad718d": {
+      "order_id": "a35fa49c-8275-4bb8-83a2-e03a2fad718d",
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "entry_price": 0.13684,
+      "resting_at": "2026-12-03T15:29:49Z",
+      "braam_trade_id": "ADAUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a35fa49a-999d-445c-9a78-6c6a58cbad18": {
+      "order_id": "a35fa49a-999d-445c-9a78-6c6a58cbad18",
+      "coin": "LINKUSDT",
+      "direction": "Long",
+      "entry_price": 8.05,
+      "resting_at": "2026-12-03T15:29:48Z",
+      "braam_trade_id": "LINKUSDT_20261203_CJ_002",
       "status": "RESTING"
     }
   },
@@ -35904,8 +36012,16 @@
       "unrealized": 4.423143511235279,
       "realized": -9.6515,
       "total": -5.2284
+    },
+    {
+      "ts": "2026-12-03T15:30:41Z",
+      "equity": 507.5172172589948,
+      "available": 401.96118625899476,
+      "unrealized": 4.2138758837415855,
+      "realized": -9.6515,
+      "total": -5.4376
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T15:18:24Z"
+  "updated": "2026-12-03T15:30:41Z"
 }
