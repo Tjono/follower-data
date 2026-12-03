@@ -4360,10 +4360,11 @@
         "11eec1d1-5336-4044-8d16-0c57ddd9d153",
         "55001816-da2a-41d9-8014-d9508b881a99"
       ],
-      "unrealized_pnl": 2.7704869504739986,
+      "unrealized_pnl": 2.915829432036001,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "RENDERUSDT_20261122_CJ_001": {
       "position_id": "RENDERUSDT_20261122_CJ_001",
@@ -4485,7 +4486,7 @@
         "27e59fa1-e2ff-404e-9a97-08c8bb9ae5d5",
         "50cabbbf-3eaf-4e76-9a2c-a1bc317e6c63"
       ],
-      "unrealized_pnl": 1.3326873777199992,
+      "unrealized_pnl": 1.2403149163199991,
       "fee_asset": [
         "usd"
       ],
@@ -4703,7 +4704,7 @@
         "140602af-8b2f-4b5f-9035-a690dfd750b5",
         "e95ae043-13cf-462b-bccf-f7c7d263733b"
       ],
-      "unrealized_pnl": 4.5018689297556005,
+      "unrealized_pnl": 4.648445415681603,
       "fee_asset": [
         "usd"
       ],
@@ -5019,7 +5020,7 @@
         "86ddd5e4-8586-45a2-8f07-4ca6349f19f7",
         "807b2e04-4eba-4a7d-939d-534cf56c7987"
       ],
-      "unrealized_pnl": 3.32924080095,
+      "unrealized_pnl": 3.403020401099997,
       "fee_asset": [
         "usd"
       ],
@@ -35833,8 +35834,16 @@
       "unrealized": 11.92292854626863,
       "realized": -20.4233,
       "total": -8.5004
+    },
+    {
+      "ts": "2026-12-03T12:57:49Z",
+      "equity": 511.71512235708155,
+      "available": 463.9431703570815,
+      "unrealized": 12.201373558706571,
+      "realized": -20.4233,
+      "total": -8.2219
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T12:18:31Z"
+  "updated": "2026-12-03T12:57:49Z"
 }
