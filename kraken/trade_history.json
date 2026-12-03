@@ -4706,7 +4706,7 @@
         "140602af-8b2f-4b5f-9035-a690dfd750b5",
         "e95ae043-13cf-462b-bccf-f7c7d263733b"
       ],
-      "unrealized_pnl": 3.6652652140338007,
+      "unrealized_pnl": 3.912119920597205,
       "fee_asset": [
         "usd"
       ],
@@ -5118,6 +5118,36 @@
         "f3683ef5-8b5d-43ee-b07d-b32cd6530fa7"
       ],
       "unrealized_pnl": 0.6118121926799938,
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": "net"
+    },
+    "HBARUSDT_20261203_CJ_001": {
+      "position_id": "HBARUSDT_20261203_CJ_001",
+      "braam_trade_id": "HBARUSDT_20261203_CJ_001",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.05047,
+      "entry_size": 1508.0,
+      "exit_size": 1508.0,
+      "opened_at": "2026-12-03T17:36:34Z",
+      "closed_at": "2026-12-03T18:07:33Z",
+      "close_price": 0.05007,
+      "margin_usd": 25.369587,
+      "status": "CLOSED",
+      "close_reason": "engine_close",
+      "close_fills": 1,
+      "pnl_gross_usd": -0.6032,
+      "pnl_usd": -0.6572,
+      "tag": "LOSS",
+      "fees_usd": 0.053,
+      "funding_usd": -0.001,
+      "fill_ids": [
+        "8f7d982d-baca-4b5f-b00b-fcd6efee86f2",
+        "59eef4cc-eafc-4a8b-9944-6ee8715c4af9"
+      ],
       "fee_asset": [
         "usd"
       ],
@@ -14615,6 +14645,34 @@
       "realized_pnl": -0.10208,
       "realized_funding": -0.00022889234,
       "sequence_id": "1346654"
+    },
+    "59eef4cc-eafc-4a8b-9944-6ee8715c4af9": {
+      "fill_id": "59eef4cc-eafc-4a8b-9944-6ee8715c4af9",
+      "symbol": "PF_HBARUSD",
+      "side": "sell",
+      "order_id": "a35fdd06-2586-4046-a9f2-97fdcc219fc0",
+      "cliOrdId": "HBARUSDT_20261203_CJ_001:MC",
+      "size": 1508,
+      "price": 0.05007,
+      "fillTime": "2026-12-03T18:07:33.881Z",
+      "fillType": "taker",
+      "realized_pnl": -0.6032,
+      "realized_funding": -0.00027329344,
+      "sequence_id": "2759630"
+    },
+    "8f7d982d-baca-4b5f-b00b-fcd6efee86f2": {
+      "fill_id": "8f7d982d-baca-4b5f-b00b-fcd6efee86f2",
+      "symbol": "PF_HBARUSD",
+      "side": "buy",
+      "order_id": "a35fa4b6-faad-473a-b257-a8f002e07714",
+      "cliOrdId": "HBARUSDT_20261203_CJ_001",
+      "size": 1508,
+      "price": 0.05047,
+      "fillTime": "2026-12-03T17:36:34.824Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "2759476"
     }
   },
   "snapshots": [
@@ -36177,8 +36235,16 @@
       "unrealized": 3.66527627539932,
       "realized": -9.24,
       "total": -5.5747
+    },
+    {
+      "ts": "2026-12-03T18:07:51Z",
+      "equity": 503.56679794339,
+      "available": 410.3815539433899,
+      "unrealized": 3.912117863987179,
+      "realized": -9.8972,
+      "total": -5.9851
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T17:18:23Z"
+  "updated": "2026-12-03T18:07:51Z"
 }
