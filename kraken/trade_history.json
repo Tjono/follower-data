@@ -5208,10 +5208,11 @@
       "fill_ids": [
         "7b3f60a8-f550-48df-938e-ec44b94b637a"
       ],
-      "unrealized_pnl": 0.5541750589533467,
+      "unrealized_pnl": 0.6523891066814809,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "ONDOUSDT_20261203_CB_001": {
       "position_id": "ONDOUSDT_20261203_CB_001",
@@ -5237,10 +5238,11 @@
       "fill_ids": [
         "dacf4879-2e28-4841-afcb-e7559ce29df5"
       ],
-      "unrealized_pnl": 1.402151088760001,
+      "unrealized_pnl": 1.378729755079994,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -36512,8 +36514,16 @@
       "unrealized": 1.9582520803789296,
       "realized": -3.2482,
       "total": -1.2899
+    },
+    {
+      "ts": "2026-12-03T22:07:42Z",
+      "equity": 504.6037524304867,
+      "available": 399.53803143048674,
+      "unrealized": 2.031371292248166,
+      "realized": -3.2482,
+      "total": -1.2168
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T21:48:48Z"
+  "updated": "2026-12-03T22:07:42Z"
 }
