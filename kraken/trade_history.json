@@ -4343,28 +4343,29 @@
       "leverage": 3,
       "entry_price": 0.3856,
       "entry_size": 185.5,
-      "exit_size": 92.8,
+      "exit_size": 185.5,
       "opened_at": "2026-11-24T01:23:46Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-03T15:58:54Z",
+      "close_price": 0.3684901348,
       "margin_usd": 23.842933,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 3.28512,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.0305,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_stopped",
+      "close_fills": 2,
+      "pnl_gross_usd": 3.17388,
+      "pnl_usd": 3.07098,
+      "tag": "WIN",
+      "fees_usd": 0.0484,
+      "funding_usd": -0.0545,
       "fill_ids": [
         "11eec1d1-5336-4044-8d16-0c57ddd9d153",
-        "55001816-da2a-41d9-8014-d9508b881a99"
+        "55001816-da2a-41d9-8014-d9508b881a99",
+        "321fb1cc-6687-40f8-9316-45592cac8067"
       ],
       "unrealized_pnl": 0.34814697052500154,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "RENDERUSDT_20261122_CJ_001": {
       "position_id": "RENDERUSDT_20261122_CJ_001",
@@ -4705,7 +4706,7 @@
         "140602af-8b2f-4b5f-9035-a690dfd750b5",
         "e95ae043-13cf-462b-bccf-f7c7d263733b"
       ],
-      "unrealized_pnl": 3.493073767996801,
+      "unrealized_pnl": 3.242767399372804,
       "fee_asset": [
         "usd"
       ],
@@ -8825,6 +8826,42 @@
       "entry_price": 8.05,
       "resting_at": "2026-12-03T15:29:48Z",
       "braam_trade_id": "LINKUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a35fb225-9b35-4413-b578-11f88b7c9eca": {
+      "order_id": "a35fb225-9b35-4413-b578-11f88b7c9eca",
+      "coin": "XRPUSDT",
+      "direction": "Short",
+      "entry_price": 0.9275,
+      "resting_at": "2026-12-03T16:07:40Z",
+      "braam_trade_id": "XRPUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a35fb222-7ff6-4516-897a-54706cb27920": {
+      "order_id": "a35fb222-7ff6-4516-897a-54706cb27920",
+      "coin": "SOLUSDT",
+      "direction": "Short",
+      "entry_price": 70.65,
+      "resting_at": "2026-12-03T16:07:38Z",
+      "braam_trade_id": "SOLUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a35fb220-912e-4d1c-a609-ce334369b219": {
+      "order_id": "a35fb220-912e-4d1c-a609-ce334369b219",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "entry_price": 6.409,
+      "resting_at": "2026-12-03T16:07:36Z",
+      "braam_trade_id": "AVAXUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a35fb218-c591-4327-b6f0-e5c1474e1519": {
+      "order_id": "a35fb218-c591-4327-b6f0-e5c1474e1519",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 601.98,
+      "resting_at": "2026-12-03T16:07:31Z",
+      "braam_trade_id": "BNBUSDT_20261123_CJ_001",
       "status": "RESTING"
     }
   },
@@ -14490,6 +14527,20 @@
       "realized_pnl": 2.5024,
       "realized_funding": -7.13481e-05,
       "sequence_id": "10157483"
+    },
+    "321fb1cc-6687-40f8-9316-45592cac8067": {
+      "fill_id": "321fb1cc-6687-40f8-9316-45592cac8067",
+      "symbol": "PF_APTUSD",
+      "side": "buy",
+      "order_id": "a35fa4a1-e41f-4b63-bc9f-a5b37dbcdf64",
+      "cliOrdId": "APTUSDT_20261124_CB_001:SL2#1796311792729",
+      "size": 92.7,
+      "price": 0.3868,
+      "fillTime": "2026-12-03T15:58:54.02Z",
+      "fillType": "taker",
+      "realized_pnl": -0.11124,
+      "realized_funding": 0.00298786735,
+      "sequence_id": "1504195"
     }
   },
   "snapshots": [
@@ -36028,8 +36079,16 @@
       "unrealized": 3.8441254333672776,
       "realized": -9.6515,
       "total": -5.8074
+    },
+    {
+      "ts": "2026-12-03T16:08:05Z",
+      "equity": 506.92004685459324,
+      "available": 398.51626485459326,
+      "unrealized": 3.2427468545932103,
+      "realized": -6.5805,
+      "total": -3.3378
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T15:51:52Z"
+  "updated": "2026-12-03T16:08:05Z"
 }
