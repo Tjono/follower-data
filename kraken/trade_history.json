@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 1.913814212629193,
+      "unrealized_pnl": 2.0699271196988938,
       "fee_asset": [
         "usd"
       ],
@@ -4166,10 +4166,11 @@
         "fe88bd01-7b62-40dc-9a48-27c9e9cfdb55",
         "9ba77651-08ea-45ee-8c17-f9f727c44691"
       ],
-      "unrealized_pnl": 1.2680604878091923,
+      "unrealized_pnl": 1.32754062121787,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "ADAUSDT_20261120_CB_001": {
       "position_id": "ADAUSDT_20261120_CB_001",
@@ -4293,7 +4294,7 @@
       "fill_ids": [
         "12967d7b-804f-4620-8e85-ca666acd1209"
       ],
-      "unrealized_pnl": 3.6183286807800012,
+      "unrealized_pnl": 3.8205521118600028,
       "fee_asset": [
         "usd"
       ],
@@ -4354,7 +4355,7 @@
       "fill_ids": [
         "11eec1d1-5336-4044-8d16-0c57ddd9d153"
       ],
-      "unrealized_pnl": 2.943658098254997,
+      "unrealized_pnl": 3.2160890782650013,
       "fee_asset": [
         "usd"
       ],
@@ -4480,7 +4481,7 @@
         "27e59fa1-e2ff-404e-9a97-08c8bb9ae5d5",
         "50cabbbf-3eaf-4e76-9a2c-a1bc317e6c63"
       ],
-      "unrealized_pnl": 1.2748039168399998,
+      "unrealized_pnl": 1.152538290559999,
       "fee_asset": [
         "usd"
       ],
@@ -4696,7 +4697,7 @@
       "fill_ids": [
         "140602af-8b2f-4b5f-9035-a690dfd750b5"
       ],
-      "unrealized_pnl": 7.004482808464109,
+      "unrealized_pnl": 7.2207303186275045,
       "fee_asset": [
         "usd"
       ],
@@ -4884,7 +4885,7 @@
         "df04942c-2f59-4748-a10b-6fb08b372abe",
         "43f4bc75-a144-4846-bae0-6f1225fea12b"
       ],
-      "unrealized_pnl": 1.5030925689000023,
+      "unrealized_pnl": 1.5366219605100024,
       "fee_asset": [
         "usd"
       ],
@@ -4930,7 +4931,7 @@
       "leverage": 3,
       "entry_price": 4.798,
       "entry_size": 14.7,
-      "exit_size": 0,
+      "exit_size": 7.3,
       "opened_at": "2026-12-02T04:07:42Z",
       "closed_at": null,
       "close_price": null,
@@ -4938,19 +4939,19 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 1.606,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.0353,
+      "fees_usd": 0.052,
       "funding_usd": null,
       "fill_ids": [
-        "e68458fc-fe92-42ad-b8c5-76adde7a35ed"
+        "e68458fc-fe92-42ad-b8c5-76adde7a35ed",
+        "91c941e4-060d-4e45-8def-26cd9b9ccd19"
       ],
-      "unrealized_pnl": 3.1070721063269953,
+      "unrealized_pnl": 1.811041760200001,
       "fee_asset": [
         "usd"
-      ],
-      "pnl_basis": null
+      ]
     },
     "ONDOUSDT_20261202_CB_001": {
       "position_id": "ONDOUSDT_20261202_CB_001",
@@ -4960,7 +4961,7 @@
       "leverage": 3,
       "entry_price": 0.2816,
       "entry_size": 251.0,
-      "exit_size": 0,
+      "exit_size": 126.0,
       "opened_at": "2026-12-02T04:21:14Z",
       "closed_at": null,
       "close_price": null,
@@ -4968,19 +4969,19 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 1.6254,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.0141,
+      "fees_usd": 0.031,
       "funding_usd": null,
       "fill_ids": [
-        "5cee071a-99dd-4682-bb43-aa222a004d5f"
+        "5cee071a-99dd-4682-bb43-aa222a004d5f",
+        "e110d854-d4ae-4812-9836-544b5e5af1f2"
       ],
-      "unrealized_pnl": 2.804162943920007,
+      "unrealized_pnl": 1.579368258750005,
       "fee_asset": [
         "usd"
-      ],
-      "pnl_basis": null
+      ]
     },
     "XLMUSDT_20261202_CB_001": {
       "position_id": "XLMUSDT_20261202_CB_001",
@@ -5007,7 +5008,7 @@
         "86ddd5e4-8586-45a2-8f07-4ca6349f19f7",
         "807b2e04-4eba-4a7d-939d-534cf56c7987"
       ],
-      "unrealized_pnl": 1.9319657348999997,
+      "unrealized_pnl": 2.1168323671499993,
       "fee_asset": [
         "usd"
       ],
@@ -14061,6 +14062,34 @@
       "realized_pnl": 1.40668,
       "realized_funding": -0.00011790359,
       "sequence_id": "11990639"
+    },
+    "e110d854-d4ae-4812-9836-544b5e5af1f2": {
+      "fill_id": "e110d854-d4ae-4812-9836-544b5e5af1f2",
+      "symbol": "PF_ONDOUSD",
+      "side": "buy",
+      "order_id": "a35d1344-2979-4df0-b8b2-ac7833c867a5",
+      "cliOrdId": "ONDOUSDT_20261202_CB_001:TP1#1796201504248",
+      "size": 126,
+      "price": 0.2687,
+      "fillTime": "2026-12-03T05:50:59Z",
+      "fillType": "taker",
+      "realized_pnl": 1.6254,
+      "realized_funding": -0.00070557447,
+      "sequence_id": "3308272"
+    },
+    "91c941e4-060d-4e45-8def-26cd9b9ccd19": {
+      "fill_id": "91c941e4-060d-4e45-8def-26cd9b9ccd19",
+      "symbol": "PF_UNIUSD",
+      "side": "buy",
+      "order_id": "a35d134a-d4fc-464d-9550-872173b95a4f",
+      "cliOrdId": "UNIUSDT_20261202_CB_001:TP1#1796201508643",
+      "size": 7.3,
+      "price": 4.578,
+      "fillTime": "2026-12-03T05:43:37.001Z",
+      "fillType": "taker",
+      "realized_pnl": 1.606,
+      "realized_funding": 0.00122412801,
+      "sequence_id": "9939513"
     }
   },
   "snapshots": [
@@ -35399,8 +35428,16 @@
       "unrealized": 27.368243881385908,
       "realized": -55.4103,
       "total": -28.0421
+    },
+    {
+      "ts": "2026-12-03T05:54:36Z",
+      "equity": 500.2125392725976,
+      "available": 423.8898711325396,
+      "unrealized": 25.849071352285463,
+      "realized": -55.4103,
+      "total": -29.5612
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T05:42:43Z"
+  "updated": "2026-12-03T05:54:36Z"
 }
