@@ -4706,7 +4706,7 @@
         "140602af-8b2f-4b5f-9035-a690dfd750b5",
         "e95ae043-13cf-462b-bccf-f7c7d263733b"
       ],
-      "unrealized_pnl": 3.952937351298,
+      "unrealized_pnl": 4.257905240698202,
       "fee_asset": [
         "usd"
       ],
@@ -5147,6 +5147,36 @@
       "fill_ids": [
         "8f7d982d-baca-4b5f-b00b-fcd6efee86f2",
         "59eef4cc-eafc-4a8b-9944-6ee8715c4af9"
+      ],
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": "net"
+    },
+    "ONDOUSDT_20261203_CJ_001": {
+      "position_id": "ONDOUSDT_20261203_CJ_001",
+      "braam_trade_id": "ONDOUSDT_20261203_CJ_001",
+      "coin": "ONDOUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.2572,
+      "entry_size": 296.0,
+      "exit_size": 296.0,
+      "opened_at": "2026-12-03T20:06:21Z",
+      "closed_at": "2026-12-03T20:07:41Z",
+      "close_price": 0.2573,
+      "margin_usd": 25.377067,
+      "status": "CLOSED",
+      "close_reason": "engine_close",
+      "close_fills": 1,
+      "pnl_gross_usd": 0.0296,
+      "pnl_usd": -0.0238,
+      "tag": "LOSS",
+      "fees_usd": 0.0533,
+      "funding_usd": -0.0001,
+      "fill_ids": [
+        "74d9d118-2e0c-4380-813c-419195aa3e4e",
+        "3778a8c8-8b21-4522-84fa-54e423a7b7f2"
       ],
       "fee_asset": [
         "usd"
@@ -8923,6 +8953,60 @@
       "direction": "Short",
       "entry_price": 601.98,
       "resting_at": "2026-12-03T16:07:31Z",
+      "braam_trade_id": "BNBUSDT_20261123_CJ_001",
+      "status": "RESTING"
+    },
+    "a3600816-c555-4d51-8d12-4c318a7ffb3f": {
+      "order_id": "a3600816-c555-4d51-8d12-4c318a7ffb3f",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "entry_price": 0.605,
+      "resting_at": "2026-12-03T20:07:58Z",
+      "braam_trade_id": "SUIUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a3600812-dded-4524-8805-442ad9fa5769": {
+      "order_id": "a3600812-dded-4524-8805-442ad9fa5769",
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "entry_price": 1.2716,
+      "resting_at": "2026-12-03T20:07:56Z",
+      "braam_trade_id": "RENDERUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a3600810-cc7e-4689-a3f5-7514538232a4": {
+      "order_id": "a3600810-cc7e-4689-a3f5-7514538232a4",
+      "coin": "ONDOUSDT",
+      "direction": "Short",
+      "entry_price": 0.2749,
+      "resting_at": "2026-12-03T20:07:55Z",
+      "braam_trade_id": "ONDOUSDT_20261203_CB_001",
+      "status": "RESTING"
+    },
+    "a360080c-8d08-4bf2-9b5b-7e157a4ea599": {
+      "order_id": "a360080c-8d08-4bf2-9b5b-7e157a4ea599",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.04847,
+      "resting_at": "2026-12-03T20:07:52Z",
+      "braam_trade_id": "HBARUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a360080a-a304-40ba-9f57-924d8a5e14c2": {
+      "order_id": "a360080a-a304-40ba-9f57-924d8a5e14c2",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.05347,
+      "resting_at": "2026-12-03T20:07:51Z",
+      "braam_trade_id": "DOGEUSDT_20261203_CJ_002",
+      "status": "RESTING"
+    },
+    "a3600803-1429-41e7-a556-93738b1601ad": {
+      "order_id": "a3600803-1429-41e7-a556-93738b1601ad",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "entry_price": 581.62,
+      "resting_at": "2026-12-03T20:07:46Z",
       "braam_trade_id": "BNBUSDT_20261123_CJ_001",
       "status": "RESTING"
     }
@@ -14673,6 +14757,34 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "2759476"
+    },
+    "3778a8c8-8b21-4522-84fa-54e423a7b7f2": {
+      "fill_id": "3778a8c8-8b21-4522-84fa-54e423a7b7f2",
+      "symbol": "PF_ONDOUSD",
+      "side": "sell",
+      "order_id": "a36007fb-d921-4828-9b51-d458c5d5be2c",
+      "cliOrdId": "ONDOUSDT_20261203_CJ_001:MC",
+      "size": 296,
+      "price": 0.2573,
+      "fillTime": "2026-12-03T20:07:41.335Z",
+      "fillType": "taker",
+      "realized_pnl": 0.0296,
+      "realized_funding": -8.762462e-05,
+      "sequence_id": "3312206"
+    },
+    "74d9d118-2e0c-4380-813c-419195aa3e4e": {
+      "fill_id": "74d9d118-2e0c-4380-813c-419195aa3e4e",
+      "symbol": "PF_ONDOUSD",
+      "side": "buy",
+      "order_id": "a35fa4ba-0b4a-4f0a-a1cd-42a6963edeca",
+      "cliOrdId": "ONDOUSDT_20261203_CJ_001",
+      "size": 296,
+      "price": 0.2572,
+      "fillTime": "2026-12-03T20:06:21.569Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "3312187"
     }
   },
   "snapshots": [
@@ -36267,8 +36379,16 @@
       "unrealized": 3.9531153366103715,
       "realized": -9.8972,
       "total": -5.9441
+    },
+    {
+      "ts": "2026-12-03T20:08:23Z",
+      "equity": 503.8960217319525,
+      "available": 387.7688897319525,
+      "unrealized": 4.2646217319525,
+      "realized": -9.921,
+      "total": -5.6564
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-03T19:18:24Z"
+  "updated": "2026-12-03T20:08:23Z"
 }

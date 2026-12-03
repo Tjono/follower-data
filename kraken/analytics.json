@@ -1,39 +1,39 @@
 {
-  "generated_at_utc": "2026-12-03T19:18:26+00:00",
+  "generated_at_utc": "2026-12-03T20:08:25+00:00",
   "venue": "Kraken",
   "all_time": {
-    "total_trades": 147,
+    "total_trades": 148,
     "wins": 45,
-    "losses": 102,
-    "win_rate": 30.6,
-    "total_pnl_usd": -9.9,
+    "losses": 103,
+    "win_rate": 30.4,
+    "total_pnl_usd": -9.92,
     "avg_pnl_usd": -0.07,
     "best_usd": 8.9,
     "worst_usd": -5.03,
     "avg_win_usd": 2.53,
-    "avg_loss_usd": -1.21,
+    "avg_loss_usd": -1.2,
     "expectancy_usd": -0.07,
     "profit_factor": 0.92,
     "longest_win_streak": 7,
     "longest_loss_streak": 12,
     "current_streak_type": "loss",
-    "current_streak_count": 2,
-    "avg_hold_hours": 33.3,
-    "median_hold_hours": 14.2
+    "current_streak_count": 3,
+    "avg_hold_hours": 33.1,
+    "median_hold_hours": 14.1
   },
   "by_system": {
     "John": {
-      "n": 118,
+      "n": 119,
       "wins": 28,
-      "wr": 23.7,
-      "pnl": -40.93,
-      "avg": -0.35,
+      "wr": 23.5,
+      "pnl": -40.96,
+      "avg": -0.34,
       "inception": "2026-10-07",
       "days_active": 58,
       "pnl_per_day": -0.71,
       "status": "active",
       "open": 0,
-      "pending": 8
+      "pending": 10
     },
     "Braam": {
       "n": 29,
@@ -46,7 +46,7 @@
       "pnl_per_day": 0.71,
       "status": "active",
       "open": 1,
-      "pending": 5
+      "pending": 7
     },
     "Mong": {
       "n": 0,
@@ -68,13 +68,13 @@
       "name": "John",
       "inception": "2026-10-07",
       "days_active": 58,
-      "closed": 118,
+      "closed": 119,
       "wins": 28,
-      "wr": 23.7,
-      "pnl": -40.93,
+      "wr": 23.5,
+      "pnl": -40.96,
       "pnl_per_day": -0.71,
       "open": 0,
-      "pending": 8
+      "pending": 10
     },
     {
       "name": "Braam",
@@ -86,7 +86,7 @@
       "pnl": 31.04,
       "pnl_per_day": 0.71,
       "open": 1,
-      "pending": 5
+      "pending": 7
     },
     {
       "name": "Mong",
@@ -120,11 +120,11 @@
     },
     {
       "month": "2026-12",
-      "n": 17,
+      "n": 18,
       "wins": 11,
-      "wr": 64.7,
-      "pnl": 39.97,
-      "cumulative_pnl": -9.9
+      "wr": 61.1,
+      "pnl": 39.95,
+      "cumulative_pnl": -9.92
     }
   ],
   "equity_curve": [
@@ -1009,6 +1009,12 @@
       "pnl": -0.66,
       "cumulative": -9.9,
       "won": false
+    },
+    {
+      "iso": "2026-12-03T20:07:41Z",
+      "pnl": -0.02,
+      "cumulative": -9.92,
+      "won": false
     }
   ],
   "benchmark": {
@@ -1603,6 +1609,10 @@
       {
         "iso": "2026-12-03",
         "pct": -8.79
+      },
+      {
+        "iso": "2026-12-03",
+        "pct": -8.811
       }
     ],
     "spx": [
@@ -1780,19 +1790,19 @@
       },
       {
         "iso": "2026-12-03",
-        "pct": -4.183
+        "pct": -4.243
       }
     ],
-    "ours_pct": -8.79,
-    "spx_pct": -4.183,
+    "ours_pct": -8.811,
+    "spx_pct": -4.243,
     "spx_last_close_iso": "2026-12-03"
   },
   "by_direction": {
     "Long": {
-      "n": 99,
+      "n": 100,
       "wins": 18,
-      "wr": 18.2,
-      "pnl": -49.68,
+      "wr": 18.0,
+      "pnl": -49.71,
       "avg": -0.5
     },
     "Short": {
@@ -1812,10 +1822,10 @@
       "avg": 0.68
     },
     "MEDIUM": {
-      "n": 120,
+      "n": 121,
       "wins": 32,
-      "wr": 26.7,
-      "pnl": -33.27,
+      "wr": 26.4,
+      "pnl": -33.29,
       "avg": -0.28
     },
     "VERY HIGH": {
@@ -1851,11 +1861,11 @@
     },
     {
       "coin": "ONDO",
-      "n": 6,
+      "n": 7,
       "wins": 2,
-      "wr": 33.3,
-      "pnl": 6.89,
-      "avg": 1.15
+      "wr": 28.6,
+      "pnl": 6.86,
+      "avg": 0.98
     },
     {
       "coin": "ADA",
@@ -1939,6 +1949,16 @@
     "conviction": "HIGH"
   },
   "recent_closes": [
+    {
+      "trade_id": "ONDOUSDT_20261203_CJ_001",
+      "coin": "ONDO",
+      "direction": "Long",
+      "system": "John",
+      "pnl_usd": -0.02,
+      "won": false,
+      "close_reason": "engine_close",
+      "iso": "2026-12-03T20:07:41+00:00"
+    },
     {
       "trade_id": "HBARUSDT_20261203_CJ_001",
       "coin": "HBAR",
@@ -2028,25 +2048,15 @@
       "won": true,
       "close_reason": "tp1_tp2",
       "iso": "2026-12-03T09:24:12+00:00"
-    },
-    {
-      "trade_id": "ALGOUSDT_20261124_CJ_001",
-      "coin": "ALGO",
-      "direction": "Short",
-      "system": "John",
-      "pnl_usd": -2.06,
-      "won": false,
-      "close_reason": "stopped_out",
-      "iso": "2026-12-03T08:18:34+00:00"
     }
   ],
   "live_positions": {
     "open_count": 1,
     "open_long": 0,
     "open_short": 1,
-    "pending_count": 13,
+    "pending_count": 17,
     "capital_open_usd": 23.52,
-    "capital_pending_usd": 325.11
+    "capital_pending_usd": 425.73
   },
   "macro": {
     "vix": null,
