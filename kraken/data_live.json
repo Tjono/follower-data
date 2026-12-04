@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-04T12:18:36Z",
+  "last_updated_iso": "2026-12-04T12:48:38Z",
   "freshness": {
-    "engine_run_iso": "2026-12-04T12:18:00Z",
+    "engine_run_iso": "2026-12-04T12:48:10Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-04T12:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-04T12:18:36Z",
+    "published_iso": "2026-12-04T12:48:38Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 10.7848,
-    "equity": 515.2397,
-    "available": 413.872,
+    "unrealized_pnl": 11.4436,
+    "equity": 515.9507,
+    "available": 414.583,
     "position_margin": 26.467
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "36s ago",
+      "value": "28s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "41 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$515.24",
+      "value": "$515.95",
       "status": "ok",
       "action": null
     },
@@ -4504,7 +4504,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-04T12:18:36Z",
+    "updated_iso": "2026-12-04T12:48:38Z",
     "trades": [
       {
         "trade_id": "CAKEUSDT_20261203_CJ_001",
