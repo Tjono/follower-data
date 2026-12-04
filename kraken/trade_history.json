@@ -5209,10 +5209,11 @@
         "7b3f60a8-f550-48df-938e-ec44b94b637a",
         "c9d8d0ad-a9db-43a2-8faf-787fa55a0606"
       ],
-      "unrealized_pnl": 2.7400639720254634,
+      "unrealized_pnl": 2.9046761918967015,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "ONDOUSDT_20261203_CB_001": {
       "position_id": "ONDOUSDT_20261203_CB_001",
@@ -5334,7 +5335,7 @@
       "fill_ids": [
         "b38db850-f8e6-4e21-9437-192c3615167d"
       ],
-      "unrealized_pnl": 0.11012866067999716,
+      "unrealized_pnl": -0.3953940480399982,
       "fee_asset": [
         "usd"
       ],
@@ -5364,10 +5365,11 @@
       "fill_ids": [
         "ce306607-2bc4-44d8-8a92-f1ca887b0502"
       ],
-      "unrealized_pnl": 2.3332395690450096,
+      "unrealized_pnl": 1.7800385470780058,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "NEARUSDT_20261204_CB_001": {
       "position_id": "NEARUSDT_20261204_CB_001",
@@ -5394,10 +5396,11 @@
         "064fbe76-a0a7-4c63-bca2-630e9f83379f",
         "837c1bd7-1fb0-4fc6-b807-2b009a74f2f4"
       ],
-      "unrealized_pnl": -0.41687843712000117,
+      "unrealized_pnl": 0.02775949943999123,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -37368,8 +37371,16 @@
       "unrealized": 4.767111058077309,
       "realized": 7.9536,
       "total": 12.7207
+    },
+    {
+      "ts": "2026-12-04T21:18:30Z",
+      "equity": 521.5934408186934,
+      "available": 419.71985781869336,
+      "unrealized": 4.340018903493339,
+      "realized": 7.9536,
+      "total": 12.2936
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-04T21:05:43Z"
+  "updated": "2026-12-04T21:18:30Z"
 }
