@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 2.2920756804512004,
+      "unrealized_pnl": 2.955798795851902,
       "fee_asset": [
         "usd"
       ],
@@ -5208,7 +5208,7 @@
       "fill_ids": [
         "7b3f60a8-f550-48df-938e-ec44b94b637a"
       ],
-      "unrealized_pnl": 2.4890454343553015,
+      "unrealized_pnl": 2.922206177653182,
       "fee_asset": [
         "usd"
       ],
@@ -5238,7 +5238,7 @@
       "fill_ids": [
         "dacf4879-2e28-4841-afcb-e7559ce29df5"
       ],
-      "unrealized_pnl": 2.5053596752999963,
+      "unrealized_pnl": 3.167841262040001,
       "fee_asset": [
         "usd"
       ],
@@ -9135,6 +9135,33 @@
       "entry_price": 0.13696,
       "resting_at": "2026-12-04T00:08:02Z",
       "braam_trade_id": "ADAUSDT_20261204_CJ_001",
+      "status": "RESTING"
+    },
+    "a360b3aa-b67e-4cf1-80a5-9524dac46ac7": {
+      "order_id": "a360b3aa-b67e-4cf1-80a5-9524dac46ac7",
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "entry_price": 0.13693,
+      "resting_at": "2026-12-04T04:07:44Z",
+      "braam_trade_id": "ADAUSDT_20261204_CJ_002",
+      "status": "RESTING"
+    },
+    "a360b3a7-4649-40fe-af13-030c04479896": {
+      "order_id": "a360b3a7-4649-40fe-af13-030c04479896",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "entry_price": 0.08732,
+      "resting_at": "2026-12-04T04:07:42Z",
+      "braam_trade_id": "ALGOUSDT_20261204_CJ_001",
+      "status": "RESTING"
+    },
+    "a360b3a1-2955-4b8d-bfc9-206ec043b98b": {
+      "order_id": "a360b3a1-2955-4b8d-bfc9-206ec043b98b",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "entry_price": 0.6277,
+      "resting_at": "2026-12-04T04:07:38Z",
+      "braam_trade_id": "SUIUSDT_20261203_CJ_002",
       "status": "RESTING"
     }
   },
@@ -36696,8 +36723,16 @@
       "unrealized": 7.315822645700164,
       "realized": -3.2482,
       "total": 4.0676
+    },
+    {
+      "ts": "2026-12-04T04:08:12Z",
+      "equity": 511.5799658516101,
+      "available": 391.2231288516101,
+      "unrealized": 9.079576901870094,
+      "realized": -3.2482,
+      "total": 5.8314
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-04T03:48:41Z"
+  "updated": "2026-12-04T04:08:12Z"
 }
