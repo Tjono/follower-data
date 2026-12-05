@@ -9469,6 +9469,24 @@
       "resting_at": "2026-12-05T12:08:14Z",
       "braam_trade_id": "BTCUSDT_20261205_CJ_001",
       "status": "RESTING"
+    },
+    "a363b7ff-fc2e-40cf-8e92-a50ba485ac99": {
+      "order_id": "a363b7ff-fc2e-40cf-8e92-a50ba485ac99",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "entry_price": 3.799,
+      "resting_at": "2026-12-05T16:07:20Z",
+      "braam_trade_id": "UNIUSDT_20261205_CJ_001",
+      "status": "RESTING"
+    },
+    "a363b7fc-0930-4a87-b1c2-f339abfe16bc": {
+      "order_id": "a363b7fc-0930-4a87-b1c2-f339abfe16bc",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "entry_price": 43583.0,
+      "resting_at": "2026-12-05T16:07:18Z",
+      "braam_trade_id": "BTCUSDT_20261205_CJ_001",
+      "status": "RESTING"
     }
   },
   "capital_events": {
@@ -37947,8 +37965,16 @@
       "unrealized": 0.0,
       "realized": 10.5952,
       "total": 10.5952
+    },
+    {
+      "ts": "2026-12-05T16:07:38Z",
+      "equity": 516.9926,
+      "available": 426.85387399999996,
+      "unrealized": 0.0,
+      "realized": 10.5952,
+      "total": 10.5952
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T15:48:05Z"
+  "updated": "2026-12-05T16:07:38Z"
 }
