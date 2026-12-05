@@ -5465,7 +5465,7 @@
         "09d42413-4234-4b20-ab2c-4a9442c78e89",
         "0f6cff77-e2df-4001-bd30-c77438cf8331"
       ],
-      "unrealized_pnl": -1.6290431132399945,
+      "unrealized_pnl": -3.147027737759998,
       "fee_asset": [
         "usd"
       ],
@@ -9457,6 +9457,15 @@
       "direction": "Short",
       "entry_price": 45559.0,
       "resting_at": "2026-12-05T04:07:26Z",
+      "braam_trade_id": "BTCUSDT_20261205_CJ_001",
+      "status": "RESTING"
+    },
+    "a363627d-0d78-44d1-a18d-144b330f9d5a": {
+      "order_id": "a363627d-0d78-44d1-a18d-144b330f9d5a",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "entry_price": 44570.0,
+      "resting_at": "2026-12-05T12:08:14Z",
       "braam_trade_id": "BTCUSDT_20261205_CJ_001",
       "status": "RESTING"
     }
@@ -37859,8 +37868,16 @@
       "unrealized": -1.5829101022423724,
       "realized": 16.1119,
       "total": 14.529
+    },
+    {
+      "ts": "2026-12-05T12:08:24Z",
+      "equity": 519.3226290905071,
+      "available": 436.84506309050704,
+      "unrealized": -3.165004922392956,
+      "realized": 16.1119,
+      "total": 12.9469
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T11:18:14Z"
+  "updated": "2026-12-05T12:08:24Z"
 }
