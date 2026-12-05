@@ -5448,28 +5448,29 @@
       "leverage": 3,
       "entry_price": 2.8143,
       "entry_size": 27.0,
-      "exit_size": 0,
+      "exit_size": 27.0,
       "opened_at": "2026-12-05T00:36:56Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-05T12:47:35Z",
+      "close_price": 2.6113,
       "margin_usd": 25.3287,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.0152,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -5.481,
+      "pnl_usd": -5.5167,
+      "tag": "LOSS",
+      "fees_usd": 0.0505,
+      "funding_usd": 0.0148,
       "fill_ids": [
         "09d42413-4234-4b20-ab2c-4a9442c78e89",
-        "0f6cff77-e2df-4001-bd30-c77438cf8331"
+        "0f6cff77-e2df-4001-bd30-c77438cf8331",
+        "60abc4bf-d1fb-410d-a331-27a42a928478"
       ],
       "unrealized_pnl": -3.1810823436599907,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     }
   },
   "orders": {
@@ -15650,6 +15651,20 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "10205119"
+    },
+    "60abc4bf-d1fb-410d-a331-27a42a928478": {
+      "fill_id": "60abc4bf-d1fb-410d-a331-27a42a928478",
+      "symbol": "PF_NEARUSD",
+      "side": "sell",
+      "order_id": "a362716d-c0c7-4bff-b3b2-cec99dd63df3",
+      "cliOrdId": "NEARUSDT_20261205_CJ_001:SL",
+      "size": 27,
+      "price": 2.6113,
+      "fillTime": "2026-12-05T12:47:35.001Z",
+      "fillType": "taker",
+      "realized_pnl": -5.481,
+      "realized_funding": -0.00125587033,
+      "sequence_id": "10221651"
     }
   },
   "snapshots": [
@@ -37884,8 +37899,16 @@
       "unrealized": -3.181562475255267,
       "realized": 16.1119,
       "total": 12.9303
+    },
+    {
+      "ts": "2026-12-05T12:48:28Z",
+      "equity": 516.9926,
+      "available": 434.436044,
+      "unrealized": 0.0,
+      "realized": 10.5952,
+      "total": 10.5952
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T12:18:13Z"
+  "updated": "2026-12-05T12:48:28Z"
 }
