@@ -5471,6 +5471,64 @@
         "usd"
       ],
       "pnl_basis": "net"
+    },
+    "BTCUSDT_20261205_CJ_001": {
+      "position_id": "BTCUSDT_20261205_CJ_001",
+      "braam_trade_id": "BTCUSDT_20261205_CJ_001",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 43583.0,
+      "entry_size": 0.0017,
+      "exit_size": 0,
+      "opened_at": "2026-12-05T17:21:36Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 24.697033,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0148,
+      "funding_usd": null,
+      "fill_ids": [
+        "12ec9c5a-a8d9-4238-9966-6fdb30495f82"
+      ],
+      "unrealized_pnl": -1.584422218175698,
+      "fee_asset": [
+        "usd"
+      ]
+    },
+    "UNIUSDT_20261205_CJ_001": {
+      "position_id": "UNIUSDT_20261205_CJ_001",
+      "braam_trade_id": "UNIUSDT_20261205_CJ_001",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 3.799,
+      "entry_size": 20.4,
+      "exit_size": 0,
+      "opened_at": "2026-12-05T17:39:25Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 25.8332,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0155,
+      "funding_usd": null,
+      "fill_ids": [
+        "aea79078-f265-4a0c-8235-7aa5279b57d2"
+      ],
+      "unrealized_pnl": 0.20279649649199846,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -15683,6 +15741,34 @@
       "realized_pnl": -5.481,
       "realized_funding": -0.00125587033,
       "sequence_id": "10221651"
+    },
+    "aea79078-f265-4a0c-8235-7aa5279b57d2": {
+      "fill_id": "aea79078-f265-4a0c-8235-7aa5279b57d2",
+      "symbol": "PF_UNIUSD",
+      "side": "sell",
+      "order_id": "a363b7ff-fc2e-40cf-8e92-a50ba485ac99",
+      "cliOrdId": "UNIUSDT_20261205_CJ_001",
+      "size": 20.4,
+      "price": 3.799,
+      "fillTime": "2026-12-05T17:39:25.827Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "9972118"
+    },
+    "12ec9c5a-a8d9-4238-9966-6fdb30495f82": {
+      "fill_id": "12ec9c5a-a8d9-4238-9966-6fdb30495f82",
+      "symbol": "PF_XBTUSD",
+      "side": "sell",
+      "order_id": "a363b7fc-0930-4a87-b1c2-f339abfe16bc",
+      "cliOrdId": "BTCUSDT_20261205_CJ_001#1796486837464",
+      "size": 0.0017,
+      "price": 43583,
+      "fillTime": "2026-12-05T17:21:36Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "115088976"
     }
   },
   "snapshots": [
@@ -37989,8 +38075,16 @@
       "unrealized": 0.0,
       "realized": 10.5952,
       "total": 10.5952
+    },
+    {
+      "ts": "2026-12-05T18:07:23Z",
+      "equity": 515.5809331209081,
+      "available": 448.8070159569079,
+      "unrealized": -1.3816668790918771,
+      "realized": 10.5952,
+      "total": 9.2135
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T17:18:16Z"
+  "updated": "2026-12-05T18:07:23Z"
 }
