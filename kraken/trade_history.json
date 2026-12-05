@@ -5465,10 +5465,11 @@
         "09d42413-4234-4b20-ab2c-4a9442c78e89",
         "0f6cff77-e2df-4001-bd30-c77438cf8331"
       ],
-      "unrealized_pnl": -0.558289016729991,
+      "unrealized_pnl": -0.9244319057099908,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -37689,8 +37690,16 @@
       "unrealized": -0.5560911478325572,
       "realized": 16.1119,
       "total": 15.5558
+    },
+    {
+      "ts": "2026-12-05T01:18:26Z",
+      "equity": 521.6727649193872,
+      "available": 439.19489891938724,
+      "unrealized": -0.9248669863228057,
+      "realized": 16.1119,
+      "total": 15.187
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T00:54:26Z"
+  "updated": "2026-12-05T01:18:26Z"
 }
