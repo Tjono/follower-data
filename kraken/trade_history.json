@@ -5496,10 +5496,11 @@
       "fill_ids": [
         "12ec9c5a-a8d9-4238-9966-6fdb30495f82"
       ],
-      "unrealized_pnl": -1.584422218175698,
+      "unrealized_pnl": -0.41128522517432353,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "UNIUSDT_20261205_CJ_001": {
       "position_id": "UNIUSDT_20261205_CJ_001",
@@ -5525,10 +5526,11 @@
       "fill_ids": [
         "aea79078-f265-4a0c-8235-7aa5279b57d2"
       ],
-      "unrealized_pnl": 0.20279649649199846,
+      "unrealized_pnl": 1.1450568339840015,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -38083,8 +38085,16 @@
       "unrealized": -1.3816668790918771,
       "realized": 10.5952,
       "total": 9.2135
+    },
+    {
+      "ts": "2026-12-05T18:18:15Z",
+      "equity": 517.6730976529602,
+      "available": 449.74625589799257,
+      "unrealized": 0.7336692617699442,
+      "realized": 10.5952,
+      "total": 11.3289
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-05T18:07:23Z"
+  "updated": "2026-12-05T18:18:15Z"
 }
