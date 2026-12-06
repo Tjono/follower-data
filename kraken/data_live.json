@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-06T18:08:00Z",
+  "last_updated_iso": "2026-12-06T18:18:26Z",
   "freshness": {
-    "engine_run_iso": "2026-12-06T18:07:37Z",
+    "engine_run_iso": "2026-12-06T18:18:06Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-06T18:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-06T18:08:00Z",
+    "published_iso": "2026-12-06T18:18:26Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 0.7897,
-    "equity": 497.3019,
-    "available": 443.9918,
+    "unrealized_pnl": 1.016,
+    "equity": 497.518,
+    "available": 444.2079,
     "position_margin": 14.8924
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "23s ago",
+      "value": "20s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "60s old",
+      "value": "11 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$497.30",
+      "value": "$497.52",
       "status": "ok",
       "action": null
     },
@@ -4576,7 +4576,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-06T18:08:00Z",
+    "updated_iso": "2026-12-06T18:18:26Z",
     "trades": [
       {
         "trade_id": "XLMUSDT_20261203_CB_001",
