@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-06T12:18:35Z",
+  "last_updated_iso": "2026-12-06T12:48:20Z",
   "freshness": {
-    "engine_run_iso": "2026-12-06T12:18:08Z",
-    "engine_run_note": null,
+    "engine_run_iso": "2026-12-06T12:47:55Z",
+    "engine_run_note": "1 error(s)",
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-06T12:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-06T12:18:35Z",
+    "published_iso": "2026-12-06T12:48:20Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,17 +18,19 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": -8.0994,
-    "equity": 504.5691,
-    "available": 415.8931,
-    "position_margin": 22.935
+    "unrealized_pnl": -0.5086,
+    "equity": 496.0295,
+    "available": 427.5064,
+    "position_margin": 7.2811
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 14,
-    "in_sync": 14,
+    "checked": 11,
+    "in_sync": 11,
     "drifted": [],
-    "reconciling": [],
+    "reconciling": [
+      "BTC"
+    ],
     "detail": []
   },
   "api_keys": [],
@@ -45,15 +47,15 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "27s ago",
-      "status": "ok",
-      "action": null
+      "value": "25s ago - 1 error(s)",
+      "status": "warn",
+      "action": "Last run reported: NAKED BTCUSDT_20261205_CJ_001: BTCUSDT position was OPEN on Kraken with NO stop leg (exposure 0.0017) - stop RESTORED (stop_restored: SL @ 46007.0 for 0.0017)"
     },
     {
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "42 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +71,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (246 records, 11 resting, 3 open, 159 closed)",
+      "value": "OK (246 records, 10 resting, 2 open, 162 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +79,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$504.57",
+      "value": "$496.03",
       "status": "ok",
       "action": null
     },
@@ -85,7 +87,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (11 resting = journal)",
+      "value": "in sync (10 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -93,7 +95,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (3 open)",
+      "value": "all protected (1 open)",
       "status": "ok",
       "action": null
     },
@@ -286,40 +288,6 @@
       "live_filled_ts": "2026-12-05T17:21:36+00:00"
     },
     {
-      "trade_id": "UNIUSDT_20261205_CJ_001",
-      "coin": "UNIUSDT",
-      "direction": "Short",
-      "entry_price": 3.79887625,
-      "sl": 4.02487073,
-      "tp1": 3.518,
-      "tp2": 3.256,
-      "capital_usd": 25.83,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-05",
-      "time_activated_utc": "17:39",
-      "date_opened": "2026-12-05",
-      "time_opened_utc": "16:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 3.799,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": 0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-05T17:39:25.827000+00:00"
-    },
-    {
       "trade_id": "XRPUSDT_20261204_CJ_001",
       "coin": "XRPUSDT",
       "direction": "Short",
@@ -352,40 +320,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
-    },
-    {
-      "trade_id": "DOGEUSDT_20261205_CJ_001",
-      "coin": "DOGEUSDT",
-      "direction": "Short",
-      "entry_price": 0.04566233,
-      "sl": 0.04823828,
-      "tp1": 0.04343,
-      "tp2": 0.04199,
-      "capital_usd": 25.92,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-06",
-      "time_activated_utc": "03:11",
-      "date_opened": "2026-12-05",
-      "time_opened_utc": "20:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.04566,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-06T03:11:20.139000+00:00"
     },
     {
       "trade_id": "NEARUSDT_20261205_CJ_002",
@@ -463,31 +397,31 @@
       "sl": 474.93416695,
       "tp1": 372.3222761,
       "tp2": 335.38191892,
-      "capital_usd": 25.65,
+      "capital_usd": 24.27,
       "leverage": 3,
       "trading_system": "John",
       "track_only": false,
-      "status": "PENDING",
+      "status": "OPEN",
       "price_at_run": null,
-      "date_activated": null,
-      "time_activated_utc": null,
+      "date_activated": "2026-12-06",
+      "time_activated_utc": "12:31",
       "date_opened": "2026-12-06",
       "time_opened_utc": "04:02",
       "conviction": "MEDIUM",
-      "tp1_hit": null,
+      "tp1_hit": false,
       "sl_moved_to_be": null,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
-      "live_executed": null,
-      "live_entry_fill": null,
+      "live_executed": true,
+      "live_entry_fill": 455.07,
       "live_exit_fill": null,
-      "live_entry_slippage_pct": null,
-      "live_fees_usd": null,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0,
       "live_funding_usd": null,
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
-      "live_filled_ts": null
+      "live_filled_ts": "2026-12-06T12:31:51.962000+00:00"
     },
     {
       "trade_id": "HBARUSDT_20261206_CJ_002",
@@ -594,19 +528,6 @@
   ],
   "dry_run_plans": [],
   "recent_signals": [
-    {
-      "trade_id": "BNBUSDT_20261206_CJ_001",
-      "coin": "BNBUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "entry_price": 455.06882577,
-      "tp1": 372.3222761,
-      "sl": 474.93416695,
-      "conviction": "MEDIUM",
-      "track_only": false,
-      "iso": "2026-12-06T04:02:00Z",
-      "rehearsal": false
-    },
     {
       "trade_id": "HBARUSDT_20261206_CJ_002",
       "coin": "HBARUSDT",
@@ -754,6 +675,18 @@
       "tp1_hit": false,
       "iso": "2026-12-06T03:11:20Z",
       "_iso_ms": 1796526680000,
+      "rehearsal": false
+    },
+    {
+      "trade_id": "BNBUSDT_20261206_CJ_001",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "trading_system": "John",
+      "entry_price": 455.06882577,
+      "live_entry_fill": 455.07,
+      "tp1_hit": false,
+      "iso": "2026-12-06T12:31:51Z",
+      "_iso_ms": 1796560311000,
       "rehearsal": false
     }
   ],
@@ -4414,6 +4347,75 @@
       "close_cause": null,
       "margin_usd": 25.9216,
       "leverage": 3
+    },
+    {
+      "trade_id": "DOGEUSDT_20261205_CJ_001",
+      "coin": "DOGEUSDT",
+      "direction": "Short",
+      "status": "STOPPED",
+      "pnl_usd": -4.86,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-06",
+      "time_closed_utc": "12:31",
+      "trading_system": "John",
+      "live_entry_fill": 0.04566,
+      "live_exit_fill": 0.0485,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0155,
+      "live_funding_usd": -0.0117,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-06T12:31:53Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 25.9197,
+      "leverage": 3
+    },
+    {
+      "trade_id": "BTCUSDT_20261205_CJ_001",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "status": "CLOSED",
+      "pnl_usd": -4.6,
+      "close_reason": "manual",
+      "date_closed": "2026-12-06",
+      "time_closed_utc": "12:31",
+      "trading_system": "John",
+      "live_entry_fill": 43583.0,
+      "live_exit_fill": 46265.4117647059,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": 0.0541,
+      "live_funding_usd": 0.0141,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-06T12:31:54Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 24.697,
+      "leverage": 3
+    },
+    {
+      "trade_id": "UNIUSDT_20261205_CJ_001",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "status": "STOPPED",
+      "pnl_usd": -4.72,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-06",
+      "time_closed_utc": "12:33",
+      "trading_system": "John",
+      "live_entry_fill": 3.799,
+      "live_exit_fill": 4.028,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.0566,
+      "live_funding_usd": 0.0092,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-06T12:33:18Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 25.8332,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -4641,15 +4643,15 @@
   ],
   "tp1_hits_open": [],
   "stats": {
-    "realized_pnl_usd": 6.31,
-    "realized_pnl_pct": 0.27,
+    "realized_pnl_usd": -7.88,
+    "realized_pnl_pct": -0.32,
     "peak_capital_usd": 276.03,
     "peak_concurrent": 12,
     "peak_date": "2026-12-02",
-    "deployed_trades": 162,
-    "return_on_peak_pct": 2.28,
-    "win_rate_pct": 32.1,
-    "closed_count": 159,
+    "deployed_trades": 163,
+    "return_on_peak_pct": -2.85,
+    "win_rate_pct": 31.5,
+    "closed_count": 162,
     "per_system": {
       "Braam": {
         "realized_pnl_usd": 65.49,
@@ -4657,42 +4659,94 @@
         "closed_count": 34
       },
       "John": {
-        "realized_pnl_usd": -59.18,
-        "win_rate_pct": 23.2,
-        "closed_count": 125
+        "realized_pnl_usd": -73.37,
+        "win_rate_pct": 22.7,
+        "closed_count": 128
       }
     },
-    "live_trade_count_total": 173,
-    "live_real_count": 173,
+    "live_trade_count_total": 174,
+    "live_real_count": 174,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-06T12:06Z",
-    "checked": 14,
-    "in_parity": 14,
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-06T12:06Z",
-    "checked": 14,
-    "in_parity": 14,
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-06T12:06Z",
-    "checked": 14,
-    "in_parity": 14,
+    "checked": 12,
+    "in_parity": 12,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-06T12:18:35Z",
+    "updated_iso": "2026-12-06T12:48:20Z",
     "trades": [
+      {
+        "trade_id": "UNIUSDT_20261205_CJ_001",
+        "coin": "UNIUSDT",
+        "direction": "Short",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -18.267,
+          "pnl_usd": -4.719,
+          "margin_usd": 25.8332
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "BTCUSDT_20261205_CJ_001",
+        "coin": "BTCUSDT",
+        "direction": "Short",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -18.626,
+          "pnl_usd": -4.6001,
+          "margin_usd": 24.697
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "DOGEUSDT_20261205_CJ_001",
+        "coin": "DOGEUSDT",
+        "direction": "Short",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -18.765,
+          "pnl_usd": -4.8637,
+          "margin_usd": 25.9197
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "BNBUSDT_20261206_CJ_001",
+        "coin": "BNBUSDT",
+        "direction": "Short",
+        "trading_system": "John",
+        "kraken": {
+          "status": "OPEN",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 24.2704
+        },
+        "mexc": null
+      },
       {
         "trade_id": "HBARUSDT_20261206_CJ_003",
         "coin": "HBARUSDT",
@@ -4746,32 +4800,6 @@
         "mexc": null
       },
       {
-        "trade_id": "BNBUSDT_20261206_CJ_001",
-        "coin": "BNBUSDT",
-        "direction": "Short",
-        "trading_system": "John",
-        "kraken": {
-          "status": "RESTING",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 25.65
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "DOGEUSDT_20261205_CJ_001",
-        "coin": "DOGEUSDT",
-        "direction": "Short",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 25.9197
-        },
-        "mexc": null
-      },
-      {
         "trade_id": "ONDOUSDT_20261205_CB_001",
         "coin": "ONDOUSDT",
         "direction": "Short",
@@ -4794,32 +4822,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 25.93
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "UNIUSDT_20261205_CJ_001",
-        "coin": "UNIUSDT",
-        "direction": "Short",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 25.8332
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "BTCUSDT_20261205_CJ_001",
-        "coin": "BTCUSDT",
-        "direction": "Short",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 24.697
         },
         "mexc": null
       },
