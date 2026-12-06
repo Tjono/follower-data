@@ -5496,7 +5496,7 @@
       "fill_ids": [
         "12ec9c5a-a8d9-4238-9966-6fdb30495f82"
       ],
-      "unrealized_pnl": 0.05744265299895996,
+      "unrealized_pnl": -0.8895337469346559,
       "fee_asset": [
         "usd"
       ],
@@ -5526,7 +5526,7 @@
       "fill_ids": [
         "aea79078-f265-4a0c-8235-7aa5279b57d2"
       ],
-      "unrealized_pnl": 0.4581456314759991,
+      "unrealized_pnl": -0.5084069323800017,
       "fee_asset": [
         "usd"
       ],
@@ -5556,11 +5556,44 @@
       "fill_ids": [
         "25e61cd9-6d5b-4640-81dd-d26a7deed415"
       ],
-      "unrealized_pnl": -1.7189147580000057,
+      "unrealized_pnl": -2.1470832701999996,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "DOGEUSDT_20261205_CJ_001": {
+      "position_id": "DOGEUSDT_20261205_CJ_001",
+      "braam_trade_id": "DOGEUSDT_20261205_CJ_001",
+      "coin": "DOGEUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.04566,
+      "entry_size": 1703.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-06T03:10:47Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 25.91966,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0155,
+      "funding_usd": null,
+      "fill_ids": [
+        "f17498f5-379c-4893-a454-f84c83274a23",
+        "1ddb24e5-d975-49d9-8344-3a21623a577e",
+        "2590e8e1-dcbe-4d90-97ba-409f951a30bb",
+        "62569609-c9fd-4c8c-a45e-8a8494501c13",
+        "5e18272a-b868-4f44-b537-95acdd5406ba"
+      ],
+      "unrealized_pnl": 0.327058237869994,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -15860,6 +15893,76 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "2769215"
+    },
+    "5e18272a-b868-4f44-b537-95acdd5406ba": {
+      "fill_id": "5e18272a-b868-4f44-b537-95acdd5406ba",
+      "symbol": "PF_DOGEUSD",
+      "side": "sell",
+      "order_id": "a3640e08-74c0-42e5-aa21-44a49b3a529f",
+      "cliOrdId": "DOGEUSDT_20261205_CJ_001",
+      "size": 1698,
+      "price": 0.04566,
+      "fillTime": "2026-12-06T03:11:20.139Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": -1e-11,
+      "sequence_id": "27574414"
+    },
+    "1ddb24e5-d975-49d9-8344-3a21623a577e": {
+      "fill_id": "1ddb24e5-d975-49d9-8344-3a21623a577e",
+      "symbol": "PF_DOGEUSD",
+      "side": "sell",
+      "order_id": "a3640e08-74c0-42e5-aa21-44a49b3a529f",
+      "cliOrdId": "DOGEUSDT_20261205_CJ_001",
+      "size": 1,
+      "price": 0.04566,
+      "fillTime": "2026-12-06T03:11:20.129Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "27574413"
+    },
+    "2590e8e1-dcbe-4d90-97ba-409f951a30bb": {
+      "fill_id": "2590e8e1-dcbe-4d90-97ba-409f951a30bb",
+      "symbol": "PF_DOGEUSD",
+      "side": "sell",
+      "order_id": "a3640e08-74c0-42e5-aa21-44a49b3a529f",
+      "cliOrdId": "DOGEUSDT_20261205_CJ_001",
+      "size": 1,
+      "price": 0.04566,
+      "fillTime": "2026-12-06T03:11:20.129Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "27574412"
+    },
+    "62569609-c9fd-4c8c-a45e-8a8494501c13": {
+      "fill_id": "62569609-c9fd-4c8c-a45e-8a8494501c13",
+      "symbol": "PF_DOGEUSD",
+      "side": "sell",
+      "order_id": "a3640e08-74c0-42e5-aa21-44a49b3a529f",
+      "cliOrdId": "DOGEUSDT_20261205_CJ_001",
+      "size": 1,
+      "price": 0.04566,
+      "fillTime": "2026-12-06T03:11:20.129Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": -8.41e-09,
+      "sequence_id": "27574411"
+    },
+    "f17498f5-379c-4893-a454-f84c83274a23": {
+      "fill_id": "f17498f5-379c-4893-a454-f84c83274a23",
+      "symbol": "PF_DOGEUSD",
+      "side": "sell",
+      "order_id": "a3640e08-74c0-42e5-aa21-44a49b3a529f",
+      "cliOrdId": "DOGEUSDT_20261205_CJ_001",
+      "size": 2,
+      "price": 0.04566,
+      "fillTime": "2026-12-06T03:10:47.914Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "27574397"
     }
   },
   "snapshots": [
@@ -38310,8 +38413,16 @@
       "unrealized": -1.1956803277176373,
       "realized": 10.5952,
       "total": 9.3995
+    },
+    {
+      "ts": "2026-12-06T03:18:29Z",
+      "equity": 513.6987903590565,
+      "available": 437.8756024700108,
+      "unrealized": -3.218674843523504,
+      "realized": 10.5952,
+      "total": 7.3765
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-06T02:18:28Z"
+  "updated": "2026-12-06T03:18:29Z"
 }
