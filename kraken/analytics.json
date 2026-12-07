@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T23:18:29+00:00",
+  "generated_at_utc": "2026-12-07T00:07:51+00:00",
   "venue": "Kraken",
   "all_time": {
     "total_trades": 162,
@@ -29,11 +29,11 @@
       "pnl": -73.37,
       "avg": -0.57,
       "inception": "2026-10-07",
-      "days_active": 61,
-      "pnl_per_day": -1.2,
+      "days_active": 62,
+      "pnl_per_day": -1.18,
       "status": "active",
       "open": 1,
-      "pending": 6
+      "pending": 7
     },
     "Braam": {
       "n": 34,
@@ -42,11 +42,11 @@
       "pnl": 65.49,
       "avg": 1.93,
       "inception": "2026-10-21",
-      "days_active": 47,
-      "pnl_per_day": 1.39,
+      "days_active": 48,
+      "pnl_per_day": 1.36,
       "status": "active",
       "open": 1,
-      "pending": 2
+      "pending": 4
     },
     "Mong": {
       "n": 0,
@@ -67,26 +67,26 @@
     {
       "name": "John",
       "inception": "2026-10-07",
-      "days_active": 61,
+      "days_active": 62,
       "closed": 128,
       "wins": 29,
       "wr": 22.7,
       "pnl": -73.37,
-      "pnl_per_day": -1.2,
+      "pnl_per_day": -1.18,
       "open": 1,
-      "pending": 6
+      "pending": 7
     },
     {
       "name": "Braam",
       "inception": "2026-10-21",
-      "days_active": 47,
+      "days_active": 48,
       "closed": 34,
       "wins": 22,
       "wr": 64.7,
       "pnl": 65.49,
-      "pnl_per_day": 1.39,
+      "pnl_per_day": 1.36,
       "open": 1,
-      "pending": 2
+      "pending": 4
     },
     {
       "name": "Mong",
@@ -2198,9 +2198,9 @@
     "open_count": 2,
     "open_long": 0,
     "open_short": 2,
-    "pending_count": 8,
+    "pending_count": 11,
     "capital_open_usd": 49.64,
-    "capital_pending_usd": 205.04
+    "capital_pending_usd": 279.59
   },
   "macro": {
     "vix": null,

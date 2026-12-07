@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -0.4979308299184049,
+      "unrealized_pnl": -0.613026510624004,
       "fee_asset": [
         "usd"
       ],
@@ -5660,7 +5660,7 @@
         "d751f0c8-743c-4e6d-a13e-cbd1422112be",
         "a2dae0e3-1104-4237-8e4a-4b6ef536062e"
       ],
-      "unrealized_pnl": 1.556875524999996,
+      "unrealized_pnl": 1.1679597687499956,
       "fee_asset": [
         "usd"
       ],
@@ -9797,6 +9797,33 @@
       "entry_price": 0.04827,
       "resting_at": "2026-12-06T20:07:22Z",
       "braam_trade_id": "HBARUSDT_20261206_CJ_002",
+      "status": "RESTING"
+    },
+    "a36666b2-5be3-4e4c-b704-73200485f6e3": {
+      "order_id": "a36666b2-5be3-4e4c-b704-73200485f6e3",
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "entry_price": 1.0921,
+      "resting_at": "2026-12-07T00:07:29Z",
+      "braam_trade_id": "RENDERUSDT_20261207_CB_001",
+      "status": "RESTING"
+    },
+    "a36666ae-ed0b-4c22-aca4-2a763a039736": {
+      "order_id": "a36666ae-ed0b-4c22-aca4-2a763a039736",
+      "coin": "LINKUSDT",
+      "direction": "Short",
+      "entry_price": 7.769,
+      "resting_at": "2026-12-07T00:07:27Z",
+      "braam_trade_id": "LINKUSDT_20261207_CB_001",
+      "status": "RESTING"
+    },
+    "a36666ad-040b-42b5-a572-fccc8feef710": {
+      "order_id": "a36666ad-040b-42b5-a572-fccc8feef710",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3544,
+      "resting_at": "2026-12-07T00:07:26Z",
+      "braam_trade_id": "APTUSDT_20261207_CJ_001",
       "status": "RESTING"
     }
   },
@@ -39038,8 +39065,16 @@
       "unrealized": 1.0619203883667427,
       "realized": -7.8765,
       "total": -6.8146
+    },
+    {
+      "ts": "2026-12-07T00:07:50Z",
+      "equity": 496.85187632509013,
+      "available": 413.8661103250902,
+      "unrealized": 0.5546763250901836,
+      "realized": -7.8765,
+      "total": -7.3218
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-06T23:18:27Z"
+  "updated": "2026-12-07T00:07:50Z"
 }
