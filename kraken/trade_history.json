@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -1.3787436875232015,
+      "unrealized_pnl": -1.3947347426992018,
       "fee_asset": [
         "usd"
       ],
@@ -5660,11 +5660,40 @@
         "d751f0c8-743c-4e6d-a13e-cbd1422112be",
         "a2dae0e3-1104-4237-8e4a-4b6ef536062e"
       ],
-      "unrealized_pnl": 1.2545438749999964,
+      "unrealized_pnl": 1.8493657437499995,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "RENDERUSDT_20261207_CB_001": {
+      "position_id": "RENDERUSDT_20261207_CB_001",
+      "braam_trade_id": "RENDERUSDT_20261207_CB_001",
+      "coin": "RENDERUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 1.0921,
+      "entry_size": 68.2,
+      "exit_size": 0,
+      "opened_at": "2026-12-07T06:40:05Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 24.827073,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0149,
+      "funding_usd": null,
+      "fill_ids": [
+        "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
+      ],
+      "unrealized_pnl": 0.16219829839400188,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -16313,6 +16342,20 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "4168192"
+    },
+    "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd": {
+      "fill_id": "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd",
+      "symbol": "PF_RENDERUSD",
+      "side": "sell",
+      "order_id": "a36666b2-5be3-4e4c-b704-73200485f6e3",
+      "cliOrdId": "RENDERUSDT_20261207_CB_001",
+      "size": 68.2,
+      "price": 1.0921,
+      "fillTime": "2026-12-07T06:40:05.083Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "1562610"
     }
   },
   "snapshots": [
@@ -39187,8 +39230,16 @@
       "unrealized": -0.12700595630985823,
       "realized": -7.8765,
       "total": -8.0035
+    },
+    {
+      "ts": "2026-12-07T07:00:31Z",
+      "equity": 496.90550633384373,
+      "available": 421.3727723338437,
+      "unrealized": 0.571240819504917,
+      "realized": -7.8765,
+      "total": -7.3053
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-07T06:18:43Z"
+  "updated": "2026-12-07T07:00:31Z"
 }
