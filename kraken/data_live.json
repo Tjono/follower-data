@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-07T22:18:52Z",
+  "last_updated_iso": "2026-12-07T23:18:33Z",
   "freshness": {
-    "engine_run_iso": "2026-12-07T22:18:13Z",
+    "engine_run_iso": "2026-12-07T23:18:05Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-07T22:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-07T22:18:52Z",
+    "published_iso": "2026-12-07T23:18:33Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 2.8046,
-    "equity": 498.3092,
-    "available": 422.9127,
+    "unrealized_pnl": 2.3567,
+    "equity": 497.7465,
+    "available": 422.3501,
     "position_margin": 37.515
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "39s ago",
+      "value": "28s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "72 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$498.31",
+      "value": "$497.75",
       "status": "ok",
       "action": null
     },
@@ -4767,7 +4767,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-07T22:18:52Z",
+    "updated_iso": "2026-12-07T23:18:33Z",
     "trades": [
       {
         "trade_id": "HBARUSDT_20261206_CJ_002",
