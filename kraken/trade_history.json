@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -0.8129560287056029,
+      "unrealized_pnl": -0.6601813279167982,
       "fee_asset": [
         "usd"
       ],
@@ -5660,7 +5660,7 @@
         "d751f0c8-743c-4e6d-a13e-cbd1422112be",
         "a2dae0e3-1104-4237-8e4a-4b6ef536062e"
       ],
-      "unrealized_pnl": 1.7111965437500032,
+      "unrealized_pnl": 1.638339100000002,
       "fee_asset": [
         "usd"
       ],
@@ -9824,6 +9824,24 @@
       "entry_price": 0.3544,
       "resting_at": "2026-12-07T00:07:26Z",
       "braam_trade_id": "APTUSDT_20261207_CJ_001",
+      "status": "RESTING"
+    },
+    "a366bc6c-77c0-480a-9726-22be86b8ce5a": {
+      "order_id": "a366bc6c-77c0-480a-9726-22be86b8ce5a",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.04836,
+      "resting_at": "2026-12-07T04:07:12Z",
+      "braam_trade_id": "DOGEUSDT_20261207_CJ_001",
+      "status": "RESTING"
+    },
+    "a366bc6a-89df-41c5-baee-ff0b201ed2e5": {
+      "order_id": "a366bc6a-89df-41c5-baee-ff0b201ed2e5",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3543,
+      "resting_at": "2026-12-07T04:07:10Z",
+      "braam_trade_id": "APTUSDT_20261207_CJ_002",
       "status": "RESTING"
     }
   },
@@ -39129,8 +39147,16 @@
       "unrealized": 0.8937976135007055,
       "realized": -7.8765,
       "total": -6.9827
+    },
+    {
+      "ts": "2026-12-07T04:07:35Z",
+      "equity": 497.245911753849,
+      "available": 406.798050753849,
+      "unrealized": 0.9774508538489961,
+      "realized": -7.8765,
+      "total": -6.899
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-07T03:48:14Z"
+  "updated": "2026-12-07T04:07:35Z"
 }
