@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.2259226153455984,
+      "unrealized_pnl": 0.17010816854080077,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 0.3414737867640028,
+      "unrealized_pnl": 0.7210631758880072,
       "fee_asset": [
         "usd"
       ],
@@ -5721,7 +5721,7 @@
       "fill_ids": [
         "a4f44a98-898a-4ec8-a70f-555d760c6cf9"
       ],
-      "unrealized_pnl": 0.820850862720004,
+      "unrealized_pnl": 0.8796695145600033,
       "fee_asset": [
         "usd"
       ],
@@ -5752,7 +5752,7 @@
         "1643580a-c001-460c-a15a-86f438767a98",
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8"
       ],
-      "unrealized_pnl": 0.6376219326400001,
+      "unrealized_pnl": 0.7350241287199974,
       "fee_asset": [
         "usd"
       ],
@@ -9970,6 +9970,33 @@
       "entry_price": 0.3442,
       "resting_at": "2026-12-07T12:07:22Z",
       "braam_trade_id": "APTUSDT_20261207_CJ_004",
+      "status": "RESTING"
+    },
+    "a367be14-a428-4364-b5f5-b61350eafdc8": {
+      "order_id": "a367be14-a428-4364-b5f5-b61350eafdc8",
+      "coin": "XLMUSDT",
+      "direction": "Long",
+      "entry_price": 0.1172,
+      "resting_at": "2026-12-07T16:07:39Z",
+      "braam_trade_id": "XLMUSDT_20261207_CJ_002",
+      "status": "RESTING"
+    },
+    "a367be11-3125-4d38-b889-6c901d6a649e": {
+      "order_id": "a367be11-3125-4d38-b889-6c901d6a649e",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.04835,
+      "resting_at": "2026-12-07T16:07:37Z",
+      "braam_trade_id": "DOGEUSDT_20261207_CJ_002",
+      "status": "RESTING"
+    },
+    "a367be0f-4e4c-4359-8ffc-bb288def3623": {
+      "order_id": "a367be0f-4e4c-4359-8ffc-bb288def3623",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3442,
+      "resting_at": "2026-12-07T16:07:36Z",
+      "braam_trade_id": "APTUSDT_20261207_CJ_005",
       "status": "RESTING"
     }
   },
@@ -39537,8 +39564,16 @@
       "unrealized": 2.026532353686452,
       "realized": -10.5381,
       "total": -8.5116
+    },
+    {
+      "ts": "2026-12-07T16:08:07Z",
+      "equity": 497.9103709700177,
+      "available": 407.5923089700177,
+      "unrealized": 2.505494145905729,
+      "realized": -10.5381,
+      "total": -8.0326
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-07T15:48:21Z"
+  "updated": "2026-12-07T16:08:07Z"
 }
