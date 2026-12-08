@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-08T14:07:40Z",
+  "last_updated_iso": "2026-12-08T14:18:38Z",
   "freshness": {
-    "engine_run_iso": "2026-12-08T14:07:12Z",
+    "engine_run_iso": "2026-12-08T14:18:09Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-08T14:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-08T14:07:40Z",
+    "published_iso": "2026-12-08T14:18:38Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 0.2839,
-    "equity": 495.991,
-    "available": 420.8492,
+    "unrealized_pnl": 0.4111,
+    "equity": 496.3681,
+    "available": 421.2263,
     "position_margin": 37.2507
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "28s ago",
+      "value": "29s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$495.99",
+      "value": "$496.37",
       "status": "ok",
       "action": null
     },
@@ -4410,20 +4410,6 @@
   ],
   "recent_cancels": [
     {
-      "coin": "ALGOUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: Stale 26.0h \u2265 24h grace: Price $0.1224 is 29.0",
-      "iso": "2026-12-06T14:07:52Z"
-    },
-    {
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and APTUSDT has 8",
-      "iso": "2026-12-06T14:07:52Z"
-    },
-    {
       "coin": "APTUSDT",
       "direction": "Long",
       "trading_system": "John",
@@ -4753,7 +4739,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-08T14:07:40Z",
+    "updated_iso": "2026-12-08T14:18:38Z",
     "trades": [
       {
         "trade_id": "XRPUSDT_20261204_CJ_001",
