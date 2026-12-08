@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.6636187186959979,
+      "unrealized_pnl": 0.8992467019216019,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -1.245740883551997,
+      "unrealized_pnl": -0.8491927808099985,
       "fee_asset": [
         "usd"
       ],
@@ -5722,7 +5722,7 @@
         "a4f44a98-898a-4ec8-a70f-555d760c6cf9",
         "60e903f6-24f2-4232-a205-8d768026a07f"
       ],
-      "unrealized_pnl": 0.1327984671900002,
+      "unrealized_pnl": 0.1348324515800009,
       "fee_asset": [
         "usd"
       ],
@@ -5753,7 +5753,7 @@
         "1643580a-c001-460c-a15a-86f438767a98",
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8"
       ],
-      "unrealized_pnl": 0.8247366467199964,
+      "unrealized_pnl": 0.7302012121599954,
       "fee_asset": [
         "usd"
       ],
@@ -5783,7 +5783,7 @@
       "fill_ids": [
         "3f2d487e-f717-470a-898d-686baac57d30"
       ],
-      "unrealized_pnl": 0.41607788087000286,
+      "unrealized_pnl": 0.423431739650002,
       "fee_asset": [
         "usd"
       ],
@@ -5813,7 +5813,7 @@
       "fill_ids": [
         "5251bb67-3aea-4fce-820a-522cbc84f095"
       ],
-      "unrealized_pnl": 1.7294801704699982,
+      "unrealized_pnl": 0.2538270991900001,
       "fee_asset": [
         "usd"
       ],
@@ -10139,6 +10139,15 @@
       "entry_price": 0.3545,
       "resting_at": "2026-12-08T08:07:15Z",
       "braam_trade_id": "APTUSDT_20261208_CJ_002",
+      "status": "RESTING"
+    },
+    "a3696b20-c081-44c9-89f8-8d043e2cc0ac": {
+      "order_id": "a3696b20-c081-44c9-89f8-8d043e2cc0ac",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3544,
+      "resting_at": "2026-12-08T12:07:22Z",
+      "braam_trade_id": "APTUSDT_20261208_CJ_003",
       "status": "RESTING"
     }
   },
@@ -40044,8 +40053,16 @@
       "unrealized": 2.520555576057755,
       "realized": -10.5381,
       "total": -8.0175
+    },
+    {
+      "ts": "2026-12-08T12:07:59Z",
+      "equity": 496.8523151019133,
+      "available": 412.7258911019133,
+      "unrealized": 1.5928906426748923,
+      "realized": -10.5381,
+      "total": -8.9452
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-08T11:18:33Z"
+  "updated": "2026-12-08T12:07:59Z"
 }
