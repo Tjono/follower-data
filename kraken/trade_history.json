@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.6831878099999995,
+      "unrealized_pnl": 1.1218160993584025,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -1.0894835178479938,
+      "unrealized_pnl": -0.6281045339799894,
       "fee_asset": [
         "usd"
       ],
@@ -5705,28 +5705,29 @@
       "leverage": 3,
       "entry_price": 0.8061,
       "entry_size": 96.0,
-      "exit_size": 77.0,
+      "exit_size": 96.0,
       "opened_at": "2026-12-07T08:36:28Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-08T12:18:47Z",
+      "close_price": 0.7941489583,
       "margin_usd": 25.7952,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_breakeven",
+      "close_fills": 2,
       "pnl_gross_usd": 1.1473,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.046,
-      "funding_usd": null,
+      "pnl_usd": 1.0563,
+      "tag": "WIN",
+      "fees_usd": 0.0537,
+      "funding_usd": -0.0373,
       "fill_ids": [
         "a4f44a98-898a-4ec8-a70f-555d760c6cf9",
-        "60e903f6-24f2-4232-a205-8d768026a07f"
+        "60e903f6-24f2-4232-a205-8d768026a07f",
+        "7004789a-c0fa-496e-863e-75aaffc17e38"
       ],
       "unrealized_pnl": 0.03151455140000159,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "CAKEUSDT_20261206_CJ_001": {
       "position_id": "CAKEUSDT_20261206_CJ_001",
@@ -5753,7 +5754,7 @@
         "1643580a-c001-460c-a15a-86f438767a98",
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8"
       ],
-      "unrealized_pnl": 1.0773338206399892,
+      "unrealized_pnl": 0.4014377292800013,
       "fee_asset": [
         "usd"
       ],
@@ -5783,7 +5784,7 @@
       "fill_ids": [
         "3f2d487e-f717-470a-898d-686baac57d30"
       ],
-      "unrealized_pnl": 1.026071867710007,
+      "unrealized_pnl": 0.7683073969800016,
       "fee_asset": [
         "usd"
       ],
@@ -5813,7 +5814,7 @@
       "fill_ids": [
         "5251bb67-3aea-4fce-820a-522cbc84f095"
       ],
-      "unrealized_pnl": 0.882820679320001,
+      "unrealized_pnl": -0.37513957009999843,
       "fee_asset": [
         "usd"
       ],
@@ -16731,6 +16732,20 @@
       "realized_pnl": 1.1473,
       "realized_funding": -0.00031215458,
       "sequence_id": "41078178"
+    },
+    "7004789a-c0fa-496e-863e-75aaffc17e38": {
+      "fill_id": "7004789a-c0fa-496e-863e-75aaffc17e38",
+      "symbol": "PF_XRPUSD",
+      "side": "buy",
+      "order_id": "a3691a6e-ac5e-4887-b7a3-def10bc1cc66",
+      "cliOrdId": "XRPUSDT_20261204_CJ_001:SL2",
+      "size": 19,
+      "price": 0.8061,
+      "fillTime": "2026-12-08T12:18:47Z",
+      "fillType": "taker",
+      "realized_pnl": 0,
+      "realized_funding": 5.536578e-05,
+      "sequence_id": "41088724"
     }
   },
   "snapshots": [
@@ -40069,8 +40084,16 @@
       "unrealized": 2.5947717626138687,
       "realized": -10.5381,
       "total": -7.9433
+    },
+    {
+      "ts": "2026-12-08T12:48:17Z",
+      "equity": 496.6033052161137,
+      "available": 414.0084712161137,
+      "unrealized": 1.2914803423737315,
+      "realized": -9.4817,
+      "total": -8.1902
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-08T12:18:35Z"
+  "updated": "2026-12-08T12:48:17Z"
 }
