@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-09T06:18:43Z",
+  "last_updated_iso": "2026-12-09T06:58:19Z",
   "freshness": {
-    "engine_run_iso": "2026-12-09T06:18:10Z",
+    "engine_run_iso": "2026-12-09T06:57:50Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-09T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-09T06:18:43Z",
+    "published_iso": "2026-12-09T06:58:19Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 0.5551,
-    "equity": 490.3787,
-    "available": 400.6461,
+    "unrealized_pnl": 0.6322,
+    "equity": 489.9887,
+    "available": 400.2561,
     "position_margin": 37.1855
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "33s ago",
+      "value": "29s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "52 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$490.38",
+      "value": "$489.99",
       "status": "ok",
       "action": null
     },
@@ -643,18 +643,6 @@
     }
   ],
   "recent_opens": [
-    {
-      "trade_id": "RENDERUSDT_20261207_CB_001",
-      "coin": "RENDERUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 1.09214908,
-      "live_entry_fill": 1.0921,
-      "tp1_hit": false,
-      "iso": "2026-12-07T06:40:05Z",
-      "_iso_ms": 1796625605000,
-      "rehearsal": false
-    },
     {
       "trade_id": "XRPUSDT_20261204_CJ_001",
       "coin": "XRPUSDT",
@@ -4830,7 +4818,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-09T06:18:43Z",
+    "updated_iso": "2026-12-09T06:58:19Z",
     "trades": [
       {
         "trade_id": "APTUSDT_20261209_CJ_001",
