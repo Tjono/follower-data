@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -1.1630691231087986,
+      "unrealized_pnl": -1.5459479889584054,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -0.8570374264759891,
+      "unrealized_pnl": -1.0000022220759979,
       "fee_asset": [
         "usd"
       ],
@@ -5755,10 +5755,11 @@
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8",
         "0b093537-f588-44b5-acba-2275410fb7ba"
       ],
-      "unrealized_pnl": 0.3634758397600022,
+      "unrealized_pnl": -0.016811229599998256,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     },
     "HBARUSDT_20261206_CJ_002": {
       "position_id": "HBARUSDT_20261206_CJ_002",
@@ -5906,10 +5907,11 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 0.24933571422140147,
+      "unrealized_pnl": 0.23393522510030124,
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -40754,8 +40756,16 @@
       "unrealized": -1.410315918251135,
       "realized": -22.879,
       "total": -24.2893
+    },
+    {
+      "ts": "2026-12-09T15:48:55Z",
+      "equity": 482.77092970105133,
+      "available": 401.86769870105127,
+      "unrealized": -2.3367085255243754,
+      "realized": -22.879,
+      "total": -25.2157
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-09T15:18:46Z"
+  "updated": "2026-12-09T15:48:55Z"
 }
