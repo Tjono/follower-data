@@ -3,8 +3,8 @@
   "symbol": "^GSPC",
   "source": "Yahoo chart ^GSPC, interval 1d (stdlib fetch)",
   "start": "2026-04-01",
-  "end": "2026-12-08",
-  "fetched_utc": "2026-12-09T14:18:26Z",
+  "end": "2026-12-09",
+  "fetched_utc": "2026-12-09T15:18:48Z",
   "venue": "Kraken",
   "closes": [
     {
@@ -702,6 +702,10 @@
     {
       "iso": "2026-12-08",
       "close": 7257.0801
+    },
+    {
+      "iso": "2026-12-09",
+      "close": 7269.4502
     }
   ]
 }
