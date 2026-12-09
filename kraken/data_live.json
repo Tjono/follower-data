@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-09T20:18:30Z",
+  "last_updated_iso": "2026-12-09T21:18:59Z",
   "freshness": {
-    "engine_run_iso": "2026-12-09T20:18:00Z",
+    "engine_run_iso": "2026-12-09T21:18:20Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-09T20:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-09T20:18:30Z",
+    "published_iso": "2026-12-09T21:18:59Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 4.7207,
-    "equity": 489.0853,
-    "available": 400.9075,
+    "unrealized_pnl": 1.212,
+    "equity": 486.6194,
+    "available": 398.4417,
     "position_margin": 28.0152
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "30s ago",
+      "value": "39s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "71 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$489.09",
+      "value": "$486.62",
       "status": "ok",
       "action": null
     },
@@ -4849,7 +4849,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-09T20:18:30Z",
+    "updated_iso": "2026-12-09T21:18:59Z",
     "trades": [
       {
         "trade_id": "APTUSDT_20261209_CJ_003",
