@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.5997918386303991,
+      "unrealized_pnl": 0.6116446283872028,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -2.0670747623019983,
+      "unrealized_pnl": -2.2370796930459957,
       "fee_asset": [
         "usd"
       ],
@@ -5755,7 +5755,7 @@
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8",
         "0b093537-f588-44b5-acba-2275410fb7ba"
       ],
-      "unrealized_pnl": 0.7690723427200012,
+      "unrealized_pnl": 0.8507886301200029,
       "fee_asset": [
         "usd"
       ],
@@ -5907,7 +5907,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 1.6090702155658034,
+      "unrealized_pnl": 1.3777835412288009,
       "fee_asset": [
         "usd"
       ],
@@ -10332,6 +10332,24 @@
       "entry_price": 0.3446,
       "resting_at": "2026-12-09T20:07:42Z",
       "braam_trade_id": "APTUSDT_20261209_CJ_003",
+      "status": "RESTING"
+    },
+    "a36cc565-74c9-41ae-9f1f-b503c4fdceee": {
+      "order_id": "a36cc565-74c9-41ae-9f1f-b503c4fdceee",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.04742,
+      "resting_at": "2026-12-10T04:07:15Z",
+      "braam_trade_id": "DOGEUSDT_20261210_CJ_001",
+      "status": "RESTING"
+    },
+    "a36cc561-7d75-452f-ae1c-41d10ec99230": {
+      "order_id": "a36cc561-7d75-452f-ae1c-41d10ec99230",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.04731,
+      "resting_at": "2026-12-10T04:07:12Z",
+      "braam_trade_id": "HBARUSDT_20261209_CJ_001",
       "status": "RESTING"
     }
   },
@@ -40941,8 +40959,16 @@
       "unrealized": 0.9120973597387361,
       "realized": -22.879,
       "total": -21.9669
+    },
+    {
+      "ts": "2026-12-10T04:07:44Z",
+      "equity": 485.64354192386867,
+      "available": 404.7403109238687,
+      "unrealized": 0.6025590305586926,
+      "realized": -22.879,
+      "total": -22.2764
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-10T03:52:50Z"
+  "updated": "2026-12-10T04:07:44Z"
 }
