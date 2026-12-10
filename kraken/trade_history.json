@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.8625586486463999,
+      "unrealized_pnl": 1.9538614518960002,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -0.5547095715259953,
+      "unrealized_pnl": -0.33897035913400025,
       "fee_asset": [
         "usd"
       ],
@@ -5755,7 +5755,7 @@
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8",
         "0b093537-f588-44b5-acba-2275410fb7ba"
       ],
-      "unrealized_pnl": 1.2695832534000013,
+      "unrealized_pnl": 1.2966157415200028,
       "fee_asset": [
         "usd"
       ],
@@ -5907,11 +5907,41 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 2.7235481922800973,
+      "unrealized_pnl": 2.857118316067904,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "LTCUSDT_20261210_CB_001": {
+      "position_id": "LTCUSDT_20261210_CB_001",
+      "braam_trade_id": "LTCUSDT_20261210_CB_001",
+      "coin": "LTCUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 35.57,
+      "entry_size": 2.05,
+      "exit_size": 0,
+      "opened_at": "2026-12-10T16:08:00Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 24.306167,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0365,
+      "funding_usd": null,
+      "fill_ids": [
+        "8c825d5e-b7c0-4b21-b0ee-cfec8d5bb6b5",
+        "b89e5c7f-d620-4442-bbfc-fee75e00aedd"
+      ],
+      "unrealized_pnl": 0.030694750654999933,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -10368,6 +10398,42 @@
       "entry_price": 0.04742,
       "resting_at": "2026-12-10T12:07:05Z",
       "braam_trade_id": "DOGEUSDT_20261210_CJ_002",
+      "status": "RESTING"
+    },
+    "a36dc72b-ad92-41c2-ae77-45480d2d927f": {
+      "order_id": "a36dc72b-ad92-41c2-ae77-45480d2d927f",
+      "coin": "SOLUSDT",
+      "direction": "Short",
+      "entry_price": 60.62,
+      "resting_at": "2026-12-10T16:08:02Z",
+      "braam_trade_id": "SOLUSDT_20261210_CB_001",
+      "status": "RESTING"
+    },
+    "a36dc725-43d6-4184-bc10-de2a62a5e9e6": {
+      "order_id": "a36dc725-43d6-4184-bc10-de2a62a5e9e6",
+      "coin": "BNBUSDT",
+      "direction": "Long",
+      "entry_price": 435.24,
+      "resting_at": "2026-12-10T16:07:58Z",
+      "braam_trade_id": "BNBUSDT_20261210_CJ_001",
+      "status": "RESTING"
+    },
+    "a36dc719-b0a9-432b-82d7-d35060351eea": {
+      "order_id": "a36dc719-b0a9-432b-82d7-d35060351eea",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.04637,
+      "resting_at": "2026-12-10T16:07:51Z",
+      "braam_trade_id": "HBARUSDT_20261209_CJ_001",
+      "status": "RESTING"
+    },
+    "a36dc70b-76f1-4f1b-bb63-3122bc9625a9": {
+      "order_id": "a36dc70b-76f1-4f1b-bb63-3122bc9625a9",
+      "coin": "DOGEUSDT",
+      "direction": "Short",
+      "entry_price": 0.05032,
+      "resting_at": "2026-12-10T16:07:41Z",
+      "braam_trade_id": "DOGEUSDT_20261208_CJ_001",
       "status": "RESTING"
     }
   },
@@ -17063,6 +17129,34 @@
       "realized_pnl": -3.3746,
       "realized_funding": -3.739441e-05,
       "sequence_id": "41113646"
+    },
+    "b89e5c7f-d620-4442-bbfc-fee75e00aedd": {
+      "fill_id": "b89e5c7f-d620-4442-bbfc-fee75e00aedd",
+      "symbol": "PF_LTCUSD",
+      "side": "sell",
+      "order_id": "a36dc727-fd1b-4e67-8188-034e599733ad",
+      "cliOrdId": "LTCUSDT_20261210_CB_001",
+      "size": 0.65,
+      "price": 35.57,
+      "fillTime": "2026-12-10T16:08:00.494Z",
+      "fillType": "taker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "11711736"
+    },
+    "8c825d5e-b7c0-4b21-b0ee-cfec8d5bb6b5": {
+      "fill_id": "8c825d5e-b7c0-4b21-b0ee-cfec8d5bb6b5",
+      "symbol": "PF_LTCUSD",
+      "side": "sell",
+      "order_id": "a36dc727-fd1b-4e67-8188-034e599733ad",
+      "cliOrdId": "LTCUSDT_20261210_CB_001",
+      "size": 1.4,
+      "price": 35.57,
+      "fillTime": "2026-12-10T16:08:00.494Z",
+      "fillType": "taker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "11711735"
     }
   },
   "snapshots": [
@@ -41153,8 +41247,16 @@
       "unrealized": 5.294900662716277,
       "realized": -22.879,
       "total": -17.5841
+    },
+    {
+      "ts": "2026-12-10T16:08:40Z",
+      "equity": 486.91358292541435,
+      "available": 391.4461879254144,
+      "unrealized": 5.764689251927931,
+      "realized": -22.879,
+      "total": -17.1143
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-10T15:50:32Z"
+  "updated": "2026-12-10T16:08:40Z"
 }
