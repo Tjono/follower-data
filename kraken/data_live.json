@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-10T12:07:36Z",
+  "last_updated_iso": "2026-12-10T12:18:27Z",
   "freshness": {
-    "engine_run_iso": "2026-12-10T12:06:54Z",
+    "engine_run_iso": "2026-12-10T12:17:57Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-10T12:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-10T12:07:36Z",
+    "published_iso": "2026-12-10T12:18:27Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 2.4598,
-    "equity": 486.7167,
-    "available": 405.8135,
+    "unrealized_pnl": 2.3425,
+    "equity": 486.8481,
+    "available": 405.9449,
     "position_margin": 28.0152
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "42s ago",
+      "value": "30s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$486.72",
+      "value": "$486.85",
       "status": "ok",
       "action": null
     },
@@ -4791,7 +4791,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-10T12:07:36Z",
+    "updated_iso": "2026-12-10T12:18:27Z",
     "trades": [
       {
         "trade_id": "DOGEUSDT_20261210_CJ_002",
