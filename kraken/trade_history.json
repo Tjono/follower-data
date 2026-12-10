@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.8598902793456,
+      "unrealized_pnl": 0.8090803864000009,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": -2.9287073697419883,
+      "unrealized_pnl": -2.8470282433119967,
       "fee_asset": [
         "usd"
       ],
@@ -5755,7 +5755,7 @@
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8",
         "0b093537-f588-44b5-acba-2275410fb7ba"
       ],
-      "unrealized_pnl": 0.8242498844800057,
+      "unrealized_pnl": 0.6463608399600052,
       "fee_asset": [
         "usd"
       ],
@@ -5907,7 +5907,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 0.9609231468530995,
+      "unrealized_pnl": 1.0088871431730964,
       "fee_asset": [
         "usd"
       ],
@@ -40991,8 +40991,16 @@
       "unrealized": -0.2842368438145706,
       "realized": -22.879,
       "total": -23.1632
+    },
+    {
+      "ts": "2026-12-10T06:18:29Z",
+      "equity": 484.6227546726617,
+      "available": 403.7195236726617,
+      "unrealized": -0.3841331842503183,
+      "realized": -22.879,
+      "total": -23.2631
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-10T06:07:41Z"
+  "updated": "2026-12-10T06:18:29Z"
 }
