@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 2.402647504835195,
+      "unrealized_pnl": 2.1892946491855945,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 1.469245397048005,
+      "unrealized_pnl": 1.1832193458140021,
       "fee_asset": [
         "usd"
       ],
@@ -5883,7 +5883,7 @@
         "usd"
       ],
       "pnl_basis": null,
-      "unrealized_pnl": 1.6178546197000065
+      "unrealized_pnl": 1.354805983300006
     },
     "TAOUSDT_20261209_CB_001": {
       "position_id": "TAOUSDT_20261209_CB_001",
@@ -5909,7 +5909,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 5.388831972537895,
+      "unrealized_pnl": 4.817604831714003,
       "fee_asset": [
         "usd"
       ],
@@ -5971,7 +5971,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -1.3371868271099978,
+      "unrealized_pnl": -1.313119716380002,
       "fee_asset": [
         "usd"
       ],
@@ -6001,7 +6001,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 0.05956651487999756,
+      "unrealized_pnl": 0.5065846682100017,
       "fee_asset": [
         "usd"
       ],
@@ -41704,8 +41704,16 @@
       "unrealized": 9.598653429770607,
       "realized": -23.5871,
       "total": -13.9884
+    },
+    {
+      "ts": "2026-12-11T09:48:58Z",
+      "equity": 488.3445493384023,
+      "available": 380.41176433840235,
+      "unrealized": 8.732119470811957,
+      "realized": -23.5871,
+      "total": -14.855
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-11T09:18:03Z"
+  "updated": "2026-12-11T09:48:58Z"
 }
