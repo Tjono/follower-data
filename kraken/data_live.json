@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-11T06:18:00Z",
+  "last_updated_iso": "2026-12-11T06:58:50Z",
   "freshness": {
-    "engine_run_iso": "2026-12-11T06:17:27Z",
+    "engine_run_iso": "2026-12-11T06:58:17Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-11T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-11T06:18:00Z",
+    "published_iso": "2026-12-11T06:58:50Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 10.8114,
-    "equity": 488.1032,
-    "available": 388.7728,
+    "unrealized_pnl": 10.6417,
+    "equity": 487.9366,
+    "available": 388.6062,
     "position_margin": 42.9918
   },
   "account_source": "live",
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "52 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$488.10",
+      "value": "$487.94",
       "status": "ok",
       "action": null
     },
@@ -4971,7 +4971,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-11T06:18:00Z",
+    "updated_iso": "2026-12-11T06:58:50Z",
     "trades": [
       {
         "trade_id": "LTCUSDT_20261210_CB_001",
