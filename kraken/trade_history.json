@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 2.1892946491855945,
+      "unrealized_pnl": 1.9146526336767966,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 1.1832193458140021,
+      "unrealized_pnl": 0.949458334572006,
       "fee_asset": [
         "usd"
       ],
@@ -5883,7 +5883,7 @@
         "usd"
       ],
       "pnl_basis": null,
-      "unrealized_pnl": 1.354805983300006
+      "unrealized_pnl": 0.9655507163500021
     },
     "TAOUSDT_20261209_CB_001": {
       "position_id": "TAOUSDT_20261209_CB_001",
@@ -5909,7 +5909,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 4.817604831714003,
+      "unrealized_pnl": 4.5755725667456995,
       "fee_asset": [
         "usd"
       ],
@@ -5971,7 +5971,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -1.313119716380002,
+      "unrealized_pnl": -0.9786395239200014,
       "fee_asset": [
         "usd"
       ],
@@ -6001,11 +6001,40 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 0.5065846682100017,
+      "unrealized_pnl": 0.5681812028999962,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "ETHUSDT_20261211_CB_001": {
+      "position_id": "ETHUSDT_20261211_CB_001",
+      "braam_trade_id": "ETHUSDT_20261211_CB_001",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 1460.0,
+      "entry_size": 0.05,
+      "exit_size": 0,
+      "opened_at": "2026-12-11T10:02:25Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 24.333333,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0146,
+      "funding_usd": null,
+      "fill_ids": [
+        "198b7350-c879-46ba-9cf6-34087bb9e7e4"
+      ],
+      "unrealized_pnl": 0.16796039460050452,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -17358,6 +17387,20 @@
       "realized_pnl": 0,
       "realized_funding": -4.89649e-05,
       "sequence_id": "114866"
+    },
+    "198b7350-c879-46ba-9cf6-34087bb9e7e4": {
+      "fill_id": "198b7350-c879-46ba-9cf6-34087bb9e7e4",
+      "symbol": "PF_ETHUSD",
+      "side": "sell",
+      "order_id": "a36f1e41-6a94-47ce-87fa-240f975c6628",
+      "cliOrdId": "ETHUSDT_20261211_CB_001",
+      "size": 0.05,
+      "price": 1460,
+      "fillTime": "2026-12-11T10:02:25.539Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "78266386"
     }
   },
   "snapshots": [
@@ -41712,8 +41755,16 @@
       "unrealized": 8.732119470811957,
       "realized": -23.5871,
       "total": -14.855
+    },
+    {
+      "ts": "2026-12-11T10:07:57Z",
+      "equity": 488.32271819128886,
+      "available": 380.3899331912889,
+      "unrealized": 8.162238204840886,
+      "realized": -23.5871,
+      "total": -15.4249
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-11T09:48:58Z"
+  "updated": "2026-12-11T10:07:57Z"
 }
