@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 2.2580985426832014,
+      "unrealized_pnl": 1.6917550577663951,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 1.203204121394007,
+      "unrealized_pnl": 0.7565968660580089,
       "fee_asset": [
         "usd"
       ],
@@ -5755,7 +5755,7 @@
         "6ba0c7cc-cbef-46a4-bda2-0574998ae4f8",
         "0b093537-f588-44b5-acba-2275410fb7ba"
       ],
-      "unrealized_pnl": 0.9285191559600063,
+      "unrealized_pnl": 0.5254500103600055,
       "fee_asset": [
         "usd"
       ],
@@ -5907,7 +5907,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 4.415536372174897,
+      "unrealized_pnl": 4.056384433039603,
       "fee_asset": [
         "usd"
       ],
@@ -5938,7 +5938,7 @@
         "8c825d5e-b7c0-4b21-b0ee-cfec8d5bb6b5",
         "b89e5c7f-d620-4442-bbfc-fee75e00aedd"
       ],
-      "unrealized_pnl": -1.1487221278135016,
+      "unrealized_pnl": -1.877848435883006,
       "fee_asset": [
         "usd"
       ],
@@ -5968,7 +5968,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -0.2879670211200045,
+      "unrealized_pnl": 0.605111820649995,
       "fee_asset": [
         "usd"
       ],
@@ -5998,7 +5998,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 0.7070446225499981,
+      "unrealized_pnl": 0.9071200302600021,
       "fee_asset": [
         "usd"
       ],
@@ -41509,8 +41509,16 @@
       "unrealized": 8.071386531247597,
       "realized": -22.879,
       "total": -14.8076
+    },
+    {
+      "ts": "2026-12-11T01:02:14Z",
+      "equity": 486.8327915457632,
+      "available": 365.57630654576315,
+      "unrealized": 6.664282611046199,
+      "realized": -22.879,
+      "total": -16.2147
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-11T00:18:34Z"
+  "updated": "2026-12-11T01:02:14Z"
 }
