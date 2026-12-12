@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.1449248022335996,
+      "unrealized_pnl": 1.0397171092767985,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.0464463417199976,
+      "unrealized_pnl": 1.4133356147020124,
       "fee_asset": [
         "usd"
       ],
@@ -5883,7 +5883,7 @@
         "usd"
       ],
       "pnl_basis": null,
-      "unrealized_pnl": 0.4027485880000081
+      "unrealized_pnl": 0.26425096554999916
     },
     "TAOUSDT_20261209_CB_001": {
       "position_id": "TAOUSDT_20261209_CB_001",
@@ -5909,7 +5909,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 3.310987214738603,
+      "unrealized_pnl": 2.857467268268203,
       "fee_asset": [
         "usd"
       ],
@@ -5971,7 +5971,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -1.5966453471900017,
+      "unrealized_pnl": -1.7056222678400044,
       "fee_asset": [
         "usd"
       ],
@@ -6001,7 +6001,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.6026301036799966,
+      "unrealized_pnl": 1.855953765299995,
       "fee_asset": [
         "usd"
       ],
@@ -6031,7 +6031,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": 0.09747661746949916,
+      "unrealized_pnl": 0.04770216339900344,
       "fee_asset": [
         "usd"
       ],
@@ -42144,8 +42144,16 @@
       "unrealized": 7.008258016639413,
       "realized": -23.5871,
       "total": -16.5788
+    },
+    {
+      "ts": "2026-12-12T05:04:15Z",
+      "equity": 483.29245987110875,
+      "available": 353.8439778711088,
+      "unrealized": 5.7759446868688,
+      "realized": -23.5871,
+      "total": -17.8112
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-12T04:17:59Z"
+  "updated": "2026-12-12T05:04:15Z"
 }
