@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.0646326972831957,
+      "unrealized_pnl": 1.0919887140256015,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.0531477671539986,
+      "unrealized_pnl": 1.9908379228979987,
       "fee_asset": [
         "usd"
       ],
@@ -5883,7 +5883,7 @@
         "usd"
       ],
       "pnl_basis": null,
-      "unrealized_pnl": 0.6112536935999979
+      "unrealized_pnl": 0.6861616217500022
     },
     "TAOUSDT_20261209_CB_001": {
       "position_id": "TAOUSDT_20261209_CB_001",
@@ -5909,7 +5909,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 3.041784422302603,
+      "unrealized_pnl": 3.0142868042757027,
       "fee_asset": [
         "usd"
       ],
@@ -5971,7 +5971,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -2.233007091370006,
+      "unrealized_pnl": -2.1169525504900006,
       "fee_asset": [
         "usd"
       ],
@@ -6001,7 +6001,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.0458113580599937,
+      "unrealized_pnl": 1.1174940561599924,
       "fee_asset": [
         "usd"
       ],
@@ -6031,7 +6031,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": 0.03894584247749436,
+      "unrealized_pnl": 0.06531290290249672,
       "fee_asset": [
         "usd"
       ],
@@ -42218,8 +42218,16 @@
       "unrealized": 5.622334306987017,
       "realized": -23.5871,
       "total": -17.9648
+    },
+    {
+      "ts": "2026-12-12T08:17:57Z",
+      "equity": 483.34855727734396,
+      "available": 360.8131162773439,
+      "unrealized": 5.84859539994205,
+      "realized": -23.5871,
+      "total": -17.7385
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-12T08:07:54Z"
+  "updated": "2026-12-12T08:17:57Z"
 }
