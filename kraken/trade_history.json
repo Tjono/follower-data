@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -0.14534132252800191,
+      "unrealized_pnl": -0.23827812640480261,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 1.8505425953300108,
+      "unrealized_pnl": 1.3666985300980037,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 1.8922646142423993,
+      "unrealized_pnl": 1.296188443092194,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -3.4266421013400077,
+      "unrealized_pnl": -2.7714699714500024,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 2.0104687845599942,
+      "unrealized_pnl": 2.712473005199998,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": -1.467747580231003,
+      "unrealized_pnl": -1.580003331478497,
       "fee_asset": [
         "usd"
       ],
@@ -10853,6 +10853,24 @@
       "entry_price": 38.71,
       "resting_at": "2026-12-13T04:06:55Z",
       "braam_trade_id": "LTCUSDT_20261213_CJ_002",
+      "status": "RESTING"
+    },
+    "a3732439-835a-4066-b3fb-fc68478eefef": {
+      "order_id": "a3732439-835a-4066-b3fb-fc68478eefef",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "entry_price": 4.263,
+      "resting_at": "2026-12-13T08:07:23Z",
+      "braam_trade_id": "UNIUSDT_20261213_CJ_002",
+      "status": "RESTING"
+    },
+    "a3732432-f8f1-4205-8458-23b74410dc91": {
+      "order_id": "a3732432-f8f1-4205-8458-23b74410dc91",
+      "coin": "HBARUSDT",
+      "direction": "Short",
+      "entry_price": 0.05241,
+      "resting_at": "2026-12-13T08:07:18Z",
+      "braam_trade_id": "HBARUSDT_20261206_CJ_003",
       "status": "RESTING"
     }
   },
@@ -42694,8 +42712,16 @@
       "unrealized": 0.7155561389961653,
       "realized": -27.6079,
       "total": -26.8923
+    },
+    {
+      "ts": "2026-12-13T08:07:53Z",
+      "equity": 474.9616898948412,
+      "available": 360.4519848948412,
+      "unrealized": 0.7856013431333803,
+      "realized": -27.6079,
+      "total": -26.8223
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-13T07:18:02Z"
+  "updated": "2026-12-13T08:07:53Z"
 }
