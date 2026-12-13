@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.18058045488639438,
+      "unrealized_pnl": 0.31073654988160343,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.3683514179159997,
+      "unrealized_pnl": 2.4579423615560123,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 2.7987333112388004,
+      "unrealized_pnl": 2.797252302134796,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -4.518084416149997,
+      "unrealized_pnl": -4.365022942499999,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.0953175905,
+      "unrealized_pnl": 1.111540215689995,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": -0.6368015943280056,
+      "unrealized_pnl": -0.5718955655505056,
       "fee_asset": [
         "usd"
       ],
@@ -10835,6 +10835,24 @@
       "entry_price": 1.2991,
       "resting_at": "2026-12-13T00:07:07Z",
       "braam_trade_id": "CAKEUSDT_20261212_CJ_001",
+      "status": "RESTING"
+    },
+    "a372ce3c-c2f7-4858-a7c7-d8739a3ed8ca": {
+      "order_id": "a372ce3c-c2f7-4858-a7c7-d8739a3ed8ca",
+      "coin": "XRPUSDT",
+      "direction": "Long",
+      "entry_price": 0.7649,
+      "resting_at": "2026-12-13T04:06:56Z",
+      "braam_trade_id": "XRPUSDT_20261213_CJ_002",
+      "status": "RESTING"
+    },
+    "a372ce3a-7848-4ae6-af90-9005016d9389": {
+      "order_id": "a372ce3a-7848-4ae6-af90-9005016d9389",
+      "coin": "LTCUSDT",
+      "direction": "Long",
+      "entry_price": 38.71,
+      "resting_at": "2026-12-13T04:06:55Z",
+      "braam_trade_id": "LTCUSDT_20261213_CJ_002",
       "status": "RESTING"
     }
   },
@@ -42620,8 +42638,16 @@
       "unrealized": 1.2884455784976663,
       "realized": -27.6079,
       "total": -26.3195
+    },
+    {
+      "ts": "2026-12-13T04:07:28Z",
+      "equity": 475.9411514287992,
+      "available": 358.4796164287992,
+      "unrealized": 1.7408402808155916,
+      "realized": -27.6079,
+      "total": -25.8671
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-13T03:51:39Z"
+  "updated": "2026-12-13T04:07:28Z"
 }
