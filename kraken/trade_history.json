@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.8680309446703995,
+      "unrealized_pnl": 1.1444858204815955,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.3841099943100046,
+      "unrealized_pnl": 3.0285387152460044,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": -2.2591121679706,
+      "unrealized_pnl": -2.1015094250206006,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -3.9023852145999998,
+      "unrealized_pnl": -5.083422456949998,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.9120997234399995,
+      "unrealized_pnl": 1.3713089819099928,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": -0.5874725005219944,
+      "unrealized_pnl": -0.11632353486850207,
       "fee_asset": [
         "usd"
       ],
@@ -6062,7 +6062,7 @@
       "fill_ids": [
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3"
       ],
-      "unrealized_pnl": -0.315114611380197,
+      "unrealized_pnl": 0.15533116805340008,
       "fee_asset": [
         "usd"
       ],
@@ -43345,8 +43345,16 @@
       "unrealized": -1.9000271110120108,
       "realized": -27.6079,
       "total": -29.5079
+    },
+    {
+      "ts": "2026-12-14T15:49:12Z",
+      "equity": 471.00684797872805,
+      "available": 350.873667978728,
+      "unrealized": -1.6020893282585755,
+      "realized": -27.6079,
+      "total": -29.21
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-14T15:18:07Z"
+  "updated": "2026-12-14T15:49:12Z"
 }
