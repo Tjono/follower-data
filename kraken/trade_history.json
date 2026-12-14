@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.5022065304496028,
+      "unrealized_pnl": 1.2661579286047981,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.3407207778460055,
+      "unrealized_pnl": 2.0991082266000087,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 1.5959372950482005,
+      "unrealized_pnl": 0.5097644807916041,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -4.354039652730002,
+      "unrealized_pnl": -3.8112025631600086,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.628818641419996,
+      "unrealized_pnl": 1.7816044103099924,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": 0.5380917203875015,
+      "unrealized_pnl": 0.31265193795350116,
       "fee_asset": [
         "usd"
       ],
@@ -6062,7 +6062,7 @@
       "fill_ids": [
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3"
       ],
-      "unrealized_pnl": 0.9620878722930045,
+      "unrealized_pnl": 0.7035838975062009,
       "fee_asset": [
         "usd"
       ],
@@ -43305,8 +43305,16 @@
       "unrealized": 4.230452766771219,
       "realized": -27.6079,
       "total": -23.3774
+    },
+    {
+      "ts": "2026-12-14T12:53:40Z",
+      "equity": 476.21394646072616,
+      "available": 348.92082246072613,
+      "unrealized": 2.8638938975661157,
+      "realized": -27.6079,
+      "total": -24.744
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-14T12:18:00Z"
+  "updated": "2026-12-14T12:53:40Z"
 }
