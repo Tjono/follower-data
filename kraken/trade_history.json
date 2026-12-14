@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.1444858204815955,
+      "unrealized_pnl": 1.1527488664607972,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 3.0285387152460044,
+      "unrealized_pnl": 3.029938619136001,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": -2.1015094250206006,
+      "unrealized_pnl": -0.8779764836191077,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -5.083422456949998,
+      "unrealized_pnl": -5.247984271810005,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.3713089819099928,
+      "unrealized_pnl": 1.27482494709,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": -0.11632353486850207,
+      "unrealized_pnl": -0.13799974591449882,
       "fee_asset": [
         "usd"
       ],
@@ -6062,7 +6062,7 @@
       "fill_ids": [
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3"
       ],
-      "unrealized_pnl": 0.15533116805340008,
+      "unrealized_pnl": 0.1209262478453964,
       "fee_asset": [
         "usd"
       ],
@@ -11018,6 +11018,24 @@
       "entry_price": 0.3256,
       "resting_at": "2026-12-14T12:07:06Z",
       "braam_trade_id": "APTUSDT_20261214_CJ_002",
+      "status": "RESTING"
+    },
+    "a375d2ed-d34f-460c-a914-f37e4c2202ca": {
+      "order_id": "a375d2ed-d34f-460c-a914-f37e4c2202ca",
+      "coin": "ALGOUSDT",
+      "direction": "Short",
+      "entry_price": 0.09528,
+      "resting_at": "2026-12-14T16:07:33Z",
+      "braam_trade_id": "ALGOUSDT_20261214_CB_001",
+      "status": "RESTING"
+    },
+    "a375d2e8-841a-4793-8c13-a7daccd26bee": {
+      "order_id": "a375d2e8-841a-4793-8c13-a7daccd26bee",
+      "coin": "CAKEUSDT",
+      "direction": "Long",
+      "entry_price": 1.3608,
+      "resting_at": "2026-12-14T16:07:29Z",
+      "braam_trade_id": "CAKEUSDT_20261212_CJ_001",
       "status": "RESTING"
     }
   },
@@ -43353,8 +43371,16 @@
       "unrealized": -1.6020893282585755,
       "realized": -27.6079,
       "total": -29.21
+    },
+    {
+      "ts": "2026-12-14T16:08:09Z",
+      "equity": 471.8071203883525,
+      "available": 346.2088043883525,
+      "unrealized": -0.6858964324589257,
+      "realized": -27.6079,
+      "total": -28.2938
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-14T15:49:12Z"
+  "updated": "2026-12-14T16:08:09Z"
 }
