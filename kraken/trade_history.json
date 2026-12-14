@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 0.7252775722416027,
+      "unrealized_pnl": 0.9470083087744025,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.2581460155980055,
+      "unrealized_pnl": 2.1537461219120115,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 2.6996153883527025,
+      "unrealized_pnl": 2.6732575521824002,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -3.6715010728299995,
+      "unrealized_pnl": -3.641161968829999,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 1.3937038943400024,
+      "unrealized_pnl": 1.3399159028399994,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": -0.6598881232510053,
+      "unrealized_pnl": -0.5299606817015047,
       "fee_asset": [
         "usd"
       ],
@@ -10925,6 +10925,24 @@
       "entry_price": 49495.0,
       "resting_at": "2026-12-13T20:07:02Z",
       "braam_trade_id": "BTCUSDT_20261211_CJ_001",
+      "status": "RESTING"
+    },
+    "a3747b95-315e-4836-902f-2669a4db530b": {
+      "order_id": "a3747b95-315e-4836-902f-2669a4db530b",
+      "coin": "XRPUSDT",
+      "direction": "Long",
+      "entry_price": 0.7714,
+      "resting_at": "2026-12-14T00:07:29Z",
+      "braam_trade_id": "XRPUSDT_20261214_CJ_001",
+      "status": "RESTING"
+    },
+    "a3747b92-e15a-4e6f-a188-cd4c340094ef": {
+      "order_id": "a3747b92-e15a-4e6f-a188-cd4c340094ef",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "entry_price": 5.758,
+      "resting_at": "2026-12-14T00:07:27Z",
+      "braam_trade_id": "AVAXUSDT_20261214_CB_001",
       "status": "RESTING"
     }
   },
@@ -42998,8 +43016,16 @@
       "unrealized": 2.7451748863964798,
       "realized": -27.6079,
       "total": -24.8627
+    },
+    {
+      "ts": "2026-12-14T00:08:02Z",
+      "equity": 477.1350560741253,
+      "available": 359.9537870741253,
+      "unrealized": 2.9424673752925763,
+      "realized": -27.6079,
+      "total": -24.6654
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-13T23:18:00Z"
+  "updated": "2026-12-14T00:08:02Z"
 }
