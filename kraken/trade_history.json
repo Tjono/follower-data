@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.6237337642447984,
+      "unrealized_pnl": 1.6078278665503967,
       "fee_asset": [
         "usd"
       ],
@@ -5691,7 +5691,7 @@
       "fill_ids": [
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd"
       ],
-      "unrealized_pnl": 2.0126716154820046,
+      "unrealized_pnl": 2.383155514850004,
       "fee_asset": [
         "usd"
       ],
@@ -5910,7 +5910,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 1.6389282247427992,
+      "unrealized_pnl": 1.4743218537552967,
       "fee_asset": [
         "usd"
       ],
@@ -5972,7 +5972,7 @@
       "fill_ids": [
         "d468802c-e76e-46d2-99e7-2aa740a17d47"
       ],
-      "unrealized_pnl": -3.9626860919999976,
+      "unrealized_pnl": -4.271354857370007,
       "fee_asset": [
         "usd"
       ],
@@ -6002,7 +6002,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": 2.1918760288499968,
+      "unrealized_pnl": 1.5798715770599934,
       "fee_asset": [
         "usd"
       ],
@@ -6032,7 +6032,7 @@
       "fill_ids": [
         "198b7350-c879-46ba-9cf6-34087bb9e7e4"
       ],
-      "unrealized_pnl": 0.3229346263550042,
+      "unrealized_pnl": 0.6116772471724972,
       "fee_asset": [
         "usd"
       ],
@@ -6062,7 +6062,7 @@
       "fill_ids": [
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3"
       ],
-      "unrealized_pnl": 0.7028253615311957,
+      "unrealized_pnl": 1.068153514376397,
       "fee_asset": [
         "usd"
       ],
@@ -11000,6 +11000,24 @@
       "entry_price": 48469.0,
       "resting_at": "2026-12-14T08:07:32Z",
       "braam_trade_id": "BTCUSDT_20261211_CJ_001",
+      "status": "RESTING"
+    },
+    "a3757cf3-58b5-46d0-ab92-4d00b49a7fce": {
+      "order_id": "a3757cf3-58b5-46d0-ab92-4d00b49a7fce",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "entry_price": 0.12283,
+      "resting_at": "2026-12-14T12:07:08Z",
+      "braam_trade_id": "XLMUSDT_20261214_CB_001",
+      "status": "RESTING"
+    },
+    "a3757cf1-6e70-45c5-bdd6-c1e2c64b8138": {
+      "order_id": "a3757cf1-6e70-45c5-bdd6-c1e2c64b8138",
+      "coin": "APTUSDT",
+      "direction": "Long",
+      "entry_price": 0.3256,
+      "resting_at": "2026-12-14T12:07:06Z",
+      "braam_trade_id": "APTUSDT_20261214_CJ_002",
       "status": "RESTING"
     }
   },
@@ -43271,8 +43289,16 @@
       "unrealized": 4.545615636537352,
       "realized": -27.6079,
       "total": -23.0623
+    },
+    {
+      "ts": "2026-12-14T12:07:41Z",
+      "equity": 477.46791085906034,
+      "available": 350.1747868590603,
+      "unrealized": 4.4571108590602995,
+      "realized": -27.6079,
+      "total": -23.1508
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-14T11:18:11Z"
+  "updated": "2026-12-14T12:07:41Z"
 }
