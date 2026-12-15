@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T21:48:50Z",
+  "last_updated_iso": "2026-12-15T22:08:19Z",
   "freshness": {
-    "engine_run_iso": "2026-12-15T21:48:16Z",
+    "engine_run_iso": "2026-12-15T22:07:14Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-15T20:07:00Z",
+    "feed_generated_iso": "2026-12-15T22:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-15T21:48:50Z",
+    "published_iso": "2026-12-15T22:08:19Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 13.9009,
-    "equity": 485.4712,
-    "available": 380.3771,
+    "unrealized_pnl": 14.3307,
+    "equity": 485.8874,
+    "available": 366.975,
     "position_margin": 40.0033
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 19,
-    "in_sync": 19,
+    "checked": 21,
+    "in_sync": 21,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "34s ago",
+      "value": "65s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "101 min old",
+      "value": "2 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (331 records, 12 resting, 7 open, 173 closed)",
+      "value": "OK (333 records, 14 resting, 7 open, 173 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$485.47",
+      "value": "$485.89",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (12 resting = journal)",
+      "value": "in sync (14 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -760,6 +760,74 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
+    },
+    {
+      "trade_id": "ALGOUSDT_20261215_CJ_001",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "entry_price": 0.09846858,
+      "sl": 0.09459403,
+      "tp1": 0.10737438,
+      "tp2": 0.11441193,
+      "capital_usd": 24.29,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-15",
+      "time_opened_utc": "20:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
+    },
+    {
+      "trade_id": "TRXUSDT_20261215_CJ_001",
+      "coin": "TRXUSDT",
+      "direction": "Long",
+      "entry_price": 0.27558993,
+      "sl": 0.27403334,
+      "tp1": 0.29107632,
+      "tp2": 0.29712986,
+      "capital_usd": 21.82,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-15",
+      "time_opened_utc": "20:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
@@ -775,6 +843,32 @@
       "conviction": "HIGH",
       "track_only": false,
       "iso": "2026-12-15T16:02:00Z",
+      "rehearsal": false
+    },
+    {
+      "trade_id": "ALGOUSDT_20261215_CJ_001",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.09846858,
+      "tp1": 0.10737438,
+      "sl": 0.09459403,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-15T20:02:00Z",
+      "rehearsal": false
+    },
+    {
+      "trade_id": "TRXUSDT_20261215_CJ_001",
+      "coin": "TRXUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 0.27558993,
+      "tp1": 0.29107632,
+      "sl": 0.27403334,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-15T20:02:00Z",
       "rehearsal": false
     }
   ],
@@ -5163,36 +5257,36 @@
         "closed_count": 133
       }
     },
-    "live_trade_count_total": 192,
-    "live_real_count": 192,
+    "live_trade_count_total": 194,
+    "live_real_count": 194,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T20:07Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-15T22:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T20:07Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-15T22:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T20:07Z",
-    "checked": 19,
-    "in_parity": 19,
+    "feed_generated_utc": "2026-12-15T22:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-15T21:48:50Z",
+    "updated_iso": "2026-12-15T22:08:19Z",
     "trades": [
       {
         "trade_id": "LTCUSDT_20261215_CB_001",
@@ -5204,6 +5298,32 @@
           "ret_pct": -12.603,
           "pnl_usd": -3.0661,
           "margin_usd": 24.3288
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "TRXUSDT_20261215_CJ_001",
+        "coin": "TRXUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 21.82
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "ALGOUSDT_20261215_CJ_001",
+        "coin": "ALGOUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 24.29
         },
         "mexc": null
       },
