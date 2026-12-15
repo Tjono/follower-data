@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T08:07:40Z",
+  "last_updated_iso": "2026-12-15T08:18:52Z",
   "freshness": {
-    "engine_run_iso": "2026-12-15T08:06:58Z",
-    "engine_run_note": null,
+    "engine_run_iso": "2026-12-15T08:18:10Z",
+    "engine_run_note": "8 error(s)",
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-15T08:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-15T08:07:40Z",
+    "published_iso": "2026-12-15T08:18:52Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,12 +18,12 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 18.2242,
-    "equity": 491.9634,
-    "available": 380.5889,
-    "position_margin": 42.7284
+    "unrealized_pnl": 18.2309,
+    "equity": 491.9534,
+    "available": 380.579,
+    "position_margin": 93.1435
   },
-  "account_source": "live",
+  "account_source": "snapshot",
   "order_levels": {
     "checked": 21,
     "in_sync": 21,
@@ -45,15 +45,15 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "42s ago",
-      "status": "ok",
-      "action": null
+      "value": "42s ago - 8 error(s)",
+      "status": "warn",
+      "action": "Last run reported: get_account_balance: _HttpRejected: Kraken GET /api/v3/accounts failed 409: {\"result\":\"error\",\"error\":\"cancelOnly\",\"serverTime\":\"2026-12-15T08:18:12.419Z\"}; get_open_positions: _HttpRejected: Kraken GET /api/v3/openpositions failed 409: {\"result\":\"error\",\"error\":\"cancelOnly\",\"serverTime\":\"2026-12-15"
     },
     {
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,9 +77,9 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$491.96",
-      "status": "ok",
-      "action": null
+      "value": "$491.95 (last snapshot)",
+      "status": "warn",
+      "action": "Live Kraken balance read failed - showing the last recorded snapshot (2026-12-15T08:07:39Z)."
     },
     {
       "key": "orphan_orders",
@@ -93,9 +93,9 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (8 open)",
-      "status": "ok",
-      "action": null
+      "value": "live read failed",
+      "status": "warn",
+      "action": "Could not read Kraken positions / orders - cannot confirm every position has a stop."
     },
     {
       "key": "fee_tier",
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "21 (10 margin cap, 8 coin slot taken, 3 coin not listed)",
+      "value": "21 (9 margin cap, 8 coin slot taken, 3 coin not listed, 1 balance unavailable)",
       "status": "info",
       "action": null
     }
@@ -4898,11 +4898,11 @@
       "direction": "Short",
       "trading_system": "Braam",
       "entry_price": 39.24227423,
-      "reason_code": "margin_cap",
-      "reason": "Not enough free margin on Kraken for another trade right now.",
-      "reason_short": "margin cap reached",
+      "reason_code": "balance_unavailable",
+      "reason": "The Kraken balance could not be read, so no order was placed (it will retry).",
+      "reason_short": "balance unavailable",
       "iso": "2026-12-15T08:06:58Z",
-      "last_seen_iso": "2026-12-15T08:06:58Z"
+      "last_seen_iso": "2026-12-15T08:18:10Z"
     },
     {
       "trade_id": "UNIUSDT_20261215_CJ_002",
@@ -5222,7 +5222,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-15T08:07:40Z",
+    "updated_iso": "2026-12-15T08:18:52Z",
     "trades": [
       {
         "trade_id": "TAOUSDT_20261215_CJ_001",
