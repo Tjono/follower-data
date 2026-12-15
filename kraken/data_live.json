@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T13:18:36Z",
+  "last_updated_iso": "2026-12-15T14:08:13Z",
   "freshness": {
-    "engine_run_iso": "2026-12-15T13:18:01Z",
+    "engine_run_iso": "2026-12-15T14:07:37Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-15T12:06:00Z",
+    "feed_generated_iso": "2026-12-15T14:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-15T13:18:36Z",
+    "published_iso": "2026-12-15T14:08:13Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 12.5539,
-    "equity": 485.8854,
-    "available": 369.9373,
+    "unrealized_pnl": 12.9652,
+    "equity": 486.557,
+    "available": 370.609,
     "position_margin": 47.302
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "35s ago",
+      "value": "36s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "73s old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$485.89",
+      "value": "$486.56",
       "status": "ok",
       "action": null
     },
@@ -4808,20 +4808,6 @@
   ],
   "recent_cancels": [
     {
-      "coin": "APTUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and APTUSDT has 8",
-      "iso": "2026-12-13T14:06:47Z"
-    },
-    {
-      "coin": "XRPUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: BTC entered full BEAR regime and XRPUSDT has 9",
-      "iso": "2026-12-13T14:06:47Z"
-    },
-    {
       "coin": "ALGOUSDT",
       "direction": "Short",
       "trading_system": "Braam",
@@ -5188,7 +5174,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T12:06Z",
+    "feed_generated_utc": "2026-12-15T14:07Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
@@ -5196,7 +5182,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T12:06Z",
+    "feed_generated_utc": "2026-12-15T14:07Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
@@ -5204,13 +5190,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-15T12:06Z",
+    "feed_generated_utc": "2026-12-15T14:07Z",
     "checked": 20,
     "in_parity": 20,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-15T13:18:36Z",
+    "updated_iso": "2026-12-15T14:08:13Z",
     "trades": [
       {
         "trade_id": "LTCUSDT_20261215_CB_001",
