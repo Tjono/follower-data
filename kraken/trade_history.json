@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 4.539535407724798,
+      "unrealized_pnl": 4.091582311111997,
       "fee_asset": [
         "usd"
       ],
@@ -5692,7 +5692,7 @@
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd",
         "b587216a-c500-4e9e-be4d-9fc9d057f40c"
       ],
-      "unrealized_pnl": 3.625442565239001,
+      "unrealized_pnl": 3.5016735237330043,
       "fee_asset": [
         "usd"
       ],
@@ -5911,7 +5911,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 2.951603308790603,
+      "unrealized_pnl": 3.9744381652380016,
       "fee_asset": [
         "usd"
       ],
@@ -6004,7 +6004,7 @@
       "fill_ids": [
         "d3465b96-94ba-45e2-9dec-ca2bf80b13df"
       ],
-      "unrealized_pnl": -0.5880166976699999,
+      "unrealized_pnl": -0.6625251012599975,
       "fee_asset": [
         "usd"
       ],
@@ -6035,7 +6035,7 @@
         "198b7350-c879-46ba-9cf6-34087bb9e7e4",
         "55279fa6-b8bc-48dc-ba3a-94475d051eaa"
       ],
-      "unrealized_pnl": 2.0283406408967495,
+      "unrealized_pnl": 1.928415988981999,
       "fee_asset": [
         "usd"
       ],
@@ -6066,7 +6066,7 @@
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3",
         "e12e9dad-e404-410a-b5ce-b324986c5c4b"
       ],
-      "unrealized_pnl": 1.5294139035894008,
+      "unrealized_pnl": 1.4985646246377018,
       "fee_asset": [
         "usd"
       ],
@@ -6080,28 +6080,29 @@
       "leverage": 3,
       "entry_price": 0.09528,
       "entry_size": 572.0,
-      "exit_size": 286.0,
+      "exit_size": 572.0,
       "opened_at": "2026-12-14T16:17:59Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-15T10:24:11Z",
+      "close_price": 0.09352,
       "margin_usd": 18.16672,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": 1.09538,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.024,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "tp1_stopped",
+      "close_fills": 2,
+      "pnl_gross_usd": 1.00672,
+      "pnl_usd": 0.96512,
+      "tag": "WIN",
+      "fees_usd": 0.0377,
+      "funding_usd": -0.0039,
       "fill_ids": [
         "afdbbfe3-3b2c-4e3c-8fa9-6ba7cecf661b",
-        "5372c985-4dd4-46a4-a0f2-0a61762da508"
+        "5372c985-4dd4-46a4-a0f2-0a61762da508",
+        "e708fee0-f660-473a-8b08-7063b52a50cf"
       ],
       "unrealized_pnl": 0.13541701888000052,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "CAKEUSDT_20261212_CJ_001": {
       "position_id": "CAKEUSDT_20261212_CJ_001",
@@ -6127,7 +6128,7 @@
       "fill_ids": [
         "5c1abfe4-cba7-4015-8c79-eacad85ac639"
       ],
-      "unrealized_pnl": 0.41331706217999464,
+      "unrealized_pnl": 0.7755711082199928,
       "fee_asset": [
         "usd"
       ],
@@ -18092,6 +18093,20 @@
       "realized_pnl": 4.2284,
       "realized_funding": -0.00134631231,
       "sequence_id": "1570070"
+    },
+    "e708fee0-f660-473a-8b08-7063b52a50cf": {
+      "fill_id": "e708fee0-f660-473a-8b08-7063b52a50cf",
+      "symbol": "PF_ALGOUSD",
+      "side": "buy",
+      "order_id": "a3764d32-3a7b-4a91-a51b-1a8b4c105c21",
+      "cliOrdId": "ALGOUSDT_20261214_CB_001:SL2",
+      "size": 286,
+      "price": 0.09559,
+      "fillTime": "2026-12-15T10:24:11.001Z",
+      "fillType": "taker",
+      "realized_pnl": -0.08866,
+      "realized_funding": -0.00087388962,
+      "sequence_id": "1412700"
     }
   },
   "snapshots": [
@@ -43902,8 +43917,16 @@
       "unrealized": 14.632094049274015,
       "realized": -33.8299,
       "total": -19.1978
+    },
+    {
+      "ts": "2026-12-15T11:18:37Z",
+      "equity": 488.7589170364241,
+      "available": 380.1095210364241,
+      "unrealized": 15.104529133353793,
+      "realized": -32.8648,
+      "total": -17.7603
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-15T10:18:43Z"
+  "updated": "2026-12-15T11:18:37Z"
 }
