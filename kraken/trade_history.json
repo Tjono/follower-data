@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 3.8308099134847997,
+      "unrealized_pnl": 3.3854063457968007,
       "fee_asset": [
         "usd"
       ],
@@ -5692,7 +5692,7 @@
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd",
         "b587216a-c500-4e9e-be4d-9fc9d057f40c"
       ],
-      "unrealized_pnl": 3.880060562202003,
+      "unrealized_pnl": 3.5449600388400015,
       "fee_asset": [
         "usd"
       ],
@@ -5911,7 +5911,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 3.923235056828496,
+      "unrealized_pnl": 1.965424970343498,
       "fee_asset": [
         "usd"
       ],
@@ -6037,7 +6037,7 @@
         "198b7350-c879-46ba-9cf6-34087bb9e7e4",
         "55279fa6-b8bc-48dc-ba3a-94475d051eaa"
       ],
-      "unrealized_pnl": 1.8319618942732518,
+      "unrealized_pnl": 1.5455079380460006,
       "fee_asset": [
         "usd"
       ],
@@ -6068,7 +6068,7 @@
         "18be9a82-abb9-43ec-8fd8-26cc2642ddb3",
         "e12e9dad-e404-410a-b5ce-b324986c5c4b"
       ],
-      "unrealized_pnl": 1.2629937614831976,
+      "unrealized_pnl": 1.093353901479901,
       "fee_asset": [
         "usd"
       ],
@@ -6130,7 +6130,7 @@
       "fill_ids": [
         "5c1abfe4-cba7-4015-8c79-eacad85ac639"
       ],
-      "unrealized_pnl": 1.5752557182600015,
+      "unrealized_pnl": 2.6182995530399937,
       "fee_asset": [
         "usd"
       ],
@@ -6192,7 +6192,7 @@
       "fill_ids": [
         "26e9e547-6c4b-42c3-a923-f2c21be5d13f"
       ],
-      "unrealized_pnl": 0.4619202025999969,
+      "unrealized_pnl": 0.6966546109999958,
       "fee_asset": [
         "usd"
       ],
@@ -44359,8 +44359,16 @@
       "unrealized": 16.76537532014281,
       "realized": -38.3043,
       "total": -21.5389
+    },
+    {
+      "ts": "2026-12-16T03:18:30Z",
+      "equity": 483.14941031638284,
+      "available": 356.68799031638287,
+      "unrealized": 14.84862305474553,
+      "realized": -38.3043,
+      "total": -23.4557
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-16T02:18:41Z"
+  "updated": "2026-12-16T03:18:30Z"
 }
