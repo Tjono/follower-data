@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T04:18:32Z",
+  "last_updated_iso": "2026-12-16T05:03:05Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T04:17:57Z",
+    "engine_run_iso": "2026-12-16T05:02:21Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-16T04:06:00Z",
+    "feed_generated_iso": "2026-12-16T05:02:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T04:18:32Z",
+    "published_iso": "2026-12-16T05:03:05Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 12.7441,
-    "equity": 481.0002,
-    "available": 361.83,
+    "unrealized_pnl": 13.996,
+    "equity": 482.1262,
+    "available": 362.956,
     "position_margin": 39.959
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "35s ago",
+      "value": "44s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "12 min old",
+      "value": "65s old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$481.00",
+      "value": "$482.13",
       "status": "ok",
       "action": null
     },
@@ -733,8 +733,8 @@
       "direction": "Long",
       "entry_price": 0.09846858,
       "sl": 0.09459403,
-      "tp1": 0.10737438,
-      "tp2": 0.11441193,
+      "tp1": 0.1014,
+      "tp2": 0.1049,
       "capital_usd": 24.29,
       "leverage": 3,
       "trading_system": "John",
@@ -5274,7 +5274,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T04:06Z",
+    "feed_generated_utc": "2026-12-16T05:02Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
@@ -5282,7 +5282,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T04:06Z",
+    "feed_generated_utc": "2026-12-16T05:02Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
@@ -5290,13 +5290,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T04:06Z",
+    "feed_generated_utc": "2026-12-16T05:02Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T04:18:32Z",
+    "updated_iso": "2026-12-16T05:03:05Z",
     "trades": [
       {
         "trade_id": "ALGOUSDT_20261215_CJ_001",
