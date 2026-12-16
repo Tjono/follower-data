@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T06:48:44Z",
+  "last_updated_iso": "2026-12-16T07:18:44Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T06:47:47Z",
+    "engine_run_iso": "2026-12-16T07:18:01Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-16T06:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T06:48:44Z",
+    "published_iso": "2026-12-16T07:18:44Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 14.9271,
-    "equity": 482.883,
-    "available": 363.7128,
+    "unrealized_pnl": 15.6466,
+    "equity": 483.9312,
+    "available": 364.761,
     "position_margin": 39.959
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "57s ago",
+      "value": "43s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "42 min old",
+      "value": "72 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$482.88",
+      "value": "$483.93",
       "status": "ok",
       "action": null
     },
@@ -5301,7 +5301,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T06:48:44Z",
+    "updated_iso": "2026-12-16T07:18:44Z",
     "trades": [
       {
         "trade_id": "ALGOUSDT_20261215_CJ_001",
