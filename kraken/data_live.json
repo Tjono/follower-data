@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-15T23:18:49Z",
+  "last_updated_iso": "2026-12-16T00:02:39Z",
   "freshness": {
-    "engine_run_iso": "2026-12-15T23:18:08Z",
+    "engine_run_iso": "2026-12-16T00:02:00Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-15T22:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-15T23:18:49Z",
+    "published_iso": "2026-12-16T00:02:39Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 14.9169,
-    "equity": 486.4098,
-    "available": 367.4975,
-    "position_margin": 40.0033
+    "unrealized_pnl": 18.0046,
+    "equity": 486.9825,
+    "available": 367.8123,
+    "position_margin": 32.6722
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 21,
-    "in_sync": 21,
+    "checked": 20,
+    "in_sync": 20,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "41s ago",
+      "value": "39s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "116 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (333 records, 14 resting, 7 open, 173 closed)",
+      "value": "OK (333 records, 14 resting, 6 open, 174 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$486.41",
+      "value": "$486.98",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (7 open)",
+      "value": "all protected (6 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.035% per side",
+      "value": "measured 0.025% per side",
       "status": "ok",
       "action": null
     },
@@ -352,40 +352,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": "2026-12-09T14:54:09.274000+00:00"
-    },
-    {
-      "trade_id": "HBARUSDT_20261209_CJ_001",
-      "coin": "HBARUSDT",
-      "direction": "Long",
-      "entry_price": 0.04637294,
-      "sl": 0.04489344,
-      "tp1": 0.05290378,
-      "tp2": 0.05503,
-      "capital_usd": 24.44,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-10",
-      "time_activated_utc": "23:00",
-      "date_opened": "2026-12-09",
-      "time_opened_utc": "12:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.04637,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": 0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-10T23:00:47.457000+00:00"
     },
     {
       "trade_id": "SOLUSDT_20261210_CB_001",
@@ -4901,6 +4867,29 @@
       "close_cause": null,
       "margin_usd": 24.3288,
       "leverage": 3
+    },
+    {
+      "trade_id": "HBARUSDT_20261209_CJ_001",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "status": "STOPPED",
+      "pnl_usd": -2.37,
+      "close_reason": "stopped_out",
+      "date_closed": "2026-12-16",
+      "time_closed_utc": "00:01",
+      "trading_system": "John",
+      "live_entry_fill": 0.04637,
+      "live_exit_fill": 0.04486,
+      "live_entry_slippage_pct": 0.0,
+      "live_fees_usd": 0.0502,
+      "live_funding_usd": 0.0641,
+      "pnl_estimated": null,
+      "won": false,
+      "close_iso": "2026-12-16T00:01:07Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 24.437,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -5236,15 +5225,15 @@
     }
   ],
   "stats": {
-    "realized_pnl_usd": -35.93,
-    "realized_pnl_pct": -1.32,
+    "realized_pnl_usd": -38.3,
+    "realized_pnl_pct": -1.4,
     "peak_capital_usd": 276.03,
     "peak_concurrent": 12,
     "peak_date": "2026-12-02",
     "deployed_trades": 180,
-    "return_on_peak_pct": -13.02,
-    "win_rate_pct": 31.2,
-    "closed_count": 173,
+    "return_on_peak_pct": -13.88,
+    "win_rate_pct": 31.0,
+    "closed_count": 174,
     "per_system": {
       "Braam": {
         "realized_pnl_usd": 50.04,
@@ -5252,9 +5241,9 @@
         "closed_count": 40
       },
       "John": {
-        "realized_pnl_usd": -85.97,
-        "win_rate_pct": 23.3,
-        "closed_count": 133
+        "realized_pnl_usd": -88.35,
+        "win_rate_pct": 23.1,
+        "closed_count": 134
       }
     },
     "live_trade_count_total": 194,
@@ -5265,29 +5254,42 @@
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-15T22:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-15T22:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-15T22:06Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-15T23:18:49Z",
+    "updated_iso": "2026-12-16T00:02:39Z",
     "trades": [
+      {
+        "trade_id": "HBARUSDT_20261209_CJ_001",
+        "coin": "HBARUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": -9.712,
+          "pnl_usd": -2.3734,
+          "margin_usd": 24.437
+        },
+        "mexc": null
+      },
       {
         "trade_id": "LTCUSDT_20261215_CB_001",
         "coin": "LTCUSDT",
@@ -5974,19 +5976,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 24.42
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "HBARUSDT_20261209_CJ_001",
-        "coin": "HBARUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 24.437
         },
         "mexc": null
       },
