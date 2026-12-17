@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 3.002740045051196,
+      "unrealized_pnl": 3.0568096869231978,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.1046222608000047,
+      "unrealized_pnl": -0.03645821040000108,
       "fee_asset": [
         "usd"
       ],
@@ -6232,7 +6232,7 @@
         "9c66f6a4-f9fc-4a22-bd48-761e37453bbd",
         "efc4c49f-5eed-4165-aaef-3ee7ef7f6034"
       ],
-      "unrealized_pnl": -1.4284540893599957,
+      "unrealized_pnl": -1.8458816232999977,
       "fee_asset": [
         "usd"
       ],
@@ -11434,6 +11434,24 @@
       "entry_price": 0.3258,
       "resting_at": "2026-12-17T08:07:36Z",
       "braam_trade_id": "APTUSDT_20261217_CJ_001",
+      "status": "RESTING"
+    },
+    "a37b862a-656e-49a5-9e3b-3685ff5c3c9f": {
+      "order_id": "a37b862a-656e-49a5-9e3b-3685ff5c3c9f",
+      "coin": "HBARUSDT",
+      "direction": "Short",
+      "entry_price": 0.04863,
+      "resting_at": "2026-12-17T12:07:52Z",
+      "braam_trade_id": "HBARUSDT_20261217_CJ_002",
+      "status": "RESTING"
+    },
+    "a37b8625-bd89-4933-ae9c-39dd54aca471": {
+      "order_id": "a37b8625-bd89-4933-ae9c-39dd54aca471",
+      "coin": "BTCUSDT",
+      "direction": "Long",
+      "entry_price": 44535.0,
+      "resting_at": "2026-12-17T12:07:49Z",
+      "braam_trade_id": "BTCUSDT_20261217_CJ_001",
       "status": "RESTING"
     }
   },
@@ -45187,8 +45205,16 @@
       "unrealized": 1.469635498226494,
       "realized": -31.6532,
       "total": -30.1836
+    },
+    {
+      "ts": "2026-12-17T12:08:26Z",
+      "equity": 471.3270058708856,
+      "available": 353.74651187088557,
+      "unrealized": 1.1830424134519948,
+      "realized": -31.6532,
+      "total": -30.4702
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T11:18:35Z"
+  "updated": "2026-12-17T12:08:26Z"
 }
