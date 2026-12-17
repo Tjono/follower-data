@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 2.9848297549151996,
+      "unrealized_pnl": 2.0668341823711947,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": 0.05495432320000049,
+      "unrealized_pnl": -0.1448652999199984,
       "fee_asset": [
         "usd"
       ],
@@ -6232,7 +6232,7 @@
         "9c66f6a4-f9fc-4a22-bd48-761e37453bbd",
         "efc4c49f-5eed-4165-aaef-3ee7ef7f6034"
       ],
-      "unrealized_pnl": -2.545540184199991,
+      "unrealized_pnl": -2.741917514489992,
       "fee_asset": [
         "usd"
       ],
@@ -6246,27 +6246,57 @@
       "leverage": 3,
       "entry_price": 1.3857,
       "entry_size": 51.0,
-      "exit_size": 0,
+      "exit_size": 51.0,
       "opened_at": "2026-12-17T01:43:37Z",
+      "closed_at": "2026-12-17T14:54:40Z",
+      "close_price": 1.4278,
+      "margin_usd": 23.5569,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -2.1471,
+      "pnl_usd": -2.161362,
+      "tag": "LOSS",
+      "fees_usd": 0.0506,
+      "funding_usd": 0.036338,
+      "fill_ids": [
+        "2df33ad0-ebdf-4617-a363-50f33576045c",
+        "d2f75794-4b99-4e5e-944a-b4ae3512c816",
+        "3797d4ca-cabb-494a-bbb9-5fa84ec1b403"
+      ],
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": "net"
+    },
+    "ONDOUSDT_20261215_CB_001": {
+      "position_id": "ONDOUSDT_20261215_CB_001",
+      "braam_trade_id": "ONDOUSDT_20261215_CB_001",
+      "coin": "ONDOUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.2104,
+      "entry_size": 200.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-17T14:54:24Z",
       "closed_at": null,
       "close_price": null,
-      "margin_usd": 23.5569,
+      "margin_usd": 14.026667,
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
       "pnl_gross_usd": null,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.0142,
+      "fees_usd": 0.0084,
       "funding_usd": null,
       "fill_ids": [
-        "2df33ad0-ebdf-4617-a363-50f33576045c",
-        "d2f75794-4b99-4e5e-944a-b4ae3512c816"
+        "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
+      "unrealized_pnl": -0.216522215999998,
       "fee_asset": [
         "usd"
-      ],
-      "pnl_basis": null
+      ]
     }
   },
   "orders": {
@@ -18651,6 +18681,34 @@
       "realized_pnl": -3.5861,
       "realized_funding": 0.00079208545,
       "sequence_id": "7190456"
+    },
+    "3797d4ca-cabb-494a-bbb9-5fa84ec1b403": {
+      "fill_id": "3797d4ca-cabb-494a-bbb9-5fa84ec1b403",
+      "symbol": "PF_CAKEUSD",
+      "side": "buy",
+      "order_id": "a37aa716-5433-4058-b782-f3c9f284fcf7",
+      "cliOrdId": "CAKEUSDT_20261214_CB_001:SL",
+      "size": 51,
+      "price": 1.4278,
+      "fillTime": "2026-12-17T14:54:40.02Z",
+      "fillType": "taker",
+      "realized_pnl": -1.048,
+      "realized_funding": 0.00089700718,
+      "sequence_id": "115292"
+    },
+    "13defe73-bb5c-4f19-b410-7dfd34cdf431": {
+      "fill_id": "13defe73-bb5c-4f19-b410-7dfd34cdf431",
+      "symbol": "PF_ONDOUSD",
+      "side": "sell",
+      "order_id": "a377d600-1cf0-41e7-8e31-b9baf9d00de6",
+      "cliOrdId": "ONDOUSDT_20261215_CB_001",
+      "size": 200,
+      "price": 0.2104,
+      "fillTime": "2026-12-17T14:54:24.617Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "3356613"
     }
   },
   "snapshots": [
@@ -45253,8 +45311,16 @@
       "unrealized": 0.49433001322100933,
       "realized": -31.6532,
       "total": -31.1589
+    },
+    {
+      "ts": "2026-12-17T14:55:41Z",
+      "equity": 467.41756584866766,
+      "available": 353.8728918486676,
+      "unrealized": -1.037099699451163,
+      "realized": -33.8145,
+      "total": -34.8516
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T14:18:30Z"
+  "updated": "2026-12-17T14:55:41Z"
 }
