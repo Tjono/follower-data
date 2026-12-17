@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T17:18:45+00:00",
+  "generated_at_utc": "2026-12-17T17:23:47+00:00",
   "venue": "Kraken",
   "all_time": {
     "total_trades": 181,
@@ -45,8 +45,8 @@
       "days_active": 58,
       "pnl_per_day": 0.92,
       "status": "active",
-      "open": 1,
-      "pending": 4
+      "open": 2,
+      "pending": 3
     },
     "Mong": {
       "n": 0,
@@ -85,8 +85,8 @@
       "wr": 56.5,
       "pnl": 53.08,
       "pnl_per_day": 0.92,
-      "open": 1,
-      "pending": 4
+      "open": 2,
+      "pending": 3
     },
     {
       "name": "Mong",
@@ -2160,11 +2160,11 @@
       },
       {
         "iso": "2026-12-17",
-        "pct": -7.278
+        "pct": -7.256
       }
     ],
     "ours_pct": -33.974,
-    "spx_pct": -7.278,
+    "spx_pct": -7.256,
     "spx_last_close_iso": "2026-12-17"
   },
   "by_direction": {
@@ -2421,12 +2421,12 @@
     }
   ],
   "live_positions": {
-    "open_count": 3,
+    "open_count": 4,
     "open_long": 1,
-    "open_short": 2,
-    "pending_count": 15,
-    "capital_open_usd": 62.28,
-    "capital_pending_usd": 335.78
+    "open_short": 3,
+    "pending_count": 14,
+    "capital_open_usd": 85.1,
+    "capital_pending_usd": 312.96
   },
   "macro": {
     "vix": null,

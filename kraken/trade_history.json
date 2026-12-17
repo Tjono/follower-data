@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.6782636935360007,
+      "unrealized_pnl": 1.5297192634687964,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": 0.022210827979999737,
+      "unrealized_pnl": 0.0399017362700016,
       "fee_asset": [
         "usd"
       ],
@@ -6295,11 +6295,40 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": -1.0901772199999993,
+      "unrealized_pnl": -1.1717158319999976,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "APTUSDT_20261210_CB_001": {
+      "position_id": "APTUSDT_20261210_CB_001",
+      "braam_trade_id": "APTUSDT_20261210_CB_001",
+      "coin": "APTUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.3554,
+      "entry_size": 192.6,
+      "exit_size": 0,
+      "opened_at": "2026-12-17T17:22:26Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 22.81668,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0137,
+      "funding_usd": null,
+      "fill_ids": [
+        "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
+      ],
+      "unrealized_pnl": -0.002083234788000099,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -18749,6 +18778,20 @@
       "realized_pnl": -3.48508,
       "realized_funding": 0.00073686263,
       "sequence_id": "1422507"
+    },
+    "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e": {
+      "fill_id": "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e",
+      "symbol": "PF_APTUSD",
+      "side": "sell",
+      "order_id": "a379ae11-65ee-455a-94d2-2a27fabec293",
+      "cliOrdId": "APTUSDT_20261210_CB_001",
+      "size": 192.6,
+      "price": 0.3554,
+      "fillTime": "2026-12-17T17:22:26.262Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "1518078"
     }
   },
   "snapshots": [
@@ -45399,8 +45442,16 @@
       "unrealized": 0.6190860502103696,
       "realized": -38.2545,
       "total": -37.6354
+    },
+    {
+      "ts": "2026-12-17T17:23:46Z",
+      "equity": 465.4679653645396,
+      "available": 359.1457633645397,
+      "unrealized": 0.39674212975166984,
+      "realized": -38.2545,
+      "total": -37.8578
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T17:18:43Z"
+  "updated": "2026-12-17T17:23:46Z"
 }
