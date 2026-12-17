@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 3.101806725100796,
+      "unrealized_pnl": 3.4812117081919953,
       "fee_asset": [
         "usd"
       ],
@@ -5692,7 +5692,7 @@
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd",
         "b587216a-c500-4e9e-be4d-9fc9d057f40c"
       ],
-      "unrealized_pnl": 3.3023139997980007,
+      "unrealized_pnl": 3.3463929746940027,
       "fee_asset": [
         "usd"
       ],
@@ -5911,7 +5911,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": -0.15881242640730278,
+      "unrealized_pnl": -0.48304069228599783,
       "fee_asset": [
         "usd"
       ],
@@ -6132,7 +6132,7 @@
       "fill_ids": [
         "5c1abfe4-cba7-4015-8c79-eacad85ac639"
       ],
-      "unrealized_pnl": 0.15966067253999983,
+      "unrealized_pnl": 0.14929449341999956,
       "fee_asset": [
         "usd"
       ],
@@ -6229,7 +6229,7 @@
         "9c66f6a4-f9fc-4a22-bd48-761e37453bbd",
         "efc4c49f-5eed-4165-aaef-3ee7ef7f6034"
       ],
-      "unrealized_pnl": -0.7738141633799912,
+      "unrealized_pnl": -0.40811922688999996,
       "fee_asset": [
         "usd"
       ],
@@ -6262,7 +6262,8 @@
       ],
       "fee_asset": [
         "usd"
-      ]
+      ],
+      "pnl_basis": null
     }
   },
   "orders": {
@@ -11394,6 +11395,24 @@
       "entry_price": 1401.3,
       "resting_at": "2026-12-16T22:07:49Z",
       "braam_trade_id": "ETHUSDT_20261216_CB_001",
+      "status": "RESTING"
+    },
+    "a37aaf8a-0309-4961-903b-4383a152e886": {
+      "order_id": "a37aaf8a-0309-4961-903b-4383a152e886",
+      "coin": "NEARUSDT",
+      "direction": "Short",
+      "entry_price": 2.5914,
+      "resting_at": "2026-12-17T02:07:43Z",
+      "braam_trade_id": "NEARUSDT_20261215_CJ_001",
+      "status": "RESTING"
+    },
+    "a37aaf85-b847-4f20-90ad-ca1813af15df": {
+      "order_id": "a37aaf85-b847-4f20-90ad-ca1813af15df",
+      "coin": "ETHUSDT",
+      "direction": "Short",
+      "entry_price": 1526.8,
+      "resting_at": "2026-12-17T02:07:41Z",
+      "braam_trade_id": "ETHUSDT_20261214_CJ_001",
       "status": "RESTING"
     }
   },
@@ -44945,8 +44964,16 @@
       "unrealized": 5.629127550657803,
       "realized": -34.7181,
       "total": -29.089
+    },
+    {
+      "ts": "2026-12-17T02:08:18Z",
+      "equity": 475.6855999111826,
+      "available": 357.62439691118266,
+      "unrealized": 6.09003313204618,
+      "realized": -34.7181,
+      "total": -28.6281
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T01:44:34Z"
+  "updated": "2026-12-17T02:08:18Z"
 }
