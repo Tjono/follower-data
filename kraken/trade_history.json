@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.4167052697552027,
+      "unrealized_pnl": 1.2876722168751986,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.08059852900000042,
+      "unrealized_pnl": -0.054522008529998445,
       "fee_asset": [
         "usd"
       ],
@@ -6295,7 +6295,7 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": -0.5876444179999996,
+      "unrealized_pnl": -0.6087044200000002,
       "fee_asset": [
         "usd"
       ],
@@ -6325,11 +6325,40 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": 1.1087181804779995,
+      "unrealized_pnl": 1.0720435985639991,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "XRPUSDT_20261211_CJ_001": {
+      "position_id": "XRPUSDT_20261211_CJ_001",
+      "braam_trade_id": "XRPUSDT_20261211_CJ_001",
+      "coin": "XRPUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 0.7863,
+      "entry_size": 53.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-17T20:20:15Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 13.8913,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0083,
+      "funding_usd": null,
+      "fill_ids": [
+        "59338a2b-8714-4133-81bf-03603d75d6c2"
+      ],
+      "unrealized_pnl": 0.01866303840000083,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -18820,6 +18849,20 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "1518078"
+    },
+    "59338a2b-8714-4133-81bf-03603d75d6c2": {
+      "fill_id": "59338a2b-8714-4133-81bf-03603d75d6c2",
+      "symbol": "PF_XRPUSD",
+      "side": "sell",
+      "order_id": "a37628d3-88cb-4476-8cb5-ad6cc367416e",
+      "cliOrdId": "XRPUSDT_20261211_CJ_001#1797278863262",
+      "size": 53,
+      "price": 0.7863,
+      "fillTime": "2026-12-17T20:20:15.577Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "41247268"
     }
   },
   "snapshots": [
@@ -45526,8 +45569,16 @@
       "unrealized": 1.8586532096880775,
       "realized": -38.2545,
       "total": -36.3958
+    },
+    {
+      "ts": "2026-12-17T20:22:02Z",
+      "equity": 467.3990757772058,
+      "available": 352.61511477720575,
+      "unrealized": 1.7111892583617605,
+      "realized": -38.2545,
+      "total": -36.5433
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T20:18:39Z"
+  "updated": "2026-12-17T20:22:02Z"
 }
