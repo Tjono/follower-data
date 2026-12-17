@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-16T23:18:35Z",
+  "last_updated_iso": "2026-12-17T00:07:36Z",
   "freshness": {
-    "engine_run_iso": "2026-12-16T23:18:00Z",
+    "engine_run_iso": "2026-12-17T00:07:03Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-16T22:07:00Z",
+    "feed_generated_iso": "2026-12-17T00:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-16T23:18:35Z",
+    "published_iso": "2026-12-17T00:07:36Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 11.9919,
-    "equity": 478.0366,
-    "available": 355.701,
-    "position_margin": 36.2446
+    "unrealized_pnl": 10.8497,
+    "equity": 477.4256,
+    "available": 358.6657,
+    "position_margin": 32.6689
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 21,
-    "in_sync": 21,
+    "checked": 20,
+    "in_sync": 20,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "35s ago",
+      "value": "33s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "71 min old",
+      "value": "1 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (338 records, 15 resting, 6 open, 176 closed)",
+      "value": "OK (338 records, 15 resting, 5 open, 177 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$478.04",
+      "value": "$477.43",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (6 open)",
+      "value": "all protected (5 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.024% per side",
+      "value": "measured 0.025% per side",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "22 (11 margin cap, 8 coin slot taken, 3 coin not listed)",
+      "value": "22 (10 margin cap, 9 coin slot taken, 3 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -522,40 +522,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
-    },
-    {
-      "trade_id": "AVAXUSDT_20261214_CB_001",
-      "coin": "AVAXUSDT",
-      "direction": "Short",
-      "entry_price": 5.75831205,
-      "sl": 5.68916251,
-      "tp1": 5.551,
-      "tp2": 5.135,
-      "capital_usd": 23.84,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-14",
-      "time_activated_utc": "00:12",
-      "date_opened": "2026-12-14",
-      "time_opened_utc": "00:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 5.758,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 1.28547,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-14T00:12:52.060000+00:00"
     },
     {
       "trade_id": "XLMUSDT_20261214_CB_001",
@@ -4932,6 +4898,29 @@
       "close_cause": null,
       "margin_usd": 24.3333,
       "leverage": 3
+    },
+    {
+      "trade_id": "AVAXUSDT_20261214_CB_001",
+      "coin": "AVAXUSDT",
+      "direction": "Short",
+      "status": "STOPPED_AFTER_TP1",
+      "pnl_usd": 1.64,
+      "close_reason": "tp1_breakeven",
+      "date_closed": "2026-12-17",
+      "time_closed_utc": "00:00",
+      "trading_system": "Braam",
+      "live_entry_fill": 5.758,
+      "live_exit_fill": 5.691,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0492,
+      "live_funding_usd": -0.0156,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-17T00:00:24Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 23.8381,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -4985,11 +4974,11 @@
       "direction": "Short",
       "trading_system": "John",
       "entry_price": 1526.83934611,
-      "reason_code": "margin_cap",
-      "reason": "Not enough free margin on Kraken for another trade right now.",
-      "reason_short": "margin cap reached",
+      "reason_code": "coin_slot_taken",
+      "reason": "The engine runs one trade per coin on Kraken and ETH already has one (ETHUSDT_20261216_CB_001 is resting).",
+      "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-16T20:07:23Z",
-      "last_seen_iso": "2026-12-16T21:48:32Z"
+      "last_seen_iso": "2026-12-17T00:07:03Z"
     },
     {
       "trade_id": "APTUSDT_20261215_CJ_001",
@@ -5250,29 +5239,23 @@
       "direction": "Short",
       "trading_system": "Braam",
       "entry_price": 1.09214908
-    },
-    {
-      "coin": "AVAXUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 5.75831205
     }
   ],
   "stats": {
-    "realized_pnl_usd": -36.35,
-    "realized_pnl_pct": -1.31,
+    "realized_pnl_usd": -34.72,
+    "realized_pnl_pct": -1.24,
     "peak_capital_usd": 276.03,
     "peak_concurrent": 12,
     "peak_date": "2026-12-02",
     "deployed_trades": 182,
-    "return_on_peak_pct": -13.17,
-    "win_rate_pct": 31.2,
-    "closed_count": 176,
+    "return_on_peak_pct": -12.58,
+    "win_rate_pct": 31.6,
+    "closed_count": 177,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 54.98,
-        "win_rate_pct": 58.5,
-        "closed_count": 41
+        "realized_pnl_usd": 56.61,
+        "win_rate_pct": 59.5,
+        "closed_count": 42
       },
       "John": {
         "realized_pnl_usd": -91.33,
@@ -5287,30 +5270,43 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T22:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "feed_generated_utc": "2026-12-17T00:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T22:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "feed_generated_utc": "2026-12-17T00:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-16T22:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "feed_generated_utc": "2026-12-17T00:06Z",
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-16T23:18:35Z",
+    "updated_iso": "2026-12-17T00:07:36Z",
     "trades": [
+      {
+        "trade_id": "AVAXUSDT_20261214_CB_001",
+        "coin": "AVAXUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 6.866,
+          "pnl_usd": 1.6367,
+          "margin_usd": 23.8381
+        },
+        "mexc": null
+      },
       {
         "trade_id": "ETHUSDT_20261216_CB_001",
         "coin": "ETHUSDT",
@@ -5594,19 +5590,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 23.92
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "AVAXUSDT_20261214_CB_001",
-        "coin": "AVAXUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 23.8381
         },
         "mexc": null
       },
