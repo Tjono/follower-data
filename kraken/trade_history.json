@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.6368984926335999,
+      "unrealized_pnl": 1.6689629818528011,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.0773610107599998,
+      "unrealized_pnl": -0.09954135191000013,
       "fee_asset": [
         "usd"
       ],
@@ -6295,7 +6295,7 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": -0.7001816080000001,
+      "unrealized_pnl": -0.44334914999999975,
       "fee_asset": [
         "usd"
       ],
@@ -6325,7 +6325,7 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": 1.3293556365779988,
+      "unrealized_pnl": 1.1806820052479998,
       "fee_asset": [
         "usd"
       ],
@@ -11524,6 +11524,33 @@
       "entry_price": 0.04515,
       "resting_at": "2026-12-17T16:08:28Z",
       "braam_trade_id": "HBARUSDT_20261217_CJ_001",
+      "status": "RESTING"
+    },
+    "a37c31dc-cac8-4b12-99d2-4b28809e7e16": {
+      "order_id": "a37c31dc-cac8-4b12-99d2-4b28809e7e16",
+      "coin": "XLMUSDT",
+      "direction": "Long",
+      "entry_price": 0.11695,
+      "resting_at": "2026-12-17T20:07:58Z",
+      "braam_trade_id": "XLMUSDT_20261217_CJ_002",
+      "status": "RESTING"
+    },
+    "a37c31d8-8f79-4080-939c-4e501957bf5c": {
+      "order_id": "a37c31d8-8f79-4080-939c-4e501957bf5c",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "entry_price": 0.1013,
+      "resting_at": "2026-12-17T20:07:55Z",
+      "braam_trade_id": "ALGOUSDT_20261217_CJ_001",
+      "status": "RESTING"
+    },
+    "a37c31d1-7711-42d8-b3b5-b1339baf74ab": {
+      "order_id": "a37c31d1-7711-42d8-b3b5-b1339baf74ab",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "entry_price": 47971.0,
+      "resting_at": "2026-12-17T20:07:50Z",
+      "braam_trade_id": "BTCUSDT_20261211_CJ_001",
       "status": "RESTING"
     }
   },
@@ -45483,8 +45510,16 @@
       "unrealized": 2.1902442854903117,
       "realized": -38.2545,
       "total": -36.0643
+    },
+    {
+      "ts": "2026-12-17T20:08:31Z",
+      "equity": 467.9940998122192,
+      "available": 353.2101388122192,
+      "unrealized": 2.3074234474099917,
+      "realized": -38.2545,
+      "total": -35.9471
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T19:18:27Z"
+  "updated": "2026-12-17T20:08:31Z"
 }
