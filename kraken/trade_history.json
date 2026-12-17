@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 3.652154763048002,
+      "unrealized_pnl": 3.101806725100796,
       "fee_asset": [
         "usd"
       ],
@@ -5692,7 +5692,7 @@
         "209ac83b-1d0a-4ac3-b14f-fe87e2bbc0cd",
         "b587216a-c500-4e9e-be4d-9fc9d057f40c"
       ],
-      "unrealized_pnl": 3.6884190651770044,
+      "unrealized_pnl": 3.3023139997980007,
       "fee_asset": [
         "usd"
       ],
@@ -5911,7 +5911,7 @@
       "fill_ids": [
         "baf185ff-cd27-4803-8bbf-c4b200cb5eef"
       ],
-      "unrealized_pnl": 1.0226087366790975,
+      "unrealized_pnl": -0.15881242640730278,
       "fee_asset": [
         "usd"
       ],
@@ -6132,7 +6132,7 @@
       "fill_ids": [
         "5c1abfe4-cba7-4015-8c79-eacad85ac639"
       ],
-      "unrealized_pnl": 2.379266467019995,
+      "unrealized_pnl": 0.15966067253999983,
       "fee_asset": [
         "usd"
       ],
@@ -6229,11 +6229,40 @@
         "9c66f6a4-f9fc-4a22-bd48-761e37453bbd",
         "efc4c49f-5eed-4165-aaef-3ee7ef7f6034"
       ],
-      "unrealized_pnl": -0.7894640421000011,
+      "unrealized_pnl": -0.7738141633799912,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "CAKEUSDT_20261214_CB_001": {
+      "position_id": "CAKEUSDT_20261214_CB_001",
+      "braam_trade_id": "CAKEUSDT_20261214_CB_001",
+      "coin": "CAKEUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 1.3857,
+      "entry_size": 51.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-17T01:43:37Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.5569,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0142,
+      "funding_usd": null,
+      "fill_ids": [
+        "2df33ad0-ebdf-4617-a363-50f33576045c",
+        "d2f75794-4b99-4e5e-944a-b4ae3512c816"
+      ],
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -18494,6 +18523,34 @@
       "realized_pnl": 0.41607,
       "realized_funding": 5.0172e-06,
       "sequence_id": "12053547"
+    },
+    "d2f75794-4b99-4e5e-944a-b4ae3512c816": {
+      "fill_id": "d2f75794-4b99-4e5e-944a-b4ae3512c816",
+      "symbol": "PF_CAKEUSD",
+      "side": "sell",
+      "order_id": "a37628e0-e913-4d5a-aa8a-02fa01f79443",
+      "cliOrdId": "CAKEUSDT_20261214_CB_001",
+      "size": 10,
+      "price": 1.3857,
+      "fillTime": "2026-12-17T01:43:37.628Z",
+      "fillType": "maker",
+      "realized_pnl": 0.534,
+      "realized_funding": -6.543e-08,
+      "sequence_id": "115224"
+    },
+    "2df33ad0-ebdf-4617-a363-50f33576045c": {
+      "fill_id": "2df33ad0-ebdf-4617-a363-50f33576045c",
+      "symbol": "PF_CAKEUSD",
+      "side": "sell",
+      "order_id": "a37628e0-e913-4d5a-aa8a-02fa01f79443",
+      "cliOrdId": "CAKEUSDT_20261214_CB_001",
+      "size": 41,
+      "price": 1.3857,
+      "fillTime": "2026-12-17T01:43:37.425Z",
+      "fillType": "maker",
+      "realized_pnl": 2.1894,
+      "realized_funding": -0.0035045558,
+      "sequence_id": "115223"
     }
   },
   "snapshots": [
@@ -44880,8 +44937,16 @@
       "unrealized": 9.95066795882555,
       "realized": -34.7181,
       "total": -24.7674
+    },
+    {
+      "ts": "2026-12-17T01:44:34Z",
+      "equity": 475.1259725794243,
+      "available": 363.16077957942423,
+      "unrealized": 5.629127550657803,
+      "realized": -34.7181,
+      "total": -29.089
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-17T01:18:27Z"
+  "updated": "2026-12-17T01:44:34Z"
 }
