@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.8639729681136032,
+      "unrealized_pnl": 1.8532662346031976,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.03201819312999854,
+      "unrealized_pnl": -0.028205219899998468,
       "fee_asset": [
         "usd"
       ],
@@ -6295,7 +6295,7 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": -0.8862181999999996,
+      "unrealized_pnl": -0.865265195999998,
       "fee_asset": [
         "usd"
       ],
@@ -6325,7 +6325,7 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": -1.128024932202006,
+      "unrealized_pnl": -1.194782520887999,
       "fee_asset": [
         "usd"
       ],
@@ -6355,7 +6355,7 @@
       "fill_ids": [
         "59338a2b-8714-4133-81bf-03603d75d6c2"
       ],
-      "unrealized_pnl": 0.8671010341100008,
+      "unrealized_pnl": 0.8127780730200019,
       "fee_asset": [
         "usd"
       ],
@@ -6386,7 +6386,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 2.5077531062399983,
+      "unrealized_pnl": 2.5671471539699984,
       "fee_asset": [
         "usd"
       ],
@@ -6448,7 +6448,7 @@
         "f9dee85b-21d6-494b-9a80-67b9af785204",
         "3044d219-ae92-4424-9deb-64d1d59d8ca2"
       ],
-      "unrealized_pnl": 0.7713171706800005,
+      "unrealized_pnl": 0.695526579839999,
       "fee_asset": [
         "usd"
       ],
@@ -6478,11 +6478,40 @@
       "fill_ids": [
         "4f022e48-093f-42b8-b96c-9e50691dd785"
       ],
-      "unrealized_pnl": 0.31726286725500197,
+      "unrealized_pnl": 0.27060009741000224,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "UNIUSDT_20261213_CJ_002": {
+      "position_id": "UNIUSDT_20261213_CJ_002",
+      "braam_trade_id": "UNIUSDT_20261213_CJ_002",
+      "coin": "UNIUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 4.263,
+      "entry_size": 16.7,
+      "exit_size": 0,
+      "opened_at": "2026-12-18T20:28:09Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.7307,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0142,
+      "funding_usd": null,
+      "fill_ids": [
+        "97a04afa-0f20-46c2-9422-6df146b99aac"
+      ],
+      "unrealized_pnl": -0.04544311866099573,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -19202,6 +19231,20 @@
       "realized_pnl": 3.47358,
       "realized_funding": 0.00154532599,
       "sequence_id": "1425881"
+    },
+    "97a04afa-0f20-46c2-9422-6df146b99aac": {
+      "fill_id": "97a04afa-0f20-46c2-9422-6df146b99aac",
+      "symbol": "PF_UNIUSD",
+      "side": "sell",
+      "order_id": "a3732439-835a-4066-b3fb-fc68478eefef",
+      "cliOrdId": "UNIUSDT_20261213_CJ_002",
+      "size": 16.7,
+      "price": 4.263,
+      "fillTime": "2026-12-18T20:28:09.941Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "10042038"
     }
   },
   "snapshots": [
@@ -46308,8 +46351,16 @@
       "unrealized": 4.2812812853416355,
       "realized": -39.0477,
       "total": -34.7664
+    },
+    {
+      "ts": "2026-12-18T20:29:59Z",
+      "equity": 470.49840697818235,
+      "available": 349.0100799781823,
+      "unrealized": 4.065846953247555,
+      "realized": -39.0477,
+      "total": -34.9819
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-18T20:18:49Z"
+  "updated": "2026-12-18T20:29:59Z"
 }

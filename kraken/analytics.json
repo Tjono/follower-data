@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T20:18:53+00:00",
+  "generated_at_utc": "2026-12-18T20:30:01+00:00",
   "venue": "Kraken",
   "all_time": {
     "total_trades": 182,
@@ -32,8 +32,8 @@
       "days_active": 73,
       "pnl_per_day": -1.25,
       "status": "active",
-      "open": 4,
-      "pending": 12
+      "open": 5,
+      "pending": 11
     },
     "Braam": {
       "n": 47,
@@ -73,8 +73,8 @@
       "wr": 23.0,
       "pnl": -91.33,
       "pnl_per_day": -1.25,
-      "open": 4,
-      "pending": 12
+      "open": 5,
+      "pending": 11
     },
     {
       "name": "Braam",
@@ -2174,11 +2174,11 @@
       },
       {
         "iso": "2026-12-18",
-        "pct": -5.505
+        "pct": -5.495
       }
     ],
     "ours_pct": -34.678,
-    "spx_pct": -5.505,
+    "spx_pct": -5.495,
     "spx_last_close_iso": "2026-12-18"
   },
   "by_direction": {
@@ -2435,12 +2435,12 @@
     }
   ],
   "live_positions": {
-    "open_count": 8,
+    "open_count": 9,
     "open_long": 2,
-    "open_short": 6,
-    "pending_count": 13,
-    "capital_open_usd": 165.26,
-    "capital_pending_usd": 302.88
+    "open_short": 7,
+    "pending_count": 12,
+    "capital_open_usd": 188.99,
+    "capital_pending_usd": 279.14
   },
   "macro": {
     "vix": null,
