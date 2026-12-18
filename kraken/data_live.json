@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-18T03:48:42Z",
+  "last_updated_iso": "2026-12-18T04:08:01Z",
   "freshness": {
-    "engine_run_iso": "2026-12-18T03:48:03Z",
+    "engine_run_iso": "2026-12-18T04:07:08Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-18T02:06:00Z",
+    "feed_generated_iso": "2026-12-18T04:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-18T03:48:42Z",
+    "published_iso": "2026-12-18T04:08:01Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 8.1904,
-    "equity": 474.0518,
-    "available": 360.4624,
+    "unrealized_pnl": 8.4156,
+    "equity": 474.2993,
+    "available": 360.7099,
     "position_margin": 29.5626
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 20,
-    "in_sync": 20,
+    "checked": 21,
+    "in_sync": 21,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "39s ago",
+      "value": "53s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "102 min old",
+      "value": "2 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (349 records, 14 resting, 6 open, 181 closed)",
+      "value": "OK (350 records, 15 resting, 6 open, 181 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$474.05",
+      "value": "$474.30",
       "status": "ok",
       "action": null
     },
@@ -85,7 +85,7 @@
       "key": "orphan_orders",
       "tier": 1,
       "label": "Order reconciliation",
-      "value": "in sync (14 resting = journal)",
+      "value": "in sync (15 resting = journal)",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "23 (11 margin cap, 9 coin slot taken, 3 coin not listed)",
+      "value": "24 (12 margin cap, 9 coin slot taken, 3 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -794,6 +794,40 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
+    },
+    {
+      "trade_id": "BNBUSDT_20261218_CJ_002",
+      "coin": "BNBUSDT",
+      "direction": "Long",
+      "entry_price": 424.0325,
+      "sl": 415.39269566,
+      "tp1": 468.08912102,
+      "tp2": 503.16343638,
+      "capital_usd": 23.71,
+      "leverage": 3,
+      "trading_system": "John",
+      "track_only": false,
+      "status": "PENDING",
+      "price_at_run": null,
+      "date_activated": null,
+      "time_activated_utc": null,
+      "date_opened": "2026-12-18",
+      "time_opened_utc": "04:02",
+      "conviction": "MEDIUM",
+      "tp1_hit": null,
+      "sl_moved_to_be": null,
+      "pnl_tp1_realized_usd": null,
+      "tp2_hit": null,
+      "pnl_tp1_estimated": null,
+      "live_executed": null,
+      "live_entry_fill": null,
+      "live_exit_fill": null,
+      "live_entry_slippage_pct": null,
+      "live_fees_usd": null,
+      "live_funding_usd": null,
+      "live_tp1_pnl_usd": null,
+      "rehearsal": false,
+      "live_filled_ts": null
     }
   ],
   "dry_run_plans": [],
@@ -822,6 +856,19 @@
       "conviction": "MEDIUM",
       "track_only": false,
       "iso": "2026-12-18T00:02:00Z",
+      "rehearsal": false
+    },
+    {
+      "trade_id": "BNBUSDT_20261218_CJ_002",
+      "coin": "BNBUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 424.0325,
+      "tp1": 468.08912102,
+      "sl": 415.39269566,
+      "conviction": "MEDIUM",
+      "track_only": false,
+      "iso": "2026-12-18T04:02:00Z",
       "rehearsal": false
     }
   ],
@@ -5066,13 +5113,6 @@
   ],
   "recent_cancels": [
     {
-      "coin": "LTCUSDT",
-      "direction": "Short",
-      "trading_system": "John",
-      "close_reason": "the feed cancelled it (CANCELLED: Signal direction flipped to Long (5/8 signals)",
-      "iso": "2026-12-16T04:07:17Z"
-    },
-    {
       "coin": "NEARUSDT",
       "direction": "Short",
       "trading_system": "Braam",
@@ -5130,6 +5170,18 @@
     }
   ],
   "recent_skips": [
+    {
+      "trade_id": "LTCUSDT_20261218_CJ_002",
+      "coin": "LTCUSDT",
+      "direction": "Long",
+      "trading_system": "John",
+      "entry_price": 39.49883189,
+      "reason_code": "margin_cap",
+      "reason": "Not enough free margin on Kraken for another trade right now.",
+      "reason_short": "margin cap reached",
+      "iso": "2026-12-18T04:07:08Z",
+      "last_seen_iso": "2026-12-18T04:07:08Z"
+    },
     {
       "trade_id": "NEARUSDT_20261218_CB_001",
       "coin": "NEARUSDT",
@@ -5437,37 +5489,50 @@
         "closed_count": 135
       }
     },
-    "live_trade_count_total": 201,
-    "live_real_count": 201,
+    "live_trade_count_total": 202,
+    "live_real_count": 202,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-18T02:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-18T04:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-18T02:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-18T04:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-18T02:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-18T04:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-18T03:48:42Z",
+    "updated_iso": "2026-12-18T04:08:01Z",
     "trades": [
+      {
+        "trade_id": "BNBUSDT_20261218_CJ_002",
+        "coin": "BNBUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "RESTING",
+          "ret_pct": null,
+          "pnl_usd": null,
+          "margin_usd": 23.71
+        },
+        "mexc": null
+      },
       {
         "trade_id": "TRXUSDT_20261218_CB_001",
         "coin": "TRXUSDT",
