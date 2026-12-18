@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 3.923278616496,
+      "unrealized_pnl": 4.005363166771203,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.4485667144200003,
+      "unrealized_pnl": -0.42698744615999895,
       "fee_asset": [
         "usd"
       ],
@@ -6295,7 +6295,7 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": 1.437845900000001,
+      "unrealized_pnl": 1.3318219379999996,
       "fee_asset": [
         "usd"
       ],
@@ -6325,7 +6325,7 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": 2.2715847338759936,
+      "unrealized_pnl": 2.0461589836920018,
       "fee_asset": [
         "usd"
       ],
@@ -6355,7 +6355,7 @@
       "fill_ids": [
         "59338a2b-8714-4133-81bf-03603d75d6c2"
       ],
-      "unrealized_pnl": 1.8053241610599997,
+      "unrealized_pnl": 1.8176868726900004,
       "fee_asset": [
         "usd"
       ],
@@ -6386,7 +6386,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 3.5078223307499994,
+      "unrealized_pnl": 3.6250253016299965,
       "fee_asset": [
         "usd"
       ],
@@ -6416,11 +6416,40 @@
       "fill_ids": [
         "370275bf-1d4a-4b28-bc79-b0fadad2b5c8"
       ],
-      "unrealized_pnl": -0.2522062519999997,
+      "unrealized_pnl": -0.3253780639999919,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "ALGOUSDT_20261217_CJ_001": {
+      "position_id": "ALGOUSDT_20261217_CJ_001",
+      "braam_trade_id": "ALGOUSDT_20261217_CJ_001",
+      "coin": "ALGOUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.1013,
+      "entry_size": 692.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-18T13:46:14Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.366533,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.014,
+      "funding_usd": null,
+      "fill_ids": [
+        "f9dee85b-21d6-494b-9a80-67b9af785204"
+      ],
+      "unrealized_pnl": 0.13028609240000316,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -19048,6 +19077,20 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "1309358"
+    },
+    "f9dee85b-21d6-494b-9a80-67b9af785204": {
+      "fill_id": "f9dee85b-21d6-494b-9a80-67b9af785204",
+      "symbol": "PF_ALGOUSD",
+      "side": "buy",
+      "order_id": "a37d892b-66af-4557-b267-a5e2364b0ca1",
+      "cliOrdId": "ALGOUSDT_20261217_CJ_001#1797595674670",
+      "size": 692,
+      "price": 0.1013,
+      "fillTime": "2026-12-18T13:46:14.723Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "1425102"
     }
   },
   "snapshots": [
@@ -46026,8 +46069,16 @@
       "unrealized": 12.263278550417908,
       "realized": -38.2545,
       "total": -25.9912
+    },
+    {
+      "ts": "2026-12-18T13:47:41Z",
+      "equity": 476.76094526175336,
+      "available": 363.1742062617534,
+      "unrealized": 12.205619135753373,
+      "realized": -38.2545,
+      "total": -26.0489
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-18T13:18:42Z"
+  "updated": "2026-12-18T13:47:41Z"
 }
