@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 2.6356798936319956,
+      "unrealized_pnl": 2.9822915949983964,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": -0.2787217714600003,
+      "unrealized_pnl": -0.33680564544000036,
       "fee_asset": [
         "usd"
       ],
@@ -6295,7 +6295,7 @@
       "fill_ids": [
         "13defe73-bb5c-4f19-b410-7dfd34cdf431"
       ],
-      "unrealized_pnl": 0.23649234399999997,
+      "unrealized_pnl": 0.30447862599999875,
       "fee_asset": [
         "usd"
       ],
@@ -6325,7 +6325,7 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": 1.048225345920001,
+      "unrealized_pnl": 1.2438315372419981,
       "fee_asset": [
         "usd"
       ],
@@ -6355,7 +6355,7 @@
       "fill_ids": [
         "59338a2b-8714-4133-81bf-03603d75d6c2"
       ],
-      "unrealized_pnl": 0.7482567151899991,
+      "unrealized_pnl": 0.9879381005600025,
       "fee_asset": [
         "usd"
       ],
@@ -6386,7 +6386,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 1.03412769666,
+      "unrealized_pnl": 1.648972267529998,
       "fee_asset": [
         "usd"
       ],
@@ -11648,6 +11648,15 @@
       "entry_price": 46440.0,
       "resting_at": "2026-12-18T00:07:44Z",
       "braam_trade_id": "BTCUSDT_20261211_CJ_001",
+      "status": "RESTING"
+    },
+    "a37cb250-a1b6-4255-91b3-e573011ff72b": {
+      "order_id": "a37cb250-a1b6-4255-91b3-e573011ff72b",
+      "coin": "TRXUSDT",
+      "direction": "Short",
+      "entry_price": 0.27915,
+      "resting_at": "2026-12-18T02:07:09Z",
+      "braam_trade_id": "TRXUSDT_20261218_CB_001",
       "status": "RESTING"
     }
   },
@@ -45753,8 +45762,16 @@
       "unrealized": 5.424831494598821,
       "realized": -38.2545,
       "total": -32.8297
+    },
+    {
+      "ts": "2026-12-18T02:07:45Z",
+      "equity": 472.8119225576037,
+      "available": 359.22255055760365,
+      "unrealized": 6.831059683934045,
+      "realized": -38.2545,
+      "total": -31.4234
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-18T01:18:31Z"
+  "updated": "2026-12-18T02:07:45Z"
 }
