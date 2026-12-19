@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -0.046593424003203834,
+      "unrealized_pnl": -0.18308252483039725,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": 0.29736149575000104,
+      "unrealized_pnl": 0.3244034317700002,
       "fee_asset": [
         "usd"
       ],
@@ -6341,27 +6341,28 @@
       "leverage": 3,
       "entry_price": 0.7863,
       "entry_size": 53.0,
-      "exit_size": 0,
+      "exit_size": 53.0,
       "opened_at": "2026-12-17T20:20:15Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-19T07:51:02Z",
+      "close_price": 0.7994,
       "margin_usd": 13.8913,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.0083,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -0.6943,
+      "pnl_usd": -0.7176,
+      "tag": "LOSS",
+      "fees_usd": 0.0295,
+      "funding_usd": 0.0062,
       "fill_ids": [
-        "59338a2b-8714-4133-81bf-03603d75d6c2"
+        "59338a2b-8714-4133-81bf-03603d75d6c2",
+        "96515817-098b-44b2-8b98-11828cc2ccda"
       ],
       "unrealized_pnl": -0.5155512952899985,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "XLMUSDT_20261214_CB_001": {
       "position_id": "XLMUSDT_20261214_CB_001",
@@ -6388,7 +6389,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 0.5716302200700003,
+      "unrealized_pnl": 0.634372878899998,
       "fee_asset": [
         "usd"
       ],
@@ -6450,7 +6451,7 @@
         "f9dee85b-21d6-494b-9a80-67b9af785204",
         "3044d219-ae92-4424-9deb-64d1d59d8ca2"
       ],
-      "unrealized_pnl": 0.7020631513199995,
+      "unrealized_pnl": 0.6575223458399991,
       "fee_asset": [
         "usd"
       ],
@@ -6480,7 +6481,7 @@
       "fill_ids": [
         "4f022e48-093f-42b8-b96c-9e50691dd785"
       ],
-      "unrealized_pnl": -2.3384773688450053,
+      "unrealized_pnl": -1.9752113767849995,
       "fee_asset": [
         "usd"
       ],
@@ -6572,7 +6573,7 @@
       "fill_ids": [
         "c4fb18ba-c0d2-4bfb-963d-61cfdbff92bc"
       ],
-      "unrealized_pnl": -1.0915747496011536,
+      "unrealized_pnl": -1.1875811594425505,
       "fee_asset": [
         "usd"
       ],
@@ -6602,7 +6603,7 @@
       "fill_ids": [
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0"
       ],
-      "unrealized_pnl": -0.3703594583999978,
+      "unrealized_pnl": -0.1996248212000043,
       "fee_asset": [
         "usd"
       ],
@@ -12008,6 +12009,51 @@
       "entry_price": 0.05134,
       "resting_at": "2026-12-19T04:07:27Z",
       "braam_trade_id": "DOGEUSDT_20261208_CJ_001",
+      "status": "RESTING"
+    },
+    "a37f3628-5c92-4ebf-83a1-7071c8105ed7": {
+      "order_id": "a37f3628-5c92-4ebf-83a1-7071c8105ed7",
+      "coin": "LTCUSDT",
+      "direction": "Long",
+      "entry_price": 41.76,
+      "resting_at": "2026-12-19T08:07:27Z",
+      "braam_trade_id": "LTCUSDT_20261219_CJ_002",
+      "status": "RESTING"
+    },
+    "a37f3623-fdfe-460f-bd9f-13906f4f1dfc": {
+      "order_id": "a37f3623-fdfe-460f-bd9f-13906f4f1dfc",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.04858,
+      "resting_at": "2026-12-19T08:07:25Z",
+      "braam_trade_id": "DOGEUSDT_20261219_CJ_001",
+      "status": "RESTING"
+    },
+    "a37f361f-2076-4f1e-b1a5-2e04ffefeba6": {
+      "order_id": "a37f361f-2076-4f1e-b1a5-2e04ffefeba6",
+      "coin": "AVAXUSDT",
+      "direction": "Long",
+      "entry_price": 5.982,
+      "resting_at": "2026-12-19T08:07:21Z",
+      "braam_trade_id": "AVAXUSDT_20261219_CJ_002",
+      "status": "RESTING"
+    },
+    "a37f361d-370c-4f8c-9ca6-a3af54386e85": {
+      "order_id": "a37f361d-370c-4f8c-9ca6-a3af54386e85",
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "entry_price": 0.13183,
+      "resting_at": "2026-12-19T08:07:20Z",
+      "braam_trade_id": "ADAUSDT_20261219_CJ_003",
+      "status": "RESTING"
+    },
+    "a37f3618-ffa2-4a1f-bc2f-8fe4685618b9": {
+      "order_id": "a37f3618-ffa2-4a1f-bc2f-8fe4685618b9",
+      "coin": "HBARUSDT",
+      "direction": "Long",
+      "entry_price": 0.04745,
+      "resting_at": "2026-12-19T08:07:17Z",
+      "braam_trade_id": "HBARUSDT_20261217_CJ_001",
       "status": "RESTING"
     }
   },
@@ -19501,6 +19547,20 @@
       "realized_pnl": -3.44754,
       "realized_funding": 0.00187691396,
       "sequence_id": "1519085"
+    },
+    "96515817-098b-44b2-8b98-11828cc2ccda": {
+      "fill_id": "96515817-098b-44b2-8b98-11828cc2ccda",
+      "symbol": "PF_XRPUSD",
+      "side": "buy",
+      "order_id": "a37c36cc-1fd2-4608-b9eb-3a33b9ee979c",
+      "cliOrdId": "XRPUSDT_20261211_CJ_001:SL#1797538905893",
+      "size": 53,
+      "price": 0.7994,
+      "fillTime": "2026-12-19T07:51:02Z",
+      "fillType": "taker",
+      "realized_pnl": -0.6943,
+      "realized_funding": 9.035056e-05,
+      "sequence_id": "41278538"
     }
   },
   "snapshots": [
@@ -46815,8 +46875,16 @@
       "unrealized": -2.790358219976623,
       "realized": -47.3223,
       "total": -50.1127
+    },
+    {
+      "ts": "2026-12-19T08:08:04Z",
+      "equity": 455.1124549761561,
+      "available": 357.81315100892306,
+      "unrealized": -1.9291799454748835,
+      "realized": -48.0399,
+      "total": -49.9691
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-19T07:18:31Z"
+  "updated": "2026-12-19T08:08:04Z"
 }
