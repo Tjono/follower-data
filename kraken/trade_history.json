@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": 1.1527887863759951,
+      "unrealized_pnl": 0.770597109939199,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": 0.0803397395900014,
+      "unrealized_pnl": 0.12519391401000024,
       "fee_asset": [
         "usd"
       ],
@@ -6326,7 +6326,7 @@
       "fill_ids": [
         "ed1cbd50-cc44-4b29-ab0d-cac4320a0d2e"
       ],
-      "unrealized_pnl": -2.166300720053997,
+      "unrealized_pnl": -2.652661676340004,
       "fee_asset": [
         "usd"
       ],
@@ -6356,7 +6356,7 @@
       "fill_ids": [
         "59338a2b-8714-4133-81bf-03603d75d6c2"
       ],
-      "unrealized_pnl": 0.3212187212700004,
+      "unrealized_pnl": 0.08728157236000011,
       "fee_asset": [
         "usd"
       ],
@@ -6387,7 +6387,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 1.4180157085499958,
+      "unrealized_pnl": 1.1696342804999973,
       "fee_asset": [
         "usd"
       ],
@@ -6449,7 +6449,7 @@
         "f9dee85b-21d6-494b-9a80-67b9af785204",
         "3044d219-ae92-4424-9deb-64d1d59d8ca2"
       ],
-      "unrealized_pnl": 0.5174170799399996,
+      "unrealized_pnl": 0.7107598864799989,
       "fee_asset": [
         "usd"
       ],
@@ -6479,7 +6479,7 @@
       "fill_ids": [
         "4f022e48-093f-42b8-b96c-9e50691dd785"
       ],
-      "unrealized_pnl": -1.8764104872999958,
+      "unrealized_pnl": -2.1227160948700003,
       "fee_asset": [
         "usd"
       ],
@@ -6546,6 +6546,35 @@
         "usd"
       ],
       "pnl_basis": "net"
+    },
+    "BTCUSDT_20261211_CJ_001": {
+      "position_id": "BTCUSDT_20261211_CJ_001",
+      "braam_trade_id": "BTCUSDT_20261211_CJ_001",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 46440.0,
+      "entry_size": 0.0015,
+      "exit_size": 0,
+      "opened_at": "2026-12-19T01:29:14Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.22,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0139,
+      "funding_usd": null,
+      "fill_ids": [
+        "c4fb18ba-c0d2-4bfb-963d-61cfdbff92bc"
+      ],
+      "unrealized_pnl": -0.3678695408454769,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -19362,6 +19391,20 @@
       "realized_pnl": -1.2098,
       "realized_funding": 0.00024663817,
       "sequence_id": "78870239"
+    },
+    "c4fb18ba-c0d2-4bfb-963d-61cfdbff92bc": {
+      "fill_id": "c4fb18ba-c0d2-4bfb-963d-61cfdbff92bc",
+      "symbol": "PF_XBTUSD",
+      "side": "sell",
+      "order_id": "a37c879c-6681-46b3-b799-b2a34f2dd3e6",
+      "cliOrdId": "BTCUSDT_20261211_CJ_001#1797552463502",
+      "size": 0.0015,
+      "price": 46440,
+      "fillTime": "2026-12-19T01:29:14.876Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "117985119"
     }
   },
   "snapshots": [
@@ -46572,8 +46615,16 @@
       "unrealized": -0.5522942597491995,
       "realized": -43.8803,
       "total": -44.4326
+    },
+    {
+      "ts": "2026-12-19T01:30:37Z",
+      "equity": 458.9367926630601,
+      "available": 349.4003333354796,
+      "unrealized": -2.3099125788261934,
+      "realized": -43.8803,
+      "total": -46.1902
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-19T01:18:32Z"
+  "updated": "2026-12-19T01:30:37Z"
 }
