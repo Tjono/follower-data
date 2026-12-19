@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 0.3742528866839933,
+      "unrealized_pnl": 0.47679017900399284,
       "fee_asset": [
         "usd"
       ],
@@ -5629,7 +5629,7 @@
       "fill_ids": [
         "10eaa2d9-e01a-4169-9c78-39418ea3e42b"
       ],
-      "unrealized_pnl": -0.2016832786752002,
+      "unrealized_pnl": -0.02330551874720186,
       "fee_asset": [
         "usd"
       ],
@@ -6135,7 +6135,7 @@
         "5c1abfe4-cba7-4015-8c79-eacad85ac639",
         "0b418d84-4b65-4084-bc84-5332175e5c06"
       ],
-      "unrealized_pnl": 0.2557454166299993,
+      "unrealized_pnl": 0.18873451894000026,
       "fee_asset": [
         "usd"
       ],
@@ -6389,7 +6389,7 @@
         "fdf8fb77-af65-4b07-82b6-3d1c8fd72aeb",
         "7ef05dda-37d3-4ff8-b927-1b3ea2aadefc"
       ],
-      "unrealized_pnl": 1.3584709681799965,
+      "unrealized_pnl": 1.4916214999500004,
       "fee_asset": [
         "usd"
       ],
@@ -6451,7 +6451,7 @@
         "f9dee85b-21d6-494b-9a80-67b9af785204",
         "3044d219-ae92-4424-9deb-64d1d59d8ca2"
       ],
-      "unrealized_pnl": 0.6368259821399997,
+      "unrealized_pnl": 0.5501445237600007,
       "fee_asset": [
         "usd"
       ],
@@ -6481,7 +6481,7 @@
       "fill_ids": [
         "4f022e48-093f-42b8-b96c-9e50691dd785"
       ],
-      "unrealized_pnl": -2.0069696104999952,
+      "unrealized_pnl": -1.789103107169999,
       "fee_asset": [
         "usd"
       ],
@@ -6573,7 +6573,7 @@
       "fill_ids": [
         "c4fb18ba-c0d2-4bfb-963d-61cfdbff92bc"
       ],
-      "unrealized_pnl": -1.3495202064840597,
+      "unrealized_pnl": -1.0830370232424575,
       "fee_asset": [
         "usd"
       ],
@@ -6603,7 +6603,7 @@
       "fill_ids": [
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0"
       ],
-      "unrealized_pnl": 0.15368647220000045,
+      "unrealized_pnl": 0.3557777339999989,
       "fee_asset": [
         "usd"
       ],
@@ -12119,6 +12119,42 @@
       "entry_price": 0.13183,
       "resting_at": "2026-12-19T12:07:06Z",
       "braam_trade_id": "ADAUSDT_20261219_CJ_004",
+      "status": "RESTING"
+    },
+    "a37fe1e4-a1a2-4895-860b-39453cdd5213": {
+      "order_id": "a37fe1e4-a1a2-4895-860b-39453cdd5213",
+      "coin": "ETHUSDT",
+      "direction": "Long",
+      "entry_price": 1519.8,
+      "resting_at": "2026-12-19T16:07:40Z",
+      "braam_trade_id": "ETHUSDT_20261219_CJ_003",
+      "status": "RESTING"
+    },
+    "a37fe1e2-7c2b-4022-a4e1-fc42a3a71290": {
+      "order_id": "a37fe1e2-7c2b-4022-a4e1-fc42a3a71290",
+      "coin": "DOGEUSDT",
+      "direction": "Long",
+      "entry_price": 0.04858,
+      "resting_at": "2026-12-19T16:07:38Z",
+      "braam_trade_id": "DOGEUSDT_20261219_CJ_003",
+      "status": "RESTING"
+    },
+    "a37fe1de-a60c-4e46-a17e-5fb4057b8736": {
+      "order_id": "a37fe1de-a60c-4e46-a17e-5fb4057b8736",
+      "coin": "AVAXUSDT",
+      "direction": "Long",
+      "entry_price": 5.982,
+      "resting_at": "2026-12-19T16:07:36Z",
+      "braam_trade_id": "AVAXUSDT_20261219_CJ_004",
+      "status": "RESTING"
+    },
+    "a37fe1dc-33aa-4023-9460-10f09b87db48": {
+      "order_id": "a37fe1dc-33aa-4023-9460-10f09b87db48",
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "entry_price": 0.13183,
+      "resting_at": "2026-12-19T16:07:34Z",
+      "braam_trade_id": "ADAUSDT_20261219_CJ_005",
       "status": "RESTING"
     }
   },
@@ -47082,8 +47118,16 @@
       "unrealized": -0.7918850102862051,
       "realized": -48.0399,
       "total": -48.8318
+    },
+    {
+      "ts": "2026-12-19T16:08:20Z",
+      "equity": 457.2244735365457,
+      "available": 354.5511941505607,
+      "unrealized": 0.16865918226568935,
+      "realized": -48.0399,
+      "total": -47.8712
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-19T15:48:29Z"
+  "updated": "2026-12-19T16:08:20Z"
 }
