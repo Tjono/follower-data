@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-20T22:32:52Z",
+  "last_updated_iso": "2026-12-20T23:18:40Z",
   "freshness": {
-    "engine_run_iso": "2026-12-20T22:31:51Z",
+    "engine_run_iso": "2026-12-20T23:17:48Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-20T22:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-20T22:32:52Z",
+    "published_iso": "2026-12-20T23:18:40Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 8.393,
-    "equity": 467.0759,
-    "available": 374.9377,
+    "unrealized_pnl": 7.518,
+    "equity": 466.2485,
+    "available": 374.548,
     "position_margin": 70.6161
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "61s ago",
+      "value": "52s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "26 min old",
+      "value": "72 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$467.08",
+      "value": "$466.25",
       "status": "ok",
       "action": null
     },
@@ -5406,7 +5406,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-20T16:07:13Z",
-      "last_seen_iso": "2026-12-20T22:31:51Z"
+      "last_seen_iso": "2026-12-20T23:17:48Z"
     },
     {
       "trade_id": "NEARUSDT_20261220_CB_001",
@@ -5834,7 +5834,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-20T22:32:52Z",
+    "updated_iso": "2026-12-20T23:18:40Z",
     "trades": [
       {
         "trade_id": "TAOUSDT_20261220_CJ_001",
