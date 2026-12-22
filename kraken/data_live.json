@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-22T20:18:47Z",
+  "last_updated_iso": "2026-12-22T21:13:35Z",
   "freshness": {
-    "engine_run_iso": "2026-12-22T20:17:54Z",
+    "engine_run_iso": "2026-12-22T21:12:47Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-22T20:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-22T20:18:47Z",
+    "published_iso": "2026-12-22T21:13:35Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,15 +18,15 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 15.164,
-    "equity": 474.8476,
-    "available": 371.3008,
-    "position_margin": 54.83
+    "unrealized_pnl": 2.1503,
+    "equity": 463.7145,
+    "available": 364.3099,
+    "position_margin": 50.5203
   },
   "account_source": "live",
   "order_levels": {
-    "checked": 21,
-    "in_sync": 21,
+    "checked": 19,
+    "in_sync": 19,
     "drifted": [],
     "reconciling": [],
     "detail": []
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "53s ago",
+      "value": "48s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "66 min old",
       "status": "ok",
       "action": null
     },
@@ -69,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (398 records, 10 resting, 11 open, 192 closed)",
+      "value": "OK (398 records, 10 resting, 9 open, 194 closed)",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$474.85",
+      "value": "$463.71",
       "status": "ok",
       "action": null
     },
@@ -93,7 +93,7 @@
       "key": "position_protection",
       "tier": 1,
       "label": "Position protection",
-      "value": "all protected (10 open)",
+      "value": "all protected (8 open)",
       "status": "ok",
       "action": null
     },
@@ -101,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.035% per side",
+      "value": "measured 0.005% per side",
       "status": "ok",
       "action": null
     },
@@ -318,74 +318,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": "2026-12-19T01:29:14.876000+00:00"
-    },
-    {
-      "trade_id": "CAKEUSDT_20261212_CJ_001",
-      "coin": "CAKEUSDT",
-      "direction": "Long",
-      "entry_price": 1.33229542,
-      "sl": 1.30875779,
-      "tp1": 1.404,
-      "tp2": 1.455,
-      "capital_usd": 23.98,
-      "leverage": 3,
-      "trading_system": "John",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-14",
-      "time_activated_utc": "22:48",
-      "date_opened": "2026-12-12",
-      "time_opened_utc": "12:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 1.3323,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 2.9799,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-14T22:48:06.649000+00:00"
-    },
-    {
-      "trade_id": "XLMUSDT_20261214_CB_001",
-      "coin": "XLMUSDT",
-      "direction": "Short",
-      "entry_price": 0.12283018,
-      "sl": 0.11455021,
-      "tp1": 0.11399125,
-      "tp2": 0.1043,
-      "capital_usd": 18.3,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-17",
-      "time_activated_utc": "22:56",
-      "date_opened": "2026-12-14",
-      "time_opened_utc": "12:02",
-      "conviction": "MEDIUM",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 0.12283,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": -0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 1.99584,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-17T22:56:05.548000+00:00"
     },
     {
       "trade_id": "TRXUSDT_20261215_CJ_001",
@@ -5312,6 +5244,52 @@
       "close_cause": null,
       "margin_usd": 17.454,
       "leverage": 3
+    },
+    {
+      "trade_id": "XLMUSDT_20261214_CB_001",
+      "coin": "XLMUSDT",
+      "direction": "Short",
+      "status": "STOPPED_AFTER_TP1",
+      "pnl_usd": 3.78,
+      "close_reason": "tp1_trail",
+      "date_closed": "2026-12-22",
+      "time_closed_utc": "21:09",
+      "trading_system": "Braam",
+      "live_entry_fill": 0.12283,
+      "live_exit_fill": 0.11453,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0365,
+      "live_funding_usd": -0.0326,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-22T21:09:17Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 18.3017,
+      "leverage": 3
+    },
+    {
+      "trade_id": "CAKEUSDT_20261212_CJ_001",
+      "coin": "CAKEUSDT",
+      "direction": "Long",
+      "status": "TP2_HIT",
+      "pnl_usd": 4.15,
+      "close_reason": "tp1_tp2",
+      "date_closed": "2026-12-22",
+      "time_closed_utc": "21:12",
+      "trading_system": "John",
+      "live_entry_fill": 1.3323,
+      "live_exit_fill": 1.4537,
+      "live_entry_slippage_pct": -0.0,
+      "live_fees_usd": 0.0525,
+      "live_funding_usd": -0.111738,
+      "pnl_estimated": null,
+      "won": true,
+      "close_iso": "2026-12-22T21:12:07Z",
+      "rehearsal": false,
+      "close_cause": null,
+      "margin_usd": 23.9814,
+      "leverage": 3
     }
   ],
   "recent_cancels": [
@@ -5369,7 +5347,7 @@
       "reason": "The engine runs one trade per coin on Kraken and XRP already has one (XRPUSDT_20261221_CB_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-22T20:07:23Z",
-      "last_seen_iso": "2026-12-22T20:17:54Z"
+      "last_seen_iso": "2026-12-22T21:12:47Z"
     },
     {
       "trade_id": "BNBUSDT_20261222_CJ_002",
@@ -5501,7 +5479,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261125_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T14:07:30Z",
-      "last_seen_iso": "2026-12-22T20:17:54Z"
+      "last_seen_iso": "2026-12-22T21:12:47Z"
     },
     {
       "trade_id": "XRPUSDT_20261221_CJ_001",
@@ -5890,18 +5868,6 @@
   ],
   "tp1_hits_open": [
     {
-      "coin": "CAKEUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 1.33229542
-    },
-    {
-      "coin": "XLMUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 0.12283018
-    },
-    {
       "coin": "HBARUSDT",
       "direction": "Short",
       "trading_system": "John",
@@ -5909,25 +5875,25 @@
     }
   ],
   "stats": {
-    "realized_pnl_usd": -51.34,
-    "realized_pnl_pct": -1.64,
+    "realized_pnl_usd": -43.41,
+    "realized_pnl_pct": -1.37,
     "peak_capital_usd": 318.32,
     "peak_concurrent": 14,
     "peak_date": "2026-12-20",
     "deployed_trades": 203,
-    "return_on_peak_pct": -16.13,
-    "win_rate_pct": 30.2,
-    "closed_count": 192,
+    "return_on_peak_pct": -13.64,
+    "win_rate_pct": 30.9,
+    "closed_count": 194,
     "per_system": {
       "Braam": {
-        "realized_pnl_usd": 47.1,
-        "win_rate_pct": 53.1,
-        "closed_count": 49
+        "realized_pnl_usd": 50.88,
+        "win_rate_pct": 54.0,
+        "closed_count": 50
       },
       "John": {
-        "realized_pnl_usd": -98.44,
-        "win_rate_pct": 22.4,
-        "closed_count": 143
+        "realized_pnl_usd": -94.29,
+        "win_rate_pct": 22.9,
+        "closed_count": 144
       }
     },
     "live_trade_count_total": 213,
@@ -5938,29 +5904,55 @@
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-22T20:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-22T20:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-22T20:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 19,
+    "in_parity": 19,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-22T20:18:47Z",
+    "updated_iso": "2026-12-22T21:13:35Z",
     "trades": [
+      {
+        "trade_id": "CAKEUSDT_20261212_CJ_001",
+        "coin": "CAKEUSDT",
+        "direction": "Long",
+        "trading_system": "John",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 17.31,
+          "pnl_usd": 4.1511,
+          "margin_usd": 23.9814
+        },
+        "mexc": null
+      },
+      {
+        "trade_id": "XLMUSDT_20261214_CB_001",
+        "coin": "XLMUSDT",
+        "direction": "Short",
+        "trading_system": "Braam",
+        "kraken": {
+          "status": "CLOSED",
+          "ret_pct": 20.641,
+          "pnl_usd": 3.7776,
+          "margin_usd": 18.3017
+        },
+        "mexc": null
+      },
       {
         "trade_id": "BNBUSDT_20261222_CJ_004",
         "coin": "BNBUSDT",
@@ -6781,19 +6773,6 @@
         "mexc": null
       },
       {
-        "trade_id": "XLMUSDT_20261214_CB_001",
-        "coin": "XLMUSDT",
-        "direction": "Short",
-        "trading_system": "Braam",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 18.3017
-        },
-        "mexc": null
-      },
-      {
         "trade_id": "XLMUSDT_20261217_CJ_002",
         "coin": "XLMUSDT",
         "direction": "Long",
@@ -7063,19 +7042,6 @@
           "ret_pct": null,
           "pnl_usd": null,
           "margin_usd": 18.71
-        },
-        "mexc": null
-      },
-      {
-        "trade_id": "CAKEUSDT_20261212_CJ_001",
-        "coin": "CAKEUSDT",
-        "direction": "Long",
-        "trading_system": "John",
-        "kraken": {
-          "status": "OPEN",
-          "ret_pct": null,
-          "pnl_usd": null,
-          "margin_usd": 23.9814
         },
         "mexc": null
       },
