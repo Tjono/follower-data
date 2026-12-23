@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-23T13:48:12Z",
+  "last_updated_iso": "2026-12-23T14:08:21Z",
   "freshness": {
-    "engine_run_iso": "2026-12-23T13:46:56Z",
-    "engine_run_note": "1 error(s)",
+    "engine_run_iso": "2026-12-23T14:07:25Z",
+    "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-23T12:06:00Z",
+    "feed_generated_iso": "2026-12-23T14:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-23T13:48:12Z",
+    "published_iso": "2026-12-23T14:08:21Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 13.1103,
-    "equity": 474.2224,
-    "available": 375.2967,
+    "unrealized_pnl": 12.6182,
+    "equity": 473.3838,
+    "available": 374.4581,
     "position_margin": 43.9583
   },
   "account_source": "live",
@@ -45,15 +45,15 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "76s ago - 1 error(s)",
-      "status": "warn",
-      "action": "Last run reported: FEED ANOMALY ETHUSDT_20261223_CJ_001: this ETHUSDT trade (ours FILLED on Kraken; the master had not filled it) vanished from the feed with no terminal row (6 feed generations) - our position is KEPT with its own legs (never closed on absence alone); check the master's feed"
+      "value": "56s ago",
+      "status": "ok",
+      "action": null
     },
     {
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "102 min old",
+      "value": "2 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$474.22",
+      "value": "$473.38",
       "status": "ok",
       "action": null
     },
@@ -109,7 +109,7 @@
       "key": "signals_skipped",
       "tier": 1,
       "label": "Feed trades not taken",
-      "value": "42 (30 margin cap, 10 coin slot taken, 2 coin not listed)",
+      "value": "41 (29 margin cap, 10 coin slot taken, 2 coin not listed)",
       "status": "info",
       "action": null
     }
@@ -5767,7 +5767,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261125_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T14:07:30Z",
-      "last_seen_iso": "2026-12-23T13:46:56Z"
+      "last_seen_iso": "2026-12-23T14:07:25Z"
     },
     {
       "trade_id": "XRPUSDT_20261221_CJ_001",
@@ -6094,18 +6094,6 @@
       "last_seen_iso": "2026-12-01T10:18:22Z"
     },
     {
-      "trade_id": "AVAXUSDT_20261123_CJ_002",
-      "coin": "AVAXUSDT",
-      "direction": "Long",
-      "trading_system": "John",
-      "entry_price": 6.47557984,
-      "reason_code": "margin_cap",
-      "reason": "Not enough free margin on Kraken for another trade right now.",
-      "reason_short": "margin cap reached",
-      "iso": "2026-11-23T12:08:03Z",
-      "last_seen_iso": "2026-11-23T14:06:20Z"
-    },
-    {
       "trade_id": "THETAUSDT_20261120_CJ_001",
       "coin": "THETAUSDT",
       "direction": "Short",
@@ -6155,29 +6143,29 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-23T12:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-23T14:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-23T12:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-23T14:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-23T12:06Z",
-    "checked": 20,
-    "in_parity": 20,
+    "feed_generated_utc": "2026-12-23T14:06Z",
+    "checked": 21,
+    "in_parity": 21,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-23T13:48:12Z",
+    "updated_iso": "2026-12-23T14:08:21Z",
     "trades": [
       {
         "trade_id": "DOGEUSDT_20261223_CJ_001",
