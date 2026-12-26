@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-26T17:19:05Z",
+  "last_updated_iso": "2026-12-26T18:18:55Z",
   "freshness": {
-    "engine_run_iso": "2026-12-26T17:18:10Z",
+    "engine_run_iso": "2026-12-26T18:18:02Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2026-12-26T16:07:00Z",
+    "feed_generated_iso": "2026-12-26T18:05:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-26T17:19:05Z",
+    "published_iso": "2026-12-26T18:18:55Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 12.1434,
-    "equity": 474.2003,
-    "available": 375.1701,
+    "unrealized_pnl": 11.4837,
+    "equity": 473.5479,
+    "available": 374.5176,
     "position_margin": 57.6584
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "55s ago",
+      "value": "53s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "13 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$474.20",
+      "value": "$473.55",
       "status": "ok",
       "action": null
     },
@@ -5787,7 +5787,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261125_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-21T14:07:30Z",
-      "last_seen_iso": "2026-12-26T17:18:10Z"
+      "last_seen_iso": "2026-12-26T18:18:02Z"
     },
     {
       "trade_id": "XRPUSDT_20261221_CJ_001",
@@ -6151,7 +6151,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-26T16:07Z",
+    "feed_generated_utc": "2026-12-26T18:05Z",
     "checked": 22,
     "in_parity": 22,
     "drifting": []
@@ -6159,7 +6159,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-26T16:07Z",
+    "feed_generated_utc": "2026-12-26T18:05Z",
     "checked": 22,
     "in_parity": 22,
     "drifting": []
@@ -6167,13 +6167,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2026-12-26T16:07Z",
+    "feed_generated_utc": "2026-12-26T18:05Z",
     "checked": 22,
     "in_parity": 22,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-26T17:19:05Z",
+    "updated_iso": "2026-12-26T18:18:55Z",
     "trades": [
       {
         "trade_id": "ADAUSDT_20261224_CJ_001",
