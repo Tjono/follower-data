@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 1.8880363172879981,
+      "unrealized_pnl": 1.7746635172079976,
       "fee_asset": [
         "usd"
       ],
@@ -6486,7 +6486,7 @@
       "fill_ids": [
         "4f022e48-093f-42b8-b96c-9e50691dd785"
       ],
-      "unrealized_pnl": 0.08968013909999994,
+      "unrealized_pnl": 0.08190708276499992,
       "fee_asset": [
         "usd"
       ],
@@ -6610,7 +6610,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.11763285658000006,
+      "unrealized_pnl": 0.10682755790000015,
       "fee_asset": [
         "usd"
       ],
@@ -6714,7 +6714,7 @@
       "leverage": 3,
       "entry_price": 6.019,
       "entry_size": 11.57,
-      "exit_size": 0,
+      "exit_size": 5.79,
       "opened_at": "2026-12-20T18:07:45Z",
       "closed_at": null,
       "close_price": null,
@@ -6722,19 +6722,19 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 2.37969,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.0348,
+      "fees_usd": 0.051,
       "funding_usd": null,
       "fill_ids": [
-        "d4b6f00a-6df8-4bd9-95e5-dc8b6a6680df"
+        "d4b6f00a-6df8-4bd9-95e5-dc8b6a6680df",
+        "e378969c-9061-4624-9795-856820862ae3"
       ],
-      "unrealized_pnl": 4.737824069518804,
+      "unrealized_pnl": 2.2891451320680005,
       "fee_asset": [
         "usd"
-      ],
-      "pnl_basis": null
+      ]
     },
     "TRXUSDT_20261220_CB_001": {
       "position_id": "TRXUSDT_20261220_CB_001",
@@ -6929,7 +6929,7 @@
       "leverage": 3,
       "entry_price": 0.05134,
       "entry_size": 1458.0,
-      "exit_size": 0,
+      "exit_size": 1166.0,
       "opened_at": "2026-12-22T21:55:08Z",
       "closed_at": null,
       "close_price": null,
@@ -6937,19 +6937,19 @@
       "status": "OPEN",
       "close_reason": null,
       "close_fills": null,
-      "pnl_gross_usd": null,
+      "pnl_gross_usd": 4.71064,
       "pnl_usd": null,
       "tag": null,
-      "fees_usd": 0.015,
+      "fees_usd": 0.0426,
       "funding_usd": null,
       "fill_ids": [
-        "88a3a2fd-8a6d-4740-95c5-ef331a304619"
+        "88a3a2fd-8a6d-4740-95c5-ef331a304619",
+        "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": 2.6515357307999996,
+      "unrealized_pnl": 0.5055536137649382,
       "fee_asset": [
         "usd"
-      ],
-      "pnl_basis": null
+      ]
     },
     "TAOUSDT_20261221_CB_001": {
       "position_id": "TAOUSDT_20261221_CB_001",
@@ -7037,7 +7037,7 @@
       "fill_ids": [
         "76b1b882-0b7e-4daa-a5b6-161cffce4a20"
       ],
-      "unrealized_pnl": 4.811108805935994,
+      "unrealized_pnl": 4.578896249603995,
       "fee_asset": [
         "usd"
       ],
@@ -7126,7 +7126,7 @@
       "fill_ids": [
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47"
       ],
-      "unrealized_pnl": 1.1827715823009697,
+      "unrealized_pnl": 1.2057496179817693,
       "fee_asset": [
         "usd"
       ],
@@ -7188,7 +7188,7 @@
       "fill_ids": [
         "1f2d1eb2-51dd-483b-907f-18dbd8fdd249"
       ],
-      "unrealized_pnl": 5.257717721879994,
+      "unrealized_pnl": 5.252609128649996,
       "fee_asset": [
         "usd"
       ],
@@ -7249,7 +7249,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 1.4922580310053013,
+      "unrealized_pnl": 1.2846575611985034,
       "fee_asset": [
         "usd"
       ],
@@ -7342,7 +7342,7 @@
       "fill_ids": [
         "f0517639-e58f-4196-890e-4a87c619a958"
       ],
-      "unrealized_pnl": -1.2629457712499959,
+      "unrealized_pnl": -1.0533424424999938,
       "fee_asset": [
         "usd"
       ],
@@ -7372,7 +7372,7 @@
       "fill_ids": [
         "d086a1a4-c6bf-4952-b63a-a8289db73c81"
       ],
-      "unrealized_pnl": -0.4038891992456013,
+      "unrealized_pnl": -0.49671758147800205,
       "fee_asset": [
         "usd"
       ],
@@ -21763,6 +21763,34 @@
       "realized_pnl": 0,
       "realized_funding": 0,
       "sequence_id": "7288968"
+    },
+    "4949b254-2614-45a7-a318-2e5e4162bcb3": {
+      "fill_id": "4949b254-2614-45a7-a318-2e5e4162bcb3",
+      "symbol": "PF_DOGEUSD",
+      "side": "buy",
+      "order_id": "a38f9b3a-702d-4e90-8e4c-6672cfd24104",
+      "cliOrdId": "DOGEUSDT_20261208_CJ_001:TP1#1798371798534",
+      "size": 1166,
+      "price": 0.0473,
+      "fillTime": "2026-12-28T04:22:33Z",
+      "fillType": "taker",
+      "realized_pnl": 2.2395117284,
+      "realized_funding": -0.00039821549,
+      "sequence_id": "27754710"
+    },
+    "e378969c-9061-4624-9795-856820862ae3": {
+      "fill_id": "e378969c-9061-4624-9795-856820862ae3",
+      "symbol": "PF_AVAXUSD",
+      "side": "buy",
+      "order_id": "a38f9b4e-0adc-43b2-9b6c-edeb9c690dfb",
+      "cliOrdId": "AVAXUSDT_20261220_CB_001:TP1#1798371811383",
+      "size": 5.79,
+      "price": 5.608,
+      "fillTime": "2026-12-28T04:19:33Z",
+      "fillType": "taker",
+      "realized_pnl": 2.37969,
+      "realized_funding": -0.00078274718,
+      "sequence_id": "12087400"
     }
   },
   "snapshots": [
@@ -52405,8 +52433,16 @@
       "unrealized": 20.559163682774138,
       "realized": -54.0607,
       "total": -33.5015
+    },
+    {
+      "ts": "2026-12-28T05:19:13Z",
+      "equity": 477.2899774854905,
+      "available": 385.20083265833006,
+      "unrealized": 15.528653097336024,
+      "realized": -54.0607,
+      "total": -38.532
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-28T04:18:54Z"
+  "updated": "2026-12-28T05:19:13Z"
 }
