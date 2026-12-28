@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-28T16:18:50Z",
+  "last_updated_iso": "2026-12-28T17:19:02Z",
   "freshness": {
-    "engine_run_iso": "2026-12-28T16:18:04Z",
+    "engine_run_iso": "2026-12-28T17:18:08Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-28T16:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-28T16:18:50Z",
+    "published_iso": "2026-12-28T17:19:02Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 14.1767,
-    "equity": 479.5129,
-    "available": 388.298,
+    "unrealized_pnl": 14.4441,
+    "equity": 479.4954,
+    "available": 388.2805,
     "position_margin": 31.1261
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "46s ago",
+      "value": "54s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "11 min old",
+      "value": "72 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$479.51",
+      "value": "$479.50",
       "status": "ok",
       "action": null
     },
@@ -5566,7 +5566,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-28T08:08:38Z",
-      "last_seen_iso": "2026-12-28T16:18:04Z"
+      "last_seen_iso": "2026-12-28T17:18:08Z"
     },
     {
       "trade_id": "XRPUSDT_20261228_CJ_001",
@@ -6330,7 +6330,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-28T16:18:50Z",
+    "updated_iso": "2026-12-28T17:19:02Z",
     "trades": [
       {
         "trade_id": "HBARUSDT_20261221_CJ_001",
