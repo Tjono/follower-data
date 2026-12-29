@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-29T03:44:09Z",
+  "last_updated_iso": "2026-12-29T03:57:11Z",
   "freshness": {
-    "engine_run_iso": "2026-12-29T03:42:54Z",
-    "engine_run_note": "1 error(s)",
+    "engine_run_iso": "2026-12-29T03:56:25Z",
+    "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-29T02:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-29T03:44:09Z",
+    "published_iso": "2026-12-29T03:57:11Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 6.5903,
-    "equity": 470.1636,
-    "available": 374.4931,
+    "unrealized_pnl": 7.2511,
+    "equity": 470.8054,
+    "available": 375.135,
     "position_margin": 21.8872
   },
   "account_source": "live",
@@ -28,9 +28,7 @@
     "checked": 20,
     "in_sync": 20,
     "drifted": [],
-    "reconciling": [
-      "LINK"
-    ],
+    "reconciling": [],
     "detail": []
   },
   "api_keys": [],
@@ -47,15 +45,15 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "75s ago - 1 error(s)",
-      "status": "warn",
-      "action": "Last run reported: NAKED LINKUSDT_20261207_CB_001: LINKUSDT position was OPEN on Kraken with NO stop leg (exposure 4.7) - stop RESTORED (stop_restored: SL2 @ 7.769 for 4.7)"
+      "value": "46s ago",
+      "status": "ok",
+      "action": null
     },
     {
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "97 min old",
+      "value": "110 min old",
       "status": "ok",
       "action": null
     },
@@ -71,7 +69,7 @@
       "key": "state_file",
       "tier": 1,
       "label": "Trade journal",
-      "value": "OK (423 records, 12 resting, 9 open, 213 closed)",
+      "value": "OK (423 records, 12 resting, 8 open, 213 closed)",
       "status": "ok",
       "action": null
     },
@@ -79,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$470.16",
+      "value": "$470.81",
       "status": "ok",
       "action": null
     },
@@ -103,7 +101,7 @@
       "key": "fee_tier",
       "tier": 1,
       "label": "Fee tier",
-      "value": "measured 0.024% per side",
+      "value": "measured 0.025% per side",
       "status": "ok",
       "action": null
     },
@@ -150,40 +148,6 @@
       "live_tp1_pnl_usd": null,
       "rehearsal": false,
       "live_filled_ts": null
-    },
-    {
-      "trade_id": "LINKUSDT_20261207_CB_001",
-      "coin": "LINKUSDT",
-      "direction": "Short",
-      "entry_price": 7.76900449,
-      "sl": 7.7129975,
-      "tp1": 7.517,
-      "tp2": 6.816,
-      "capital_usd": 24.6,
-      "leverage": 3,
-      "trading_system": "Braam",
-      "track_only": false,
-      "status": "OPEN",
-      "price_at_run": null,
-      "date_activated": "2026-12-18",
-      "time_activated_utc": "15:58",
-      "date_opened": "2026-12-07",
-      "time_opened_utc": "00:02",
-      "conviction": "HIGH",
-      "tp1_hit": true,
-      "sl_moved_to_be": true,
-      "pnl_tp1_realized_usd": null,
-      "tp2_hit": null,
-      "pnl_tp1_estimated": null,
-      "live_executed": true,
-      "live_entry_fill": 7.769,
-      "live_exit_fill": null,
-      "live_entry_slippage_pct": 0.0,
-      "live_fees_usd": 0.0,
-      "live_funding_usd": null,
-      "live_tp1_pnl_usd": 1.176,
-      "rehearsal": false,
-      "live_filled_ts": "2026-12-18T15:58:38+00:00"
     },
     {
       "trade_id": "DOGEUSDT_20261208_CJ_001",
@@ -5454,15 +5418,15 @@
       "trade_id": "LINKUSDT_20261207_CB_001",
       "coin": "LINKUSDT",
       "direction": "Short",
-      "status": "CLOSED",
+      "status": "STOPPED_AFTER_TP1",
       "pnl_usd": 1.39,
       "close_reason": "tp1_breakeven",
       "date_closed": "2026-12-29",
       "time_closed_utc": "03:43",
       "trading_system": "Braam",
       "live_entry_fill": 7.769,
-      "live_exit_fill": 7.6209684211,
-      "live_entry_slippage_pct": null,
+      "live_exit_fill": 7.72,
+      "live_entry_slippage_pct": 0.0,
       "live_fees_usd": 0.051,
       "live_funding_usd": 0.039,
       "pnl_estimated": null,
@@ -6235,12 +6199,6 @@
   ],
   "tp1_hits_open": [
     {
-      "coin": "LINKUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 7.76900449
-    },
-    {
       "coin": "DOGEUSDT",
       "direction": "Short",
       "trading_system": "John",
@@ -6287,36 +6245,36 @@
         "closed_count": 154
       }
     },
-    "live_trade_count_total": 234,
-    "live_real_count": 234,
+    "live_trade_count_total": 233,
+    "live_real_count": 233,
     "live_rehearsal_count": 0
   },
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-29T02:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-29T02:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
     "feed_generated_utc": "2026-12-29T02:07Z",
-    "checked": 21,
-    "in_parity": 21,
+    "checked": 20,
+    "in_parity": 20,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-29T03:44:09Z",
+    "updated_iso": "2026-12-29T03:57:11Z",
     "trades": [
       {
         "trade_id": "LINKUSDT_20261207_CB_001",
