@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-29T11:18:37Z",
+  "last_updated_iso": "2026-12-29T11:31:49Z",
   "freshness": {
-    "engine_run_iso": "2026-12-29T11:17:51Z",
+    "engine_run_iso": "2026-12-29T11:31:01Z",
     "engine_run_note": "1 error(s)",
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-29T10:06:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-29T11:18:37Z",
+    "published_iso": "2026-12-29T11:31:49Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 11.7184,
-    "equity": 476.0229,
-    "available": 368.5136,
+    "unrealized_pnl": 11.1804,
+    "equity": 475.4531,
+    "available": 367.9438,
     "position_margin": 33.7267
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "46s ago - 1 error(s)",
+      "value": "48s ago - 1 error(s)",
       "status": "warn",
       "action": "Last run reported: FEED ANOMALY APTUSDT_20261229_CJ_002: this APTUSDT trade (ours FILLED on Kraken; the master had not filled it) vanished from the feed with no terminal row (3 feed generations) - our position is KEPT with its own legs (never closed on absence alone); check the master's feed"
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "72 min old",
+      "value": "85 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$476.02",
+      "value": "$475.45",
       "status": "ok",
       "action": null
     },
@@ -5542,7 +5542,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-29T10:07:12Z",
-      "last_seen_iso": "2026-12-29T11:17:51Z"
+      "last_seen_iso": "2026-12-29T11:31:01Z"
     },
     {
       "trade_id": "UNIUSDT_20261229_CJ_001",
@@ -5602,7 +5602,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-28T10:07:20Z",
-      "last_seen_iso": "2026-12-29T11:17:51Z"
+      "last_seen_iso": "2026-12-29T11:31:01Z"
     },
     {
       "trade_id": "SUIUSDT_20261228_CB_001",
@@ -5614,7 +5614,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261125_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T10:07:20Z",
-      "last_seen_iso": "2026-12-29T11:17:51Z"
+      "last_seen_iso": "2026-12-29T11:31:01Z"
     },
     {
       "trade_id": "UNIUSDT_20261228_CJ_001",
@@ -6378,7 +6378,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-29T11:18:37Z",
+    "updated_iso": "2026-12-29T11:31:49Z",
     "trades": [
       {
         "trade_id": "APTUSDT_20261229_CJ_002",
