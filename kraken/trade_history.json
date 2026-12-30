@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 0.4386110913719989,
+      "unrealized_pnl": 0.29775754446000063,
       "fee_asset": [
         "usd"
       ],
@@ -6612,7 +6612,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.07530280779999912,
+      "unrealized_pnl": 0.04210473855999877,
       "fee_asset": [
         "usd"
       ],
@@ -6733,7 +6733,7 @@
         "d4b6f00a-6df8-4bd9-95e5-dc8b6a6680df",
         "e378969c-9061-4624-9795-856820862ae3"
       ],
-      "unrealized_pnl": 2.4012637913656008,
+      "unrealized_pnl": 2.301918329098401,
       "fee_asset": [
         "usd"
       ],
@@ -6950,7 +6950,7 @@
         "88a3a2fd-8a6d-4740-95c5-ef331a304619",
         "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": 0.7229039831249374,
+      "unrealized_pnl": 0.6893708783249384,
       "fee_asset": [
         "usd"
       ],
@@ -7135,7 +7135,7 @@
       "fill_ids": [
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47"
       ],
-      "unrealized_pnl": -0.005469849507999243,
+      "unrealized_pnl": -0.031752626358958876,
       "fee_asset": [
         "usd"
       ],
@@ -7260,7 +7260,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 3.6313904356237043,
+      "unrealized_pnl": 3.505262078186096,
       "fee_asset": [
         "usd"
       ],
@@ -7479,7 +7479,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 1.7844746915500966,
+      "unrealized_pnl": 1.5831282248480993,
       "fee_asset": [
         "usd"
       ],
@@ -7509,7 +7509,7 @@
       "fill_ids": [
         "10d219c1-27ab-4baa-95a8-db6e1835b528"
       ],
-      "unrealized_pnl": 1.0852137246599978,
+      "unrealized_pnl": 1.1397566633049994,
       "fee_asset": [
         "usd"
       ],
@@ -7571,7 +7571,7 @@
       "fill_ids": [
         "8db66e2a-3149-44c2-8018-9d538ca6af72"
       ],
-      "unrealized_pnl": 0.18028318614000083,
+      "unrealized_pnl": 0.1251365485800055,
       "fee_asset": [
         "usd"
       ],
@@ -7601,7 +7601,7 @@
       "fill_ids": [
         "3b259ddc-1934-40a7-9e86-328627783a1c"
       ],
-      "unrealized_pnl": -2.263864475699995,
+      "unrealized_pnl": -2.732806977900002,
       "fee_asset": [
         "usd"
       ],
@@ -7661,7 +7661,7 @@
       "fill_ids": [
         "a29124d9-a93c-4321-88d4-74ed2fb0d159"
       ],
-      "unrealized_pnl": 0.16123003864999316,
+      "unrealized_pnl": 0.08317068072499348,
       "fee_asset": [
         "usd"
       ],
@@ -54286,8 +54286,16 @@
       "unrealized": 8.211065701571307,
       "realized": -50.0512,
       "total": -41.8401
+    },
+    {
+      "ts": "2026-12-30T12:08:32Z",
+      "equity": 472.66705702454925,
+      "available": 371.1631421973887,
+      "unrealized": 7.001892501053645,
+      "realized": -50.0512,
+      "total": -43.0493
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-30T12:02:09Z"
+  "updated": "2026-12-30T12:08:32Z"
 }
