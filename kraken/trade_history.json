@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 1.4796244840439983,
+      "unrealized_pnl": 0.7361563011599997,
       "fee_asset": [
         "usd"
       ],
@@ -6612,7 +6612,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.18594935831999887,
+      "unrealized_pnl": -0.08105758688000023,
       "fee_asset": [
         "usd"
       ],
@@ -6952,7 +6952,7 @@
         "88a3a2fd-8a6d-4740-95c5-ef331a304619",
         "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": 0.9086517472849377,
+      "unrealized_pnl": 0.7116906867249366,
       "fee_asset": [
         "usd"
       ],
@@ -7137,7 +7137,7 @@
       "fill_ids": [
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47"
       ],
-      "unrealized_pnl": 0.028458692844000325,
+      "unrealized_pnl": -0.1021595499242394,
       "fee_asset": [
         "usd"
       ],
@@ -7262,7 +7262,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 4.029892401027399,
+      "unrealized_pnl": 3.5711088250791043,
       "fee_asset": [
         "usd"
       ],
@@ -7481,7 +7481,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 1.8586091046141993,
+      "unrealized_pnl": 1.5184000742199961,
       "fee_asset": [
         "usd"
       ],
@@ -7574,7 +7574,7 @@
       "fill_ids": [
         "8db66e2a-3149-44c2-8018-9d538ca6af72"
       ],
-      "unrealized_pnl": -0.05679934019999677,
+      "unrealized_pnl": -0.2104888308299936,
       "fee_asset": [
         "usd"
       ],
@@ -7666,11 +7666,69 @@
       "fill_ids": [
         "a29124d9-a93c-4321-88d4-74ed2fb0d159"
       ],
-      "unrealized_pnl": 1.820120155868994,
+      "unrealized_pnl": 0.7093618927429929,
       "fee_asset": [
         "usd"
       ],
       "pnl_basis": null
+    },
+    "BNBUSDT_20261228_CB_001": {
+      "position_id": "BNBUSDT_20261228_CB_001",
+      "braam_trade_id": "BNBUSDT_20261228_CB_001",
+      "coin": "BNBUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 465.53,
+      "entry_size": 0.15,
+      "exit_size": 0,
+      "opened_at": "2026-12-30T22:11:17Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.2765,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.014,
+      "funding_usd": null,
+      "fill_ids": [
+        "2eaed3e8-e4b6-4715-a93d-e2bce4f4738e"
+      ],
+      "unrealized_pnl": 0.2827313306714984,
+      "fee_asset": [
+        "usd"
+      ]
+    },
+    "BTCUSDT_20261228_CJ_001": {
+      "position_id": "BTCUSDT_20261228_CJ_001",
+      "braam_trade_id": "BTCUSDT_20261228_CJ_001",
+      "coin": "BTCUSDT",
+      "direction": "Short",
+      "leverage": 3,
+      "entry_price": 49948.0,
+      "entry_size": 0.0014,
+      "exit_size": 0,
+      "opened_at": "2026-12-30T22:11:22Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.309067,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.014,
+      "funding_usd": null,
+      "fill_ids": [
+        "5eb7bacb-79fa-4f0c-b07e-383beaaf6022"
+      ],
+      "unrealized_pnl": 0.267905407416253,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -22754,6 +22812,34 @@
       "realized_pnl": -1.196,
       "realized_funding": -3.295249e-05,
       "sequence_id": "1524321"
+    },
+    "5eb7bacb-79fa-4f0c-b07e-383beaaf6022": {
+      "fill_id": "5eb7bacb-79fa-4f0c-b07e-383beaaf6022",
+      "symbol": "PF_XBTUSD",
+      "side": "sell",
+      "order_id": "a393ffd1-0285-457d-b754-7c640b702f46",
+      "cliOrdId": "BTCUSDT_20261228_CJ_001#1798560473131",
+      "size": 0.0014,
+      "price": 49948,
+      "fillTime": "2026-12-30T22:11:22.182Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "120086834"
+    },
+    "2eaed3e8-e4b6-4715-a93d-e2bce4f4738e": {
+      "fill_id": "2eaed3e8-e4b6-4715-a93d-e2bce4f4738e",
+      "symbol": "PF_BNBUSD",
+      "side": "sell",
+      "order_id": "a3915189-4bf7-4a7c-8811-c6266850d312",
+      "cliOrdId": "BNBUSDT_20261228_CB_001",
+      "size": 0.15,
+      "price": 465.53,
+      "fillTime": "2026-12-30T22:11:17.121Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "6511975"
     }
   },
   "snapshots": [
@@ -54556,8 +54642,16 @@
       "unrealized": 10.2536437788389,
       "realized": -50.0772,
       "total": -39.8236
+    },
+    {
+      "ts": "2026-12-30T22:12:59Z",
+      "equity": 470.4400857113046,
+      "available": 370.4174114293103,
+      "unrealized": 7.4035515974957224,
+      "realized": -50.0772,
+      "total": -42.6736
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-30T21:48:31Z"
+  "updated": "2026-12-30T22:12:59Z"
 }
