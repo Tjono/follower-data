@@ -3,8 +3,8 @@
   "symbol": "^NDX",
   "source": "Yahoo chart ^NDX, interval 1d (stdlib fetch)",
   "start": "2026-04-01",
-  "end": "2026-12-30",
-  "fetched_utc": "2026-12-31T14:18:10Z",
+  "end": "2026-12-31",
+  "fetched_utc": "2026-12-31T15:18:19Z",
   "venue": "Kraken",
   "closes": [
     {
@@ -762,6 +762,10 @@
     {
       "iso": "2026-12-30",
       "close": 27555.1797
+    },
+    {
+      "iso": "2026-12-31",
+      "close": 27375.5332
     }
   ]
 }
