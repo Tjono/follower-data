@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 0.6254376796079981,
+      "unrealized_pnl": 1.3081705376519976,
       "fee_asset": [
         "usd"
       ],
@@ -6612,7 +6612,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.40660548712,
+      "unrealized_pnl": 0.47111431495999984,
       "fee_asset": [
         "usd"
       ],
@@ -6952,7 +6952,7 @@
         "88a3a2fd-8a6d-4740-95c5-ef331a304619",
         "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": 0.20639172275000067,
+      "unrealized_pnl": -0.33172796225000234,
       "fee_asset": [
         "usd"
       ],
@@ -7138,7 +7138,7 @@
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47",
         "1fb92a64-753b-4362-ba37-67e738c7b040"
       ],
-      "unrealized_pnl": -0.02626278986870034,
+      "unrealized_pnl": -0.08997468652359998,
       "fee_asset": [
         "usd"
       ],
@@ -7263,7 +7263,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 2.667200581881999,
+      "unrealized_pnl": 3.254532483637802,
       "fee_asset": [
         "usd"
       ],
@@ -7483,7 +7483,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 1.238773909502097,
+      "unrealized_pnl": 1.423452386581796,
       "fee_asset": [
         "usd"
       ],
@@ -7576,7 +7576,7 @@
       "fill_ids": [
         "8db66e2a-3149-44c2-8018-9d538ca6af72"
       ],
-      "unrealized_pnl": 0.09687697584000193,
+      "unrealized_pnl": 0.12338552580001033,
       "fee_asset": [
         "usd"
       ],
@@ -7793,7 +7793,7 @@
         "17825827-d2d2-42c0-a5a2-cd723bf11757",
         "e31f8200-9883-44f2-a0df-763a0bf1b761"
       ],
-      "unrealized_pnl": 3.761360671979997,
+      "unrealized_pnl": 3.82041959172,
       "fee_asset": [
         "usd"
       ],
@@ -7807,27 +7807,28 @@
       "leverage": 3,
       "entry_price": 50318.0,
       "entry_size": 0.0013,
-      "exit_size": 0,
+      "exit_size": 0.0013,
       "opened_at": "2026-12-31T15:19:23Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2026-12-31T16:06:20Z",
+      "close_price": 49418.0,
       "margin_usd": 21.804467,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.0131,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -1.17,
+      "pnl_usd": -1.2154,
+      "tag": "LOSS",
+      "fees_usd": 0.0452,
+      "funding_usd": -0.0002,
       "fill_ids": [
-        "f9d40ef9-b850-4ec9-bebb-87e09f45c8e9"
+        "f9d40ef9-b850-4ec9-bebb-87e09f45c8e9",
+        "044e80cf-e57e-49d6-842b-0036a7f825bf"
       ],
       "unrealized_pnl": -0.5481362975177486,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "DOGEUSDT_20261231_CJ_001": {
       "position_id": "DOGEUSDT_20261231_CJ_001",
@@ -7853,6 +7854,36 @@
       "fill_ids": [
         "acd68804-1058-4847-9fb6-108f83ad259d"
       ],
+      "fee_asset": [
+        "usd"
+      ],
+      "pnl_basis": null
+    },
+    "ADAUSDT_20261231_CJ_001": {
+      "position_id": "ADAUSDT_20261231_CJ_001",
+      "braam_trade_id": "ADAUSDT_20261231_CJ_001",
+      "coin": "ADAUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 0.12482,
+      "entry_size": 563.0,
+      "exit_size": 0,
+      "opened_at": "2026-12-31T16:06:08Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 23.424553,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0141,
+      "funding_usd": null,
+      "fill_ids": [
+        "8912f3cc-9716-46da-9993-9e3eb89d063a"
+      ],
+      "unrealized_pnl": 0.19509388464999455,
       "fee_asset": [
         "usd"
       ]
@@ -23220,17 +23251,37 @@
       "realized_pnl": 0.7885982716,
       "realized_funding": 0.00034979443,
       "sequence_id": "27782727"
+    },
+    "044e80cf-e57e-49d6-842b-0036a7f825bf": {
+      "fill_id": "044e80cf-e57e-49d6-842b-0036a7f825bf",
+      "symbol": "PF_XBTUSD",
+      "side": "sell",
+      "order_id": "a397f515-c2a9-4efb-89b8-aa4563a0bf72",
+      "cliOrdId": "BTCUSDT_20261231_CJ_001:SL#1798730472024",
+      "size": 0.0013,
+      "price": 49418,
+      "fillTime": "2026-12-31T16:06:20Z",
+      "fillType": "taker",
+      "realized_pnl": -1.17,
+      "realized_funding": -3.871998e-05,
+      "sequence_id": "120241194"
+    },
+    "8912f3cc-9716-46da-9993-9e3eb89d063a": {
+      "fill_id": "8912f3cc-9716-46da-9993-9e3eb89d063a",
+      "symbol": "PF_ADAUSD",
+      "side": "buy",
+      "order_id": "a3970439-5350-4e61-80ef-e158db1faf36",
+      "cliOrdId": "ADAUSDT_20261231_CJ_001#1798690061591",
+      "size": 563,
+      "price": 0.12482,
+      "fillTime": "2026-12-31T16:06:08.868Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "19495412"
     }
   },
   "snapshots": [
-    {
-      "ts": "2026-10-07T06:27:34Z",
-      "equity": 112.31373945647242,
-      "available": 102.91062445647242,
-      "unrealized": 0.6554394564724253,
-      "realized": -0.5656,
-      "total": 0.0898
-    },
     {
       "ts": "2026-10-07T07:17:59Z",
       "equity": 112.55396425825236,
@@ -55222,8 +55273,16 @@
       "unrealized": 8.435680042359449,
       "realized": -58.5317,
       "total": -50.096
+    },
+    {
+      "ts": "2026-12-31T16:07:24Z",
+      "equity": 466.40861636181046,
+      "available": 377.64033936181045,
+      "unrealized": 10.173188974820237,
+      "realized": -59.7471,
+      "total": -49.5739
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-31T15:54:19Z"
+  "updated": "2026-12-31T16:07:24Z"
 }
