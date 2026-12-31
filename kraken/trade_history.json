@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 1.7500509867119944,
+      "unrealized_pnl": 1.5561740541839981,
       "fee_asset": [
         "usd"
       ],
@@ -6612,7 +6612,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.6005093384800002,
+      "unrealized_pnl": 0.5926399285199995,
       "fee_asset": [
         "usd"
       ],
@@ -6952,7 +6952,7 @@
         "88a3a2fd-8a6d-4740-95c5-ef331a304619",
         "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": -0.7595928147499976,
+      "unrealized_pnl": -0.7149962654999972,
       "fee_asset": [
         "usd"
       ],
@@ -7138,7 +7138,7 @@
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47",
         "1fb92a64-753b-4362-ba37-67e738c7b040"
       ],
-      "unrealized_pnl": -0.199041801031251,
+      "unrealized_pnl": -0.16382433882035002,
       "fee_asset": [
         "usd"
       ],
@@ -7263,7 +7263,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 0.4939512735402003,
+      "unrealized_pnl": 0.49762748861280015,
       "fee_asset": [
         "usd"
       ],
@@ -7483,7 +7483,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 1.5608452183782968,
+      "unrealized_pnl": 1.583283146286197,
       "fee_asset": [
         "usd"
       ],
@@ -7576,7 +7576,7 @@
       "fill_ids": [
         "8db66e2a-3149-44c2-8018-9d538ca6af72"
       ],
-      "unrealized_pnl": 0.005032907520000907,
+      "unrealized_pnl": -0.0044747142599960155,
       "fee_asset": [
         "usd"
       ],
@@ -7793,7 +7793,7 @@
         "17825827-d2d2-42c0-a5a2-cd723bf11757",
         "e31f8200-9883-44f2-a0df-763a0bf1b761"
       ],
-      "unrealized_pnl": 3.674706206519997,
+      "unrealized_pnl": 3.8231802416399954,
       "fee_asset": [
         "usd"
       ],
@@ -7883,7 +7883,7 @@
       "fill_ids": [
         "8912f3cc-9716-46da-9993-9e3eb89d063a"
       ],
-      "unrealized_pnl": -0.8607084153100031,
+      "unrealized_pnl": -0.7446943664199984,
       "fee_asset": [
         "usd"
       ],
@@ -7913,7 +7913,7 @@
       "fill_ids": [
         "755d3681-8159-4fdc-b0de-5e9c5a4e641b"
       ],
-      "unrealized_pnl": -0.01762007406599926,
+      "unrealized_pnl": 0.03752643678899501,
       "fee_asset": [
         "usd"
       ],
@@ -14491,6 +14491,24 @@
       "entry_price": 2.4179,
       "resting_at": "2026-12-31T18:30:21Z",
       "braam_trade_id": "NEARUSDT_20261231_CJ_001",
+      "status": "RESTING"
+    },
+    "a3985b82-6071-4bc5-aa5f-8f576dbf08a1": {
+      "order_id": "a3985b82-6071-4bc5-aa5f-8f576dbf08a1",
+      "coin": "TRXUSDT",
+      "direction": "Long",
+      "entry_price": 0.28422,
+      "resting_at": "2026-12-31T20:07:36Z",
+      "braam_trade_id": "TRXUSDT_20261231_CJ_001",
+      "status": "RESTING"
+    },
+    "a3985b7d-0a7b-41b8-ba35-7dc352f75762": {
+      "order_id": "a3985b7d-0a7b-41b8-ba35-7dc352f75762",
+      "coin": "RENDERUSDT",
+      "direction": "Long",
+      "entry_price": 0.9603,
+      "resting_at": "2026-12-31T20:07:32Z",
+      "braam_trade_id": "RENDERUSDT_20261227_CJ_001",
       "status": "RESTING"
     }
   },
@@ -23415,14 +23433,6 @@
     }
   },
   "snapshots": [
-    {
-      "ts": "2026-10-07T12:17:55Z",
-      "equity": 110.83251096271233,
-      "available": 103.04875096271233,
-      "unrealized": -0.08938903728765817,
-      "realized": -0.821,
-      "total": -0.9104
-    },
     {
       "ts": "2026-10-07T13:18:20Z",
       "equity": 110.77335071744763,
@@ -55414,8 +55424,16 @@
       "unrealized": 6.251341357878053,
       "realized": -59.7471,
       "total": -53.4958
+    },
+    {
+      "ts": "2026-12-31T20:08:12Z",
+      "equity": 464.73311211156965,
+      "available": 374.1930321115696,
+      "unrealized": 6.462593573919845,
+      "realized": -59.7471,
+      "total": -53.2845
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2026-12-31T19:18:19Z"
+  "updated": "2026-12-31T20:08:12Z"
 }
