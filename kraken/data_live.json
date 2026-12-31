@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2026-12-31T04:08:26Z",
+  "last_updated_iso": "2026-12-31T04:18:51Z",
   "freshness": {
-    "engine_run_iso": "2026-12-31T04:07:24Z",
+    "engine_run_iso": "2026-12-31T04:18:05Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2026-12-31T04:07:00Z",
     "feed_note": null,
-    "published_iso": "2026-12-31T04:08:26Z",
+    "published_iso": "2026-12-31T04:18:51Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 3.0508,
-    "equity": 460.6796,
-    "available": 362.1806,
+    "unrealized_pnl": 3.191,
+    "equity": 460.7853,
+    "available": 362.2864,
     "position_margin": 40.7454
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "62s ago",
+      "value": "46s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "86s old",
+      "value": "11 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$460.68",
+      "value": "$460.79",
       "status": "ok",
       "action": null
     },
@@ -899,18 +899,6 @@
     }
   ],
   "recent_opens": [
-    {
-      "trade_id": "TAOUSDT_20261228_CB_001",
-      "coin": "TAOUSDT",
-      "direction": "Short",
-      "trading_system": "Braam",
-      "entry_price": 178.42454067,
-      "live_entry_fill": 178.42,
-      "tp1_hit": true,
-      "iso": "2026-12-29T04:17:57Z",
-      "_iso_ms": 1798517877000,
-      "rehearsal": false
-    },
     {
       "trade_id": "APTUSDT_20261229_CJ_002",
       "coin": "APTUSDT",
@@ -5654,7 +5642,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-31T04:07:24Z",
-      "last_seen_iso": "2026-12-31T04:07:24Z"
+      "last_seen_iso": "2026-12-31T04:18:05Z"
     },
     {
       "trade_id": "LINKUSDT_20261231_CJ_001",
@@ -5666,7 +5654,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2026-12-31T04:07:24Z",
-      "last_seen_iso": "2026-12-31T04:07:24Z"
+      "last_seen_iso": "2026-12-31T04:18:05Z"
     },
     {
       "trade_id": "UNIUSDT_20261231_CJ_001",
@@ -5786,7 +5774,7 @@
       "reason": "The engine runs one trade per coin on Kraken and SUI already has one (SUIUSDT_20261125_CJ_001 is resting).",
       "reason_short": "one trade per coin - slot taken",
       "iso": "2026-12-28T10:07:20Z",
-      "last_seen_iso": "2026-12-31T04:07:24Z"
+      "last_seen_iso": "2026-12-31T04:18:05Z"
     },
     {
       "trade_id": "UNIUSDT_20261228_CJ_001",
@@ -6550,7 +6538,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2026-12-31T04:08:26Z",
+    "updated_iso": "2026-12-31T04:18:51Z",
     "trades": [
       {
         "trade_id": "BNBUSDT_20261228_CB_001",
