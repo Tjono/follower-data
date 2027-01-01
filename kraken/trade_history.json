@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 0.4507853431799958,
+      "unrealized_pnl": 0.3860625143519996,
       "fee_asset": [
         "usd"
       ],
@@ -6612,7 +6612,7 @@
         "26cd333b-2e6c-4af9-9731-b8be8ca65fb0",
         "90c009a9-4903-41cd-91ff-c88ed4640c45"
       ],
-      "unrealized_pnl": 0.5374324159199995,
+      "unrealized_pnl": 0.4947267508799993,
       "fee_asset": [
         "usd"
       ],
@@ -6952,7 +6952,7 @@
         "88a3a2fd-8a6d-4740-95c5-ef331a304619",
         "4949b254-2614-45a7-a318-2e5e4162bcb3"
       ],
-      "unrealized_pnl": -0.23429186274999594,
+      "unrealized_pnl": -0.17123002399999887,
       "fee_asset": [
         "usd"
       ],
@@ -7138,7 +7138,7 @@
         "e58509fb-fd09-4345-ac2e-c6b4f54d5b47",
         "1fb92a64-753b-4362-ba37-67e738c7b040"
       ],
-      "unrealized_pnl": -0.08107138342264988,
+      "unrealized_pnl": -0.06737304762510007,
       "fee_asset": [
         "usd"
       ],
@@ -7263,7 +7263,7 @@
       "fill_ids": [
         "86206597-bb78-4e3f-9038-48ab792f253c"
       ],
-      "unrealized_pnl": 0.4955232621815996,
+      "unrealized_pnl": 0.49007979225539994,
       "fee_asset": [
         "usd"
       ],
@@ -7483,7 +7483,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 1.550154377093396,
+      "unrealized_pnl": 1.5109644469173982,
       "fee_asset": [
         "usd"
       ],
@@ -7560,27 +7560,28 @@
       "leverage": 3,
       "entry_price": 0.28643,
       "entry_size": 249.0,
-      "exit_size": 0,
+      "exit_size": 249.0,
       "opened_at": "2026-12-29T18:00:13Z",
-      "closed_at": null,
-      "close_price": null,
+      "closed_at": "2027-01-01T09:28:23Z",
+      "close_price": 0.28756,
       "margin_usd": 23.77369,
-      "status": "OPEN",
-      "close_reason": null,
-      "close_fills": null,
-      "pnl_gross_usd": null,
-      "pnl_usd": null,
-      "tag": null,
-      "fees_usd": 0.0357,
-      "funding_usd": null,
+      "status": "CLOSED",
+      "close_reason": "stopped_out",
+      "close_fills": 1,
+      "pnl_gross_usd": -0.28137,
+      "pnl_usd": -0.37777,
+      "tag": "LOSS",
+      "fees_usd": 0.0715,
+      "funding_usd": -0.0249,
       "fill_ids": [
-        "8db66e2a-3149-44c2-8018-9d538ca6af72"
+        "8db66e2a-3149-44c2-8018-9d538ca6af72",
+        "1b0161e3-a5b7-483f-a3b3-25bd68ff4674"
       ],
       "unrealized_pnl": -0.09670373658000175,
       "fee_asset": [
         "usd"
       ],
-      "pnl_basis": null
+      "pnl_basis": "net"
     },
     "NEARUSDT_20261220_CB_001": {
       "position_id": "NEARUSDT_20261220_CB_001",
@@ -7793,7 +7794,7 @@
         "17825827-d2d2-42c0-a5a2-cd723bf11757",
         "e31f8200-9883-44f2-a0df-763a0bf1b761"
       ],
-      "unrealized_pnl": 3.30687039276,
+      "unrealized_pnl": 3.2644518470999997,
       "fee_asset": [
         "usd"
       ],
@@ -7883,7 +7884,7 @@
       "fill_ids": [
         "8912f3cc-9716-46da-9993-9e3eb89d063a"
       ],
-      "unrealized_pnl": 0.2573372673399992,
+      "unrealized_pnl": 0.3090871463800009,
       "fee_asset": [
         "usd"
       ],
@@ -7913,7 +7914,7 @@
       "fill_ids": [
         "755d3681-8159-4fdc-b0de-5e9c5a4e641b"
       ],
-      "unrealized_pnl": 0.7443604427969969,
+      "unrealized_pnl": 0.8978115122040002,
       "fee_asset": [
         "usd"
       ],
@@ -14545,6 +14546,15 @@
       "entry_price": 0.9465,
       "resting_at": "2027-01-01T08:07:18Z",
       "braam_trade_id": "RENDERUSDT_20261227_CJ_001",
+      "status": "RESTING"
+    },
+    "a3997a62-14b9-4870-9954-d4e01fb7ea55": {
+      "order_id": "a3997a62-14b9-4870-9954-d4e01fb7ea55",
+      "coin": "SUIUSDT",
+      "direction": "Long",
+      "entry_price": 0.5348,
+      "resting_at": "2027-01-01T09:29:45Z",
+      "braam_trade_id": "SUIUSDT_20261231_CJ_001",
       "status": "RESTING"
     }
   },
@@ -23466,17 +23476,23 @@
       "realized_pnl": 3.2011,
       "realized_funding": 0.00048434469,
       "sequence_id": "11863261"
+    },
+    "1b0161e3-a5b7-483f-a3b3-25bd68ff4674": {
+      "fill_id": "1b0161e3-a5b7-483f-a3b3-25bd68ff4674",
+      "symbol": "PF_TRXUSD",
+      "side": "buy",
+      "order_id": "a397dab9-b27e-4f88-8b25-5bd83d1c37d7",
+      "cliOrdId": "TRXUSDT_20261228_CB_001:SL#1798726049794",
+      "size": 249,
+      "price": 0.28756,
+      "fillTime": "2027-01-01T09:28:23.02Z",
+      "fillType": "taker",
+      "realized_pnl": -0.28137,
+      "realized_funding": -0.00020889921,
+      "sequence_id": "1317568"
     }
   },
   "snapshots": [
-    {
-      "ts": "2026-10-08T05:06:42Z",
-      "equity": 110.2493,
-      "available": 105.541724,
-      "unrealized": 0.0,
-      "realized": -1.7904,
-      "total": -1.7904
-    },
     {
       "ts": "2026-10-08T05:17:46Z",
       "equity": 110.2572,
@@ -55468,8 +55484,16 @@
       "unrealized": 6.92967195920379,
       "realized": -59.7471,
       "total": -52.8174
+    },
+    {
+      "ts": "2027-01-01T09:30:37Z",
+      "equity": 465.0966638943096,
+      "available": 374.8141848943096,
+      "unrealized": 7.098472894256191,
+      "realized": -60.1249,
+      "total": -53.0264
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2027-01-01T09:18:14Z"
+  "updated": "2027-01-01T09:30:37Z"
 }
