@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 3.8390002764599984,
+      "unrealized_pnl": 3.7564653775799997,
       "fee_asset": [
         "usd"
       ],
@@ -7267,7 +7267,7 @@
         "86206597-bb78-4e3f-9038-48ab792f253c",
         "4a498b52-d2bb-4f8c-9b97-940bbac3b034"
       ],
-      "unrealized_pnl": 0.8002099017039414,
+      "unrealized_pnl": 0.7887641227863452,
       "fee_asset": [
         "usd"
       ],
@@ -7487,7 +7487,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 3.031858408760099,
+      "unrealized_pnl": 3.1594933568473964,
       "fee_asset": [
         "usd"
       ],
@@ -7798,7 +7798,7 @@
         "17825827-d2d2-42c0-a5a2-cd723bf11757",
         "e31f8200-9883-44f2-a0df-763a0bf1b761"
       ],
-      "unrealized_pnl": 5.119906792619997,
+      "unrealized_pnl": 5.166556815900001,
       "fee_asset": [
         "usd"
       ],
@@ -7988,7 +7988,7 @@
       "fee_asset": [
         "usd"
       ],
-      "unrealized_pnl": 2.682264291130409,
+      "unrealized_pnl": 2.681226979010412,
       "pnl_basis": null
     },
     "RENDERUSDT_20261227_CJ_001": {
@@ -8015,7 +8015,7 @@
       "fill_ids": [
         "492f0294-f06f-42a7-90e7-89ce2e28e230"
       ],
-      "unrealized_pnl": -0.7836197431159961,
+      "unrealized_pnl": -0.7119373654399944,
       "fee_asset": [
         "usd"
       ],
@@ -24023,14 +24023,6 @@
     }
   },
   "snapshots": [
-    {
-      "ts": "2026-10-09T08:09:33Z",
-      "equity": 109.1411,
-      "available": 98.22208599999999,
-      "unrealized": 0.0,
-      "realized": -3.0287,
-      "total": -3.0287
-    },
     {
       "ts": "2026-10-09T08:17:40Z",
       "equity": 109.1956,
@@ -56022,8 +56014,16 @@
       "unrealized": 14.686851478933022,
       "realized": -47.7466,
       "total": -33.0597
+    },
+    {
+      "ts": "2027-01-02T07:18:31Z",
+      "equity": 474.3411231751655,
+      "available": 360.330016474449,
+      "unrealized": 14.839691360052877,
+      "realized": -47.7466,
+      "total": -32.9069
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2027-01-02T06:48:22Z"
+  "updated": "2027-01-02T07:18:31Z"
 }
