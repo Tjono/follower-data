@@ -209,7 +209,7 @@
       "fill_ids": [
         "d82052b2-1a0c-4816-9cf1-97b5ac2b7462"
       ],
-      "unrealized_pnl": 4.065399298596,
+      "unrealized_pnl": 3.9386939613599963,
       "fee_asset": [
         "usd"
       ],
@@ -7267,7 +7267,7 @@
         "86206597-bb78-4e3f-9038-48ab792f253c",
         "4a498b52-d2bb-4f8c-9b97-940bbac3b034"
       ],
-      "unrealized_pnl": 1.0160297924951451,
+      "unrealized_pnl": 1.0380196356707418,
       "fee_asset": [
         "usd"
       ],
@@ -7487,7 +7487,7 @@
         "729490bd-6204-4a39-9cab-2edb0faac94e",
         "1cde1a56-d573-402a-98e9-ec21349c3c3d"
       ],
-      "unrealized_pnl": 3.6547609184678973,
+      "unrealized_pnl": 3.672892342050196,
       "fee_asset": [
         "usd"
       ],
@@ -7798,7 +7798,7 @@
         "17825827-d2d2-42c0-a5a2-cd723bf11757",
         "e31f8200-9883-44f2-a0df-763a0bf1b761"
       ],
-      "unrealized_pnl": 5.305104391859997,
+      "unrealized_pnl": 5.425400484239995,
       "fee_asset": [
         "usd"
       ],
@@ -7988,7 +7988,7 @@
       "fee_asset": [
         "usd"
       ],
-      "unrealized_pnl": 3.20458772096041,
+      "unrealized_pnl": 3.193160526290409,
       "pnl_basis": null
     },
     "RENDERUSDT_20261227_CJ_001": {
@@ -8015,7 +8015,7 @@
       "fill_ids": [
         "492f0294-f06f-42a7-90e7-89ce2e28e230"
       ],
-      "unrealized_pnl": -1.072132150711997,
+      "unrealized_pnl": -0.898988082370001,
       "fee_asset": [
         "usd"
       ],
@@ -8082,6 +8082,35 @@
         "usd"
       ],
       "pnl_basis": "net"
+    },
+    "NEARUSDT_20261231_CJ_001": {
+      "position_id": "NEARUSDT_20261231_CJ_001",
+      "braam_trade_id": "NEARUSDT_20261231_CJ_001",
+      "coin": "NEARUSDT",
+      "direction": "Long",
+      "leverage": 3,
+      "entry_price": 2.4176,
+      "entry_size": 28.0,
+      "exit_size": 0,
+      "opened_at": "2027-01-02T08:18:43Z",
+      "closed_at": null,
+      "close_price": null,
+      "margin_usd": 22.564267,
+      "status": "OPEN",
+      "close_reason": null,
+      "close_fills": null,
+      "pnl_gross_usd": null,
+      "pnl_usd": null,
+      "tag": null,
+      "fees_usd": 0.0135,
+      "funding_usd": null,
+      "fill_ids": [
+        "9881ecb6-8ad7-4cab-a753-2ed2ce93de04"
+      ],
+      "unrealized_pnl": -0.006838960800001459,
+      "fee_asset": [
+        "usd"
+      ]
     }
   },
   "orders": {
@@ -24020,17 +24049,23 @@
       "realized_pnl": -1.976,
       "realized_funding": 0.00106122493,
       "sequence_id": "21871915"
+    },
+    "9881ecb6-8ad7-4cab-a753-2ed2ce93de04": {
+      "fill_id": "9881ecb6-8ad7-4cab-a753-2ed2ce93de04",
+      "symbol": "PF_NEARUSD",
+      "side": "buy",
+      "order_id": "a39b0a42-5249-4a22-bfc5-26adc2acf72d",
+      "cliOrdId": "NEARUSDT_20261231_CJ_001#1798862872834",
+      "size": 28,
+      "price": 2.4176,
+      "fillTime": "2027-01-02T08:18:43.976Z",
+      "fillType": "maker",
+      "realized_pnl": 0,
+      "realized_funding": 0,
+      "sequence_id": "10657508"
     }
   },
   "snapshots": [
-    {
-      "ts": "2026-10-09T10:54:39Z",
-      "equity": 109.0001,
-      "available": 98.081086,
-      "unrealized": 0.0,
-      "realized": -3.0287,
-      "total": -3.0287
-    },
     {
       "ts": "2026-10-09T11:13:53Z",
       "equity": 108.969,
@@ -56022,8 +56057,16 @@
       "unrealized": 16.17168223409043,
       "realized": -47.7466,
       "total": -31.5749
+    },
+    {
+      "ts": "2027-01-02T08:20:12Z",
+      "equity": 475.80916418346425,
+      "available": 361.79805748274777,
+      "unrealized": 16.3599571402942,
+      "realized": -47.7466,
+      "total": -31.3866
     }
   ],
   "venue": "kraken_futures",
-  "updated": "2027-01-02T08:18:04Z"
+  "updated": "2027-01-02T08:20:12Z"
 }
