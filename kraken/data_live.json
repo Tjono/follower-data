@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2027-01-02T05:29:35Z",
+  "last_updated_iso": "2027-01-02T06:08:07Z",
   "freshness": {
-    "engine_run_iso": "2027-01-02T05:28:24Z",
+    "engine_run_iso": "2027-01-02T06:07:20Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
-    "feed_generated_iso": "2027-01-02T04:07:00Z",
+    "feed_generated_iso": "2027-01-02T06:07:00Z",
     "feed_note": null,
-    "published_iso": "2027-01-02T05:29:35Z",
+    "published_iso": "2027-01-02T06:08:07Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 15.0844,
-    "equity": 474.7683,
-    "available": 360.7572,
+    "unrealized_pnl": 14.6857,
+    "equity": 474.376,
+    "available": 360.3649,
     "position_margin": 27.0509
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "71s ago",
+      "value": "47s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "82 min old",
+      "value": "67s old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$474.77",
+      "value": "$474.38",
       "status": "ok",
       "action": null
     },
@@ -256,7 +256,7 @@
       "coin": "LTCUSDT",
       "direction": "Short",
       "entry_price": 42.57353478,
-      "sl": 40.19561252,
+      "sl": 39.89561252,
       "tp1": 38.5970028,
       "tp2": 32.01,
       "capital_usd": 19.44,
@@ -426,7 +426,7 @@
       "coin": "ONDOUSDT",
       "direction": "Short",
       "entry_price": 0.15182432,
-      "sl": 0.14166644,
+      "sl": 0.13826644,
       "tp1": 0.1409,
       "tp2": 0.09534002,
       "capital_usd": 22.47,
@@ -460,7 +460,7 @@
       "coin": "ADAUSDT",
       "direction": "Short",
       "entry_price": 0.12911735,
-      "sl": 0.12731426,
+      "sl": 0.12521426,
       "tp1": 0.12182891,
       "tp2": 0.09869964,
       "capital_usd": 23.28,
@@ -5623,7 +5623,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T04:07:31Z",
-      "last_seen_iso": "2027-01-02T05:28:24Z"
+      "last_seen_iso": "2027-01-02T06:07:20Z"
     },
     {
       "trade_id": "UNIUSDT_20270102_CJ_001",
@@ -5635,7 +5635,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T01:59:22Z"
+      "last_seen_iso": "2027-01-02T06:07:20Z"
     },
     {
       "trade_id": "RENDERUSDT_20270102_CB_001",
@@ -5647,7 +5647,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T05:28:24Z"
+      "last_seen_iso": "2027-01-02T06:07:20Z"
     },
     {
       "trade_id": "SOLUSDT_20270101_CJ_003",
@@ -5743,7 +5743,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2027-01-01T08:06:58Z",
-      "last_seen_iso": "2027-01-02T05:28:24Z"
+      "last_seen_iso": "2027-01-02T06:07:20Z"
     },
     {
       "trade_id": "BNBUSDT_20270101_CJ_002",
@@ -5899,7 +5899,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2026-12-28T10:07:20Z",
-      "last_seen_iso": "2027-01-02T05:28:24Z"
+      "last_seen_iso": "2027-01-02T06:07:20Z"
     },
     {
       "trade_id": "UNIUSDT_20261228_CJ_001",
@@ -6617,7 +6617,7 @@
   "drift_vs_feed": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2027-01-02T04:07Z",
+    "feed_generated_utc": "2027-01-02T06:07Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
@@ -6625,7 +6625,7 @@
   "drift_vs_master": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2027-01-02T04:07Z",
+    "feed_generated_utc": "2027-01-02T06:07Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
@@ -6633,13 +6633,13 @@
   "drift_vs_db": {
     "available": true,
     "source": "Engine feed (divtrader signals.json)",
-    "feed_generated_utc": "2027-01-02T04:07Z",
+    "feed_generated_utc": "2027-01-02T06:07Z",
     "checked": 21,
     "in_parity": 21,
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2027-01-02T05:29:35Z",
+    "updated_iso": "2027-01-02T06:08:07Z",
     "trades": [
       {
         "trade_id": "ETHUSDT_20261223_CJ_001",
