@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2027-01-02T10:08:08Z",
+  "last_updated_iso": "2027-01-02T10:18:05Z",
   "freshness": {
-    "engine_run_iso": "2027-01-02T10:07:16Z",
+    "engine_run_iso": "2027-01-02T10:17:21Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2027-01-02T10:06:00Z",
     "feed_note": null,
-    "published_iso": "2027-01-02T10:08:08Z",
+    "published_iso": "2027-01-02T10:18:05Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,9 +18,9 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 16.4903,
-    "equity": 475.7818,
-    "available": 361.7707,
+    "unrealized_pnl": 16.7765,
+    "equity": 476.0546,
+    "available": 362.0435,
     "position_margin": 33.8202
   },
   "account_source": "live",
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "52s ago",
+      "value": "44s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "2 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$475.78",
+      "value": "$476.05",
       "status": "ok",
       "action": null
     },
@@ -5647,7 +5647,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T04:07:31Z",
-      "last_seen_iso": "2027-01-02T10:07:16Z"
+      "last_seen_iso": "2027-01-02T10:17:21Z"
     },
     {
       "trade_id": "BNBUSDT_20270102_CJ_001",
@@ -5659,7 +5659,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T04:07:31Z",
-      "last_seen_iso": "2027-01-02T10:07:16Z"
+      "last_seen_iso": "2027-01-02T10:17:21Z"
     },
     {
       "trade_id": "UNIUSDT_20270102_CJ_001",
@@ -5671,7 +5671,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T10:07:16Z"
+      "last_seen_iso": "2027-01-02T10:17:21Z"
     },
     {
       "trade_id": "RENDERUSDT_20270102_CB_001",
@@ -5683,7 +5683,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T10:07:16Z"
+      "last_seen_iso": "2027-01-02T10:17:21Z"
     },
     {
       "trade_id": "SOLUSDT_20270101_CJ_003",
@@ -5779,7 +5779,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2027-01-01T08:06:58Z",
-      "last_seen_iso": "2027-01-02T10:07:16Z"
+      "last_seen_iso": "2027-01-02T10:17:21Z"
     },
     {
       "trade_id": "BNBUSDT_20270101_CJ_002",
@@ -6675,7 +6675,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2027-01-02T10:08:08Z",
+    "updated_iso": "2027-01-02T10:18:05Z",
     "trades": [
       {
         "trade_id": "NEARUSDT_20261231_CJ_001",
