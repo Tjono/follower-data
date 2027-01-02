@@ -2,14 +2,14 @@
   "mode": "live",
   "venue": "Kraken",
   "rehearsal_mode": false,
-  "last_updated_iso": "2027-01-02T14:07:52Z",
+  "last_updated_iso": "2027-01-02T14:18:22Z",
   "freshness": {
-    "engine_run_iso": "2027-01-02T14:07:02Z",
+    "engine_run_iso": "2027-01-02T14:17:30Z",
     "engine_run_note": null,
     "engine_protect_iso": null,
     "feed_generated_iso": "2027-01-02T14:06:00Z",
     "feed_note": null,
-    "published_iso": "2027-01-02T14:07:52Z",
+    "published_iso": "2027-01-02T14:18:22Z",
     "cadence_min": 60.0,
     "run_warn_min": 80.0,
     "run_urgent_min": 135.0,
@@ -18,10 +18,10 @@
     "publish_urgent_min": 135.0
   },
   "mexc_account": {
-    "unrealized_pnl": 16.2059,
-    "equity": 475.49,
-    "available": 361.4853,
-    "position_margin": 33.8202
+    "unrealized_pnl": 14.4137,
+    "equity": 475.8779,
+    "available": 365.5104,
+    "position_margin": 30.183
   },
   "account_source": "live",
   "order_levels": {
@@ -45,7 +45,7 @@
       "key": "engine_run",
       "tier": 1,
       "label": "Last engine run",
-      "value": "50s ago",
+      "value": "52s ago",
       "status": "ok",
       "action": null
     },
@@ -53,7 +53,7 @@
       "key": "signal_feed",
       "tier": 1,
       "label": "Engine feed",
-      "value": "1 min old",
+      "value": "12 min old",
       "status": "ok",
       "action": null
     },
@@ -77,7 +77,7 @@
       "key": "sub_wallet",
       "tier": 1,
       "label": "Kraken wallet",
-      "value": "$475.49",
+      "value": "$475.88",
       "status": "ok",
       "action": null
     },
@@ -168,8 +168,8 @@
       "date_opened": "2026-12-10",
       "time_opened_utc": "16:02",
       "conviction": "HIGH",
-      "tp1_hit": false,
-      "sl_moved_to_be": null,
+      "tp1_hit": true,
+      "sl_moved_to_be": false,
       "pnl_tp1_realized_usd": null,
       "tp2_hit": null,
       "pnl_tp1_estimated": null,
@@ -179,7 +179,7 @@
       "live_entry_slippage_pct": -0.0,
       "live_fees_usd": 0.0,
       "live_funding_usd": null,
-      "live_tp1_pnl_usd": null,
+      "live_tp1_pnl_usd": 2.208,
       "rehearsal": false,
       "live_filled_ts": "2026-12-19T08:41:15.187000+00:00"
     },
@@ -5650,7 +5650,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T04:07:31Z",
-      "last_seen_iso": "2027-01-02T14:07:02Z"
+      "last_seen_iso": "2027-01-02T14:17:30Z"
     },
     {
       "trade_id": "BNBUSDT_20270102_CJ_001",
@@ -5662,7 +5662,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T04:07:31Z",
-      "last_seen_iso": "2027-01-02T14:07:02Z"
+      "last_seen_iso": "2027-01-02T14:17:30Z"
     },
     {
       "trade_id": "UNIUSDT_20270102_CJ_001",
@@ -5674,7 +5674,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T14:07:02Z"
+      "last_seen_iso": "2027-01-02T14:17:30Z"
     },
     {
       "trade_id": "RENDERUSDT_20270102_CB_001",
@@ -5686,7 +5686,7 @@
       "reason": "Not enough free margin on Kraken for another trade right now.",
       "reason_short": "margin cap reached",
       "iso": "2027-01-02T00:07:15Z",
-      "last_seen_iso": "2027-01-02T14:07:02Z"
+      "last_seen_iso": "2027-01-02T14:17:30Z"
     },
     {
       "trade_id": "SOLUSDT_20270101_CJ_003",
@@ -5782,7 +5782,7 @@
       "reason": "The feed trade had already reached its first target before Kraken filled, so it was not taken.",
       "reason_short": "feed trade already past TP1",
       "iso": "2027-01-01T08:06:58Z",
-      "last_seen_iso": "2027-01-02T14:07:02Z"
+      "last_seen_iso": "2027-01-02T14:17:30Z"
     },
     {
       "trade_id": "BNBUSDT_20270101_CJ_002",
@@ -6603,6 +6603,12 @@
   ],
   "tp1_hits_open": [
     {
+      "coin": "SOLUSDT",
+      "direction": "Short",
+      "trading_system": "Braam",
+      "entry_price": 60.61757232
+    },
+    {
       "coin": "LTCUSDT",
       "direction": "Short",
       "trading_system": "Braam",
@@ -6678,7 +6684,7 @@
     "drifting": []
   },
   "vs_mexc": {
-    "updated_iso": "2027-01-02T14:07:52Z",
+    "updated_iso": "2027-01-02T14:18:22Z",
     "trades": [
       {
         "trade_id": "NEARUSDT_20261231_CJ_001",
